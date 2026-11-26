@@ -1,0 +1,267 @@
+{
+ "name": "room-hot-takes",
+ "engine": "room",
+ "init": {
+  "game": "hot-takes",
+  "players": [
+   {
+    "id": "ada",
+    "name": "Ada"
+   },
+   {
+    "id": "bayo",
+    "name": "Bayo"
+   },
+   {
+    "id": "chi",
+    "name": "Chi"
+   },
+   {
+    "id": "dayo",
+    "name": "Dayo"
+   }
+  ],
+  "seed": 4,
+  "options": {
+   "rounds": 2
+  },
+  "cards": [
+   {
+    "id": "First job?",
+    "text": "First job?",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   },
+   {
+    "id": "Karaoke song?",
+    "text": "Karaoke song?",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   },
+   {
+    "id": "Hidden talent?",
+    "text": "Hidden talent?",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   }
+  ]
+ },
+ "actions": [
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "agree": true,
+    "predict": true
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "agree": "yes",
+    "predict": true
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "agree": false,
+    "predict": true
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "agree": true,
+    "predict": false
+   }
+  },
+  {
+   "sync": [
+    {
+     "id": "ada",
+     "name": "Ada"
+    },
+    {
+     "id": "bayo",
+     "name": "Bayo"
+    },
+    {
+     "id": "chi",
+     "name": "Chi"
+    }
+   ]
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "next"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "agree": false,
+    "predict": false
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "closeVote"
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "next"
+   }
+  }
+ ],
+ "expect": {
+  "state": {
+   "phase": "final",
+   "round": 2,
+   "rounds": 2,
+   "roster": [
+    "ada",
+    "bayo",
+    "chi"
+   ],
+   "players": [
+    "ada",
+    "bayo",
+    "chi"
+   ],
+   "take": "First job?",
+   "takes": [
+    "First job?",
+    "Karaoke song?",
+    "Hidden talent?"
+   ],
+   "order": [
+    1,
+    0,
+    2
+   ],
+   "cursor": 2,
+   "rng": 3663131630,
+   "votes": {
+    "ada": {
+     "agree": false,
+     "predict": false
+    }
+   },
+   "gained": {
+    "ada": 1
+   },
+   "scores": {
+    "ada": 2,
+    "bayo": 1,
+    "chi": 0,
+    "dayo": 0
+   }
+  },
+  "views": {
+   "ada": {
+    "phase": "final",
+    "round": 2,
+    "rounds": 2,
+    "take": "First job?",
+    "players": [
+     "ada",
+     "bayo",
+     "chi"
+    ],
+    "voted": [
+     "ada"
+    ],
+    "myVote": {
+     "agree": false,
+     "predict": false
+    },
+    "agree": null,
+    "disagree": null,
+    "majority": null,
+    "minority": null,
+    "gained": null,
+    "scores": {
+     "ada": 2,
+     "bayo": 1,
+     "chi": 0,
+     "dayo": 0
+    }
+   },
+   "bayo": {
+    "phase": "final",
+    "round": 2,
+    "rounds": 2,
+    "take": "First job?",
+    "players": [
+     "ada",
+     "bayo",
+     "chi"
+    ],
+    "voted": [
+     "ada"
+    ],
+    "myVote": null,
+    "agree": null,
+    "disagree": null,
+    "majority": null,
+    "minority": null,
+    "gained": null,
+    "scores": {
+     "ada": 2,
+     "bayo": 1,
+     "chi": 0,
+     "dayo": 0
+    }
+   },
+   "chi": {
+    "phase": "final",
+    "round": 2,
+    "rounds": 2,
+    "take": "First job?",
+    "players": [
+     "ada",
+     "bayo",
+     "chi"
+    ],
+    "voted": [
+     "ada"
+    ],
+    "myVote": null,
+    "agree": null,
+    "disagree": null,
+    "majority": null,
+    "minority": null,
+    "gained": null,
+    "scores": {
+     "ada": 2,
+     "bayo": 1,
+     "chi": 0,
+     "dayo": 0
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,283 @@
+{
+ "name": "room-trivia",
+ "engine": "room",
+ "init": {
+  "game": "trivia",
+  "players": [
+   {
+    "id": "ada",
+    "name": "Ada"
+   },
+   {
+    "id": "bayo",
+    "name": "Bayo"
+   },
+   {
+    "id": "chi",
+    "name": "Chi"
+   }
+  ],
+  "seed": 6,
+  "now": 1000,
+  "options": {
+   "rounds": 3,
+   "seconds": 10
+  },
+  "cards": [
+   {
+    "id": "q1",
+    "text": "2+2?",
+    "options": [
+     "4",
+     "3",
+     "5",
+     "22"
+    ],
+    "answer": "4",
+    "kind": "Maths",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   },
+   {
+    "id": "q2",
+    "text": "Capital of Japan?",
+    "options": [
+     "Tokyo",
+     "Kyoto",
+     "Osaka",
+     "Seoul"
+    ],
+    "answer": "Tokyo",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   }
+  ]
+ },
+ "actions": [
+  {
+   "by": "ada",
+   "action": {
+    "type": "answer",
+    "choice": 3,
+    "at": 1000
+   }
+  },
+  {
+   "by": "bayo",
+   "action": {
+    "type": "answer",
+    "choice": 3,
+    "at": 4000
+   }
+  },
+  {
+   "by": "bayo",
+   "action": {
+    "type": "answer",
+    "choice": 0,
+    "at": 4500
+   }
+  },
+  {
+   "by": "chi",
+   "action": {
+    "type": "answer",
+    "choice": 2,
+    "at": 12001
+   }
+  },
+  {
+   "by": "chi",
+   "action": {
+    "type": "timeUp",
+    "at": 5000
+   }
+  },
+  {
+   "by": "chi",
+   "action": {
+    "type": "timeUp",
+    "at": 11000
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "next",
+    "at": 20000
+   }
+  },
+  {
+   "by": "ada",
+   "action": {
+    "type": "answer",
+    "choice": 0,
+    "at": 23000
+   }
+  },
+  {
+   "sync": [
+    {
+     "id": "ada",
+     "name": "Ada"
+    },
+    {
+     "id": "bayo",
+     "name": "Bayo"
+    }
+   ]
+  },
+  {
+   "by": "bayo",
+   "action": {
+    "type": "answer",
+    "choice": 1,
+    "at": 25000
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "next",
+    "at": 30000
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "reveal"
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "next",
+    "at": 40000
+   }
+  }
+ ],
+ "expect": {
+  "state": {
+   "phase": "final",
+   "round": 3,
+   "rounds": 3,
+   "seconds": 10,
+   "roster": [
+    "ada",
+    "bayo"
+   ],
+   "players": [
+    "ada",
+    "bayo"
+   ],
+   "bank": [
+    {
+     "text": "2+2?",
+     "options": [
+      "4",
+      "3",
+      "5",
+      "22"
+     ],
+     "correct": "4",
+     "category": "Maths"
+    },
+    {
+     "text": "Capital of Japan?",
+     "options": [
+      "Tokyo",
+      "Kyoto",
+      "Osaka",
+      "Seoul"
+     ],
+     "correct": "Tokyo",
+     "category": "General"
+    }
+   ],
+   "order": [
+    1,
+    0
+   ],
+   "cursor": 1,
+   "rng": 2967354765,
+   "current": {
+    "text": "Capital of Japan?",
+    "options": [
+     "Tokyo",
+     "Osaka",
+     "Kyoto",
+     "Seoul"
+    ],
+    "answer": 0,
+    "category": "General"
+   },
+   "askedAt": 30000,
+   "deadline": 40000,
+   "answers": {},
+   "gained": {},
+   "scores": {
+    "ada": 1850,
+    "bayo": 850,
+    "chi": 0
+   }
+  },
+  "views": {
+   "ada": {
+    "phase": "final",
+    "round": 3,
+    "rounds": 3,
+    "seconds": 10,
+    "players": [
+     "ada",
+     "bayo"
+    ],
+    "category": "General",
+    "question": null,
+    "options": [],
+    "deadline": 40000,
+    "myChoice": null,
+    "answered": [],
+    "correct": null,
+    "counts": null,
+    "gained": null,
+    "scores": {
+     "ada": 1850,
+     "bayo": 850,
+     "chi": 0
+    }
+   },
+   "bayo": {
+    "phase": "final",
+    "round": 3,
+    "rounds": 3,
+    "seconds": 10,
+    "players": [
+     "ada",
+     "bayo"
+    ],
+    "category": "General",
+    "question": null,
+    "options": [],
+    "deadline": 40000,
+    "myChoice": null,
+    "answered": [],
+    "correct": null,
+    "counts": null,
+    "gained": null,
+    "scores": {
+     "ada": 1850,
+     "bayo": 850,
+     "chi": 0
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "code": "SPSC",
+ "me": {
+  "id": "16ee4966",
+  "name": "Bayo",
+  "isHost": false
+ },
+ "group": "church",
+ "tier": "clean",
+ "players": [
+  {
+   "id": "55362fec",
+   "name": "Ada",
+   "connected": true,
+   "isHost": true
+  },
+  {
+   "id": "16ee4966",
+   "name": "Bayo",
+   "connected": true,
+   "isHost": false
+  }
+ ],
+ "mode": "game",
+ "gameId": "trivia",
+ "game": {
+  "phase": "question",
+  "round": 1,
+  "rounds": 10,
+  "seconds": 20,
+  "players": [
+   "55362fec",
+   "16ee4966"
+  ],
+  "category": "Bible",
+  "question": "How many loaves did Jesus use to feed the 5,000?",
+  "options": [
+   "Twelve",
+   "Two",
+   "Five",
+   "Seven"
+  ],
+  "deadline": 1795702192067,
+  "myChoice": null,
+  "answered": [],
+  "correct": null,
+  "counts": null,
+  "gained": null,
+  "scores": {
+   "55362fec": 0,
+   "16ee4966": 0
+  }
+ },
+ "mirror": null,
+ "version": 5,
+ "isPublic": false,
+ "playId": "388141ba-6641-4085-847f-cc60e6281d4e",
+ "serverNow": 1795702172067
+}

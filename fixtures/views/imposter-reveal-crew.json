@@ -1,33 +1,33 @@
 {
- "code": "VDQV",
+ "code": "XFSR",
  "me": {
-  "id": "511ae676",
-  "name": "Bayo",
-  "isHost": false
+  "id": "e0c21e56",
+  "name": "Ada",
+  "isHost": true
  },
  "group": "friends",
  "tier": "regular",
  "players": [
   {
-   "id": "aa3d007f",
+   "id": "e0c21e56",
    "name": "Ada",
    "connected": true,
    "isHost": true
   },
   {
-   "id": "511ae676",
+   "id": "b2670b8b",
    "name": "Bayo",
    "connected": true,
    "isHost": false
   },
   {
-   "id": "31d9cdce",
+   "id": "6e9d0d5f",
    "name": "Chi",
    "connected": true,
    "isHost": false
   },
   {
-   "id": "24d6d175",
+   "id": "feb4371e",
    "name": "Dayo",
    "connected": true,
    "isHost": false
@@ -39,25 +39,25 @@
   "phase": "reveal",
   "round": 1,
   "players": [
-   "aa3d007f",
-   "511ae676",
-   "31d9cdce",
-   "24d6d175"
+   "e0c21e56",
+   "b2670b8b",
+   "6e9d0d5f",
+   "feb4371e"
   ],
   "me": {
    "inRound": true,
    "role": "crew",
-   "word": "Boxing",
-   "category": "Sports",
+   "word": "Hospital",
+   "category": "Places",
    "ready": false,
    "vote": null
   },
   "ready": [],
   "turnOrder": [
-   "aa3d007f",
-   "511ae676",
-   "24d6d175",
-   "31d9cdce"
+   "e0c21e56",
+   "feb4371e",
+   "b2670b8b",
+   "6e9d0d5f"
   ],
   "turn": 0,
   "clues": [],
@@ -70,10 +70,10 @@
   "imposterGuess": null,
   "imposterLeft": false,
   "scores": {
-   "aa3d007f": 0,
-   "511ae676": 0,
-   "31d9cdce": 0,
-   "24d6d175": 0
+   "e0c21e56": 0,
+   "b2670b8b": 0,
+   "6e9d0d5f": 0,
+   "feb4371e": 0
   },
   "options": {
    "typedClues": false,
@@ -81,5 +81,8 @@
   }
  },
  "mirror": null,
- "version": 9
+ "version": 9,
+ "isPublic": false,
+ "playId": "6f50bdb4-ed75-479f-be4a-3086b609e6bb",
+ "serverNow": 1795702218873
 }

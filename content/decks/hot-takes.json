@@ -1,0 +1,60 @@
+[
+ {
+  "id": "hot-takes-classic",
+  "game": "hot-takes",
+  "title": "Classic",
+  "groups": [
+   "campus",
+   "friends"
+  ],
+  "defaults": {
+   "tier": "clean",
+   "groups": [
+    "campus",
+    "friends"
+   ]
+  },
+  "cards": [
+   "Pineapple belongs on pizza.",
+   "Breakfast is the best meal of the day.",
+   "Cats are better than dogs.",
+   "Group projects should be banned.",
+   "Morning people are happier than night owls.",
+   "Texting is better than calling.",
+   "Sequels are always worse than the original.",
+   "Weekends should be three days long.",
+   "Cold weather is better than hot weather.",
+   "The book is always better than the movie.",
+   "Rice beats chips every time.",
+   "Cereal is a soup.",
+   "A hot dog is a sandwich.",
+   "Online classes are better than in-person classes.",
+   "Social media does more harm than good.",
+   "You should always split the bill equally.",
+   "Going to bed early is underrated.",
+   "Board games are better than video games.",
+   "Long voice notes should come with a warning.",
+   "Every party needs one person in charge of the music.",
+   {
+    "text": "It's fine to check your crush's profile every day.",
+    "tier": "regular"
+   },
+   {
+    "text": "Exes can be friends.",
+    "tier": "regular"
+   },
+   {
+    "text": "Ghosting is sometimes the right move.",
+    "tier": "regular"
+   },
+   {
+    "text": "Couples shouldn't share passwords.",
+    "tier": "regular"
+   },
+   {
+    "text": "You should never date a friend's ex.",
+    "tier": "regular"
+   }
+  ]
+ }
+]

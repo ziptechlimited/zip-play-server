@@ -1,0 +1,60 @@
+{
+ "code": "SXLQ",
+ "me": {
+  "id": "247a7a1e",
+  "name": "Chi",
+  "isHost": false
+ },
+ "group": "friends",
+ "tier": "clean",
+ "players": [
+  {
+   "id": "d6524348",
+   "name": "Ada",
+   "connected": true,
+   "isHost": true
+  },
+  {
+   "id": "c467e15f",
+   "name": "Bayo",
+   "connected": true,
+   "isHost": false
+  },
+  {
+   "id": "247a7a1e",
+   "name": "Chi",
+   "connected": true,
+   "isHost": false
+  }
+ ],
+ "mode": "game",
+ "gameId": "twenty-questions",
+ "game": {
+  "phase": "pick",
+  "round": 1,
+  "answererId": "247a7a1e",
+  "isAnswerer": true,
+  "secret": null,
+  "category": "",
+  "suggestion": {
+   "text": "Teacher",
+   "category": "Person"
+  },
+  "questions": [],
+  "asked": 0,
+  "maxQuestions": 20,
+  "myPending": false,
+  "winnerId": null,
+  "outcome": null,
+  "scores": {
+   "d6524348": 0,
+   "c467e15f": 0,
+   "247a7a1e": 0
+  }
+ },
+ "mirror": null,
+ "version": 8,
+ "isPublic": false,
+ "playId": "5bf844d7-8824-40e7-8f53-1803ee85fdef",
+ "serverNow": 1795702172051
+}

@@ -29,8 +29,13 @@ const RoomSnapshot = mongoose.model(
   ),
 );
 
+/** Connect once; the room, stats and user stores share the connection. */
+export async function connectMongo(uri: string) {
+  if (mongoose.connection.readyState !== 1) await mongoose.connect(uri);
+}
+
 export async function mongoStore(uri: string): Promise<RoomStore> {
-  await mongoose.connect(uri);
+  await connectMongo(uri);
   const pending = new Map<string, { timer: NodeJS.Timeout; room: Room }>();
   let closing = false;
   const write = (room: Room) =>

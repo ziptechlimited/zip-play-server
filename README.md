@@ -26,6 +26,19 @@ npm run build && npm start  # production bundle (dist/index.js), as Render runs 
 | `fixtures/` | `cases/`: engine parity fixtures; `views/`: real server payloads for the Dart models |
 | `scripts/` | `build-content.ts`, `gen-fixtures.ts`, `sync.mjs` |
 
+## Accounts, plays, likes and recommendations
+
+- **Host accounts:** email + password, bcrypt hashes, JWT; `src/auth.ts`. They're only needed to open a **public room**. Admins are the emails in `ADMIN_EMAILS`.
+- **Stats:** `src/stats.ts`.
+  - The server records every online game start itself.
+  - The apps queue one-phone and Local Play games and 👍/👎 ratings, then POST them to `/stats/events` when online.
+  - Only an anonymous device id is stored: no names, no typed text. One device counts at most 5 plays of a game per day.
+- **Recommendations:** `GET /stats/recommendations?group=` ranks the games a group can play, cached for 5 minutes. The ranking blends recent plays (30-day half-life), likes (with other groups' votes used until a group has its own), and the catalog's default order, which wins until there's data.
+- **Admin:** `GET /admin/stats?days=` and `/admin/reports`, shown at `/admin` on the website.
+- **Moderation:**
+  - Clean rooms (Office, Church, public, or Clean chosen) mask profanity in everything typed (`src/shared/engine/moderation.ts`).
+  - Players can report each other. In public rooms, 2–3 separate reports remove a player automatically.
+
 ## Shared code: change it here, then sync
 
 The client and mobile apps carry **copies** of the shared code:
@@ -70,4 +83,4 @@ Decks look like `{ id, game, title, groups, defaults, cards }`. Use `sections` t
 
 ## Settings (`.env`)
 
-`PORT`, `CORS_ORIGINS` (web origins allowed to connect; `*` allowed for preview addresses; **required in production**), `PUBLIC_WEB_URL`, `MONGODB_URI` (rooms survive restarts and deploys; pending changes are flushed on shutdown) and `MAX_PLAYERS`. See `envexample.txt`.
+`PORT`, `CORS_ORIGINS` (web origins allowed to connect; `*` allowed for preview addresses; **required in production**), `PUBLIC_WEB_URL`, `MONGODB_URI` (rooms, accounts, plays and likes; pending room changes are flushed on shutdown), `JWT_SECRET` (**required in production**), `ADMIN_EMAILS`, `MAX_PLAYERS` and `MAX_PUBLIC_PLAYERS` (default 20). See `envexample.txt`.

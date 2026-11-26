@@ -41,7 +41,27 @@ export interface RoomView {
   game: unknown;
   mirror: MirrorView | null;
   version: number;
+  /** Public rooms are listed for strangers and always Clean. */
+  isPublic: boolean;
+  /** Id of the current game play (for 👍/👎 ratings), or null. */
+  playId: string | null;
+  /** Server clock when this view was sent, so timers line up across phones. */
+  serverNow: number;
 }
+
+/** Listed in the public lobby. */
+export interface PublicRoomInfo {
+  code: string;
+  group: GroupType;
+  hostName: string;
+  players: number;
+  maxPlayers: number;
+  gameId: string | null;
+  mode: RoomMode;
+}
+
+export const REPORT_REASONS = ['offensive', 'spam', 'cheating', 'other'] as const;
+export type ReportReason = (typeof REPORT_REASONS)[number];
 
 /**
  * Wire-protocol version. Clients send it when they create, join or resume.
@@ -53,6 +73,7 @@ export const MIN_PROTOCOL = 1;
 
 export type RoomError =
   | 'update_required'
+  | 'auth_required'
   | 'not_found'
   | 'room_full'
   | 'bad_name'
@@ -75,7 +96,7 @@ export interface JoinResult {
 
 /** Client → server events and their payloads. Every event takes an ack callback. */
 export interface ClientEvents {
-  'room:create': { v: number; name: string; group: GroupType; tier: Tier; gameId?: string | null };
+  'room:create': { v: number; name: string; group: GroupType; tier: Tier; gameId?: string | null; public?: boolean; auth?: string };
   'room:join': { v: number; code: string; name: string };
   'room:resume': { v: number; code: string; token: string };
   'room:leave': Record<string, never>;
@@ -87,6 +108,7 @@ export interface ClientEvents {
   'game:end': Record<string, never>;
   'mirror:update': { view: MirrorView };
   'mirror:stop': Record<string, never>;
+  'room:report': { playerId: string; reason: ReportReason };
 }
 
 /** Server → client: `room:state` (RoomView) after every change, `room:closed` when removed. */

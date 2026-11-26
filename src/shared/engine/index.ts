@@ -6,3 +6,4 @@ export * from './deck';
 export * from './toolkit';
 export * from './room';
 export * from './mirror';
+export * from './moderation';

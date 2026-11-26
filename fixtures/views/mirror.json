@@ -1,7 +1,7 @@
 {
- "code": "RVMM",
+ "code": "LHKD",
  "me": {
-  "id": "74983470",
+  "id": "a270ee34",
   "name": "Bayo",
   "isHost": false
  },
@@ -9,13 +9,13 @@
  "tier": "regular",
  "players": [
   {
-   "id": "1e216887",
+   "id": "48ce63e5",
    "name": "Ada",
    "connected": true,
    "isHost": true
   },
   {
-   "id": "74983470",
+   "id": "a270ee34",
    "name": "Bayo",
    "connected": true,
    "isHost": false
@@ -45,5 +45,8 @@
    }
   ]
  },
- "version": 5
+ "version": 5,
+ "isPublic": false,
+ "playId": null,
+ "serverNow": 1795702218873
 }

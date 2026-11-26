@@ -1,0 +1,184 @@
+[
+ {
+  "id": "twentyq-ideas",
+  "game": "twenty-questions",
+  "title": "Ideas",
+  "groups": [
+   "*"
+  ],
+  "defaults": {
+   "tier": "clean",
+   "groups": [
+    "*"
+   ]
+  },
+  "sections": [
+   {
+    "defaults": {
+     "kind": "Animal"
+    },
+    "cards": [
+     "Lion",
+     "Penguin",
+     "Giraffe",
+     "Octopus",
+     "Tortoise",
+     "Eagle"
+    ]
+   },
+   {
+    "defaults": {
+     "kind": "Place"
+    },
+    "cards": [
+     "Eiffel Tower",
+     "Beach",
+     "Airport",
+     "Hospital",
+     "The Moon",
+     "Library"
+    ]
+   },
+   {
+    "defaults": {
+     "kind": "Thing"
+    },
+    "cards": [
+     "Smartphone",
+     "Umbrella",
+     "Bicycle",
+     "Toothbrush",
+     "Guitar",
+     "Fridge"
+    ]
+   },
+   {
+    "defaults": {
+     "kind": "Food"
+    },
+    "cards": [
+     "Pizza",
+     "Rice",
+     "Chocolate",
+     "Mango",
+     "Ice cream",
+     "Pancakes"
+    ]
+   },
+   {
+    "defaults": {
+     "kind": "Character"
+    },
+    "cards": [
+     "Spider-Man",
+     "Cinderella",
+     "Batman",
+     "Mickey Mouse",
+     "Harry Potter"
+    ]
+   },
+   {
+    "defaults": {
+     "kind": "Person"
+    },
+    "cards": [
+     "Teacher",
+     "Pilot",
+     "Doctor",
+     "Footballer",
+     "Chef"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "twentyq-bible",
+  "game": "twenty-questions",
+  "title": "Bible",
+  "groups": [
+   "church"
+  ],
+  "defaults": {
+   "tier": "clean",
+   "groups": [
+    "church"
+   ]
+  },
+  "sections": [
+   {
+    "defaults": {
+     "kind": "Person"
+    },
+    "cards": [
+     "Moses",
+     "Noah",
+     "Esther",
+     "Peter",
+     "Mary",
+     "David"
+    ]
+   },
+   {
+    "defaults": {
+     "kind": "Place"
+    },
+    "cards": [
+     "Bethlehem",
+     "Jerusalem",
+     "Garden of Eden",
+     "Red Sea"
+    ]
+   },
+   {
+    "defaults": {
+     "kind": "Thing"
+    },
+    "cards": [
+     "Noah's ark",
+     "Ten Commandments",
+     "Burning bush",
+     "Manna"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "twentyq-office",
+  "game": "twenty-questions",
+  "title": "Office",
+  "groups": [
+   "office"
+  ],
+  "defaults": {
+   "tier": "clean",
+   "groups": [
+    "office"
+   ]
+  },
+  "sections": [
+   {
+    "defaults": {
+     "kind": "Thing"
+    },
+    "cards": [
+     "Stapler",
+     "Printer",
+     "Coffee machine",
+     "Laptop",
+     "Whiteboard"
+    ]
+   },
+   {
+    "defaults": {
+     "kind": "Person"
+    },
+    "cards": [
+     "Receptionist",
+     "Accountant",
+     "Boss",
+     "Intern"
+    ]
+   }
+  ]
+ }
+]

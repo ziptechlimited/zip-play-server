@@ -1,7 +1,7 @@
 {
- "code": "VDQV",
+ "code": "XFSR",
  "me": {
-  "id": "aa3d007f",
+  "id": "e0c21e56",
   "name": "Ada",
   "isHost": true
  },
@@ -9,25 +9,25 @@
  "tier": "regular",
  "players": [
   {
-   "id": "aa3d007f",
+   "id": "e0c21e56",
    "name": "Ada",
    "connected": true,
    "isHost": true
   },
   {
-   "id": "511ae676",
+   "id": "b2670b8b",
    "name": "Bayo",
    "connected": true,
    "isHost": false
   },
   {
-   "id": "31d9cdce",
+   "id": "6e9d0d5f",
    "name": "Chi",
    "connected": true,
    "isHost": false
   },
   {
-   "id": "24d6d175",
+   "id": "feb4371e",
    "name": "Dayo",
    "connected": true,
    "isHost": false
@@ -39,73 +39,73 @@
   "phase": "result",
   "round": 1,
   "players": [
-   "aa3d007f",
-   "511ae676",
-   "31d9cdce",
-   "24d6d175"
+   "e0c21e56",
+   "b2670b8b",
+   "6e9d0d5f",
+   "feb4371e"
   ],
   "me": {
    "inRound": true,
-   "role": "imposter",
-   "word": null,
-   "category": "Sports",
+   "role": "crew",
+   "word": "Hospital",
+   "category": "Places",
    "ready": true,
-   "vote": "511ae676"
+   "vote": "b2670b8b"
   },
   "ready": [
-   "aa3d007f",
-   "511ae676",
-   "31d9cdce",
-   "24d6d175"
+   "e0c21e56",
+   "b2670b8b",
+   "6e9d0d5f",
+   "feb4371e"
   ],
   "turnOrder": [
-   "aa3d007f",
-   "511ae676",
-   "24d6d175",
-   "31d9cdce"
+   "e0c21e56",
+   "feb4371e",
+   "b2670b8b",
+   "6e9d0d5f"
   ],
   "turn": 4,
   "clues": [
    {
-    "by": "aa3d007f",
+    "by": "e0c21e56",
     "text": null
    },
    {
-    "by": "511ae676",
+    "by": "feb4371e",
     "text": null
    },
    {
-    "by": "24d6d175",
+    "by": "b2670b8b",
     "text": null
    },
    {
-    "by": "31d9cdce",
+    "by": "6e9d0d5f",
     "text": null
    }
   ],
   "voted": [
-   "aa3d007f",
-   "511ae676",
-   "31d9cdce",
-   "24d6d175"
+   "e0c21e56",
+   "b2670b8b",
+   "6e9d0d5f",
+   "feb4371e"
   ],
   "votes": {
-   "aa3d007f": "511ae676",
-   "511ae676": "aa3d007f",
-   "31d9cdce": "aa3d007f",
-   "24d6d175": "aa3d007f"
+   "e0c21e56": "b2670b8b",
+   "b2670b8b": "e0c21e56",
+   "6e9d0d5f": "b2670b8b",
+   "feb4371e": "b2670b8b"
   },
-  "accused": "aa3d007f",
+  "accused": "b2670b8b",
   "caught": true,
-  "imposterId": "aa3d007f",
-  "word": "Boxing",
+  "imposterId": "b2670b8b",
+  "word": "Hospital",
   "imposterGuess": "wrong",
   "imposterLeft": false,
   "scores": {
-   "aa3d007f": 0,
-   "511ae676": 1,
-   "31d9cdce": 1,
-   "24d6d175": 1
+   "e0c21e56": 1,
+   "b2670b8b": 0,
+   "6e9d0d5f": 1,
+   "feb4371e": 1
   },
   "options": {
    "typedClues": false,
@@ -113,5 +113,8 @@
   }
  },
  "mirror": null,
- "version": 22
+ "version": 22,
+ "isPublic": false,
+ "playId": "6f50bdb4-ed75-479f-be4a-3086b609e6bb",
+ "serverNow": 1795702218873
 }

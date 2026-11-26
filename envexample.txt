@@ -9,3 +9,8 @@ PUBLIC_WEB_URL=http://localhost:5173
 # Optional locally, recommended in production: rooms survive restarts/deploys
 # MONGODB_URI=mongodb+srv://USER:PASSWORD@CLUSTER.mongodb.net/zipplay
 MAX_PLAYERS=50
+# Signs host sign-ins (public rooms, admin). Required in production: 32+ random
+# characters, e.g. from `openssl rand -hex 32`. Unset locally = temporary secret.
+# JWT_SECRET=
+# Accounts with these emails see the /admin stats dashboard (comma-separated)
+# ADMIN_EMAILS=you@ziptech.example

@@ -1,0 +1,398 @@
+{
+ "name": "room-twenty-questions",
+ "engine": "room",
+ "init": {
+  "game": "twenty-questions",
+  "players": [
+   {
+    "id": "ada",
+    "name": "Ada"
+   },
+   {
+    "id": "bayo",
+    "name": "Bayo"
+   },
+   {
+    "id": "chi",
+    "name": "Chi"
+   }
+  ],
+  "seed": 14,
+  "options": {},
+  "cards": [
+   {
+    "id": "Lion",
+    "text": "Lion",
+    "kind": "Animal",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   },
+   {
+    "id": "Pizza",
+    "text": "Pizza",
+    "kind": "Food",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   },
+   {
+    "id": "Moon",
+    "text": "Moon",
+    "kind": "Place",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   }
+  ]
+ },
+ "actions": [
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "suggest"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "suggest"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "suggest"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "pick",
+    "secret": "  The Eiffel Tower  ",
+    "category": "Place"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "pick",
+    "secret": "  The Eiffel Tower  ",
+    "category": "Place"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "pick",
+    "secret": "  The Eiffel Tower  ",
+    "category": "Place"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Is it big, ada?"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Is it big, bayo?"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Is it big, chi?"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "second?"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "second?"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "second?"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 0,
+    "answer": "yes"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 0,
+    "answer": "yes"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 0,
+    "answer": "yes"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 1,
+    "answer": "maybe"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 1,
+    "answer": "maybe"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 1,
+    "answer": "maybe"
+   }
+  },
+  {
+   "sync": [
+    {
+     "id": "ada",
+     "name": "Ada"
+    },
+    {
+     "id": "bayo",
+     "name": "Bayo"
+    },
+    {
+     "id": "chi",
+     "name": "Chi"
+    },
+    {
+     "id": "dayo",
+     "name": "Dayo"
+    }
+   ]
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Is it in Paris?"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 2,
+    "answer": "correct"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 2,
+    "answer": "correct"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 2,
+    "answer": "correct"
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "nextRound"
+   }
+  },
+  {
+   "sync": [
+    {
+     "id": "ada",
+     "name": "Ada"
+    },
+    {
+     "id": "chi",
+     "name": "Chi"
+    },
+    {
+     "id": "dayo",
+     "name": "Dayo"
+    }
+   ]
+  }
+ ],
+ "expect": {
+  "state": {
+   "phase": "over",
+   "round": 2,
+   "roster": [
+    "ada",
+    "chi",
+    "dayo"
+   ],
+   "rotation": [
+    "ada",
+    "chi",
+    "dayo"
+   ],
+   "answererId": "bayo",
+   "secret": "",
+   "category": "",
+   "suggestion": null,
+   "questions": [],
+   "maxQuestions": 20,
+   "winnerId": null,
+   "outcome": "left",
+   "scores": {
+    "ada": 0,
+    "bayo": 0,
+    "chi": 0,
+    "dayo": 2
+   },
+   "ideas": [
+    {
+     "text": "Lion",
+     "category": "Animal"
+    },
+    {
+     "text": "Pizza",
+     "category": "Food"
+    },
+    {
+     "text": "Moon",
+     "category": "Place"
+    }
+   ],
+   "order": [
+    2,
+    1,
+    0
+   ],
+   "cursor": 1,
+   "rng": 3031295970
+  },
+  "views": {
+   "ada": {
+    "phase": "over",
+    "round": 2,
+    "answererId": "bayo",
+    "isAnswerer": false,
+    "secret": null,
+    "category": "",
+    "suggestion": null,
+    "questions": [],
+    "asked": 0,
+    "maxQuestions": 20,
+    "myPending": false,
+    "winnerId": null,
+    "outcome": "left",
+    "scores": {
+     "ada": 0,
+     "bayo": 0,
+     "chi": 0,
+     "dayo": 2
+    }
+   },
+   "chi": {
+    "phase": "over",
+    "round": 2,
+    "answererId": "bayo",
+    "isAnswerer": false,
+    "secret": null,
+    "category": "",
+    "suggestion": null,
+    "questions": [],
+    "asked": 0,
+    "maxQuestions": 20,
+    "myPending": false,
+    "winnerId": null,
+    "outcome": "left",
+    "scores": {
+     "ada": 0,
+     "bayo": 0,
+     "chi": 0,
+     "dayo": 2
+    }
+   },
+   "dayo": {
+    "phase": "over",
+    "round": 2,
+    "answererId": "bayo",
+    "isAnswerer": false,
+    "secret": null,
+    "category": "",
+    "suggestion": null,
+    "questions": [],
+    "asked": 0,
+    "maxQuestions": 20,
+    "myPending": false,
+    "winnerId": null,
+    "outcome": "left",
+    "scores": {
+     "ada": 0,
+     "bayo": 0,
+     "chi": 0,
+     "dayo": 2
+    }
+   }
+  }
+ }
+}

@@ -1,6 +1,8 @@
 import type { Server, Socket } from 'socket.io';
 import { MIN_PROTOCOL, SERVER_EVENTS, type RoomError } from './shared/engine';
+import type { Auth } from './auth';
 import type { Player, Result, Room, RoomManager } from './rooms';
+import type { StatsStore } from './stats';
 import type { RoomStore } from './store';
 
 type AckFn = (res: unknown) => void;
@@ -12,7 +14,7 @@ interface SocketData {
 
 const RATE = { perSecond: 15, burst: 40 };
 
-export function wireSockets(io: Server, rooms: RoomManager, store: RoomStore) {
+export function wireSockets(io: Server, rooms: RoomManager, store: RoomStore, deps: { auth: Auth; stats: StatsStore }) {
   const broadcast = (room: Room) => {
     store.save(room);
     for (const p of room.players) if (p.socketId) io.to(p.socketId).emit(SERVER_EVENTS.state, rooms.viewFor(room, p.id));
@@ -60,12 +62,12 @@ export function wireSockets(io: Server, rooms: RoomManager, store: RoomStore) {
     };
 
     /** Register a handler with rate limiting, ack and error safety. */
-    const on = (event: string, handler: (payload: any) => Result<object> | object) => {
-      socket.on(event, (payload: unknown, ack?: AckFn) => {
+    const on = (event: string, handler: (payload: any) => Result<object> | object | Promise<Result<object> | object>) => {
+      socket.on(event, async (payload: unknown, ack?: AckFn) => {
         const reply = typeof ack === 'function' ? ack : () => {};
         if (!allowed()) return reply({ ok: false, error: 'rate_limited' });
         try {
-          const res = handler(payload ?? {});
+          const res = await handler(payload ?? {});
           reply('ok' in res ? res : { ok: true, ...res });
         } catch (e) {
           console.error(`error in ${event}`, e);
@@ -86,9 +88,12 @@ export function wireSockets(io: Server, rooms: RoomManager, store: RoomStore) {
 
     const tooOld = (p: { v?: unknown }) => typeof p.v !== 'number' || p.v < MIN_PROTOCOL;
 
-    on('room:create', (p) => {
+    on('room:create', async (p) => {
       if (tooOld(p)) return { ok: false, error: 'update_required' };
-      const res = rooms.create({ name: p.name, group: p.group, tier: p.tier, gameId: p.gameId });
+      // Public rooms need a signed-in host; private rooms never do.
+      const user = p.public === true ? await deps.auth.verify(p.auth) : null;
+      if (p.public === true && !user) return { ok: false, error: 'auth_required' };
+      const res = rooms.create({ name: p.name, group: p.group, tier: p.tier, gameId: p.gameId, isPublic: !!user, hostUserId: user?.id ?? null });
       return res.ok ? { ok: true, ...seat(res.room, res.player) } : res;
     });
 
@@ -125,6 +130,18 @@ export function wireSockets(io: Server, rooms: RoomManager, store: RoomStore) {
     inRoom('game:end', ({ room, player }) => rooms.end(room, player.id));
     inRoom('mirror:update', ({ room, player }, p) => rooms.mirrorUpdate(room, player.id, p.view));
     inRoom('mirror:stop', ({ room, player }) => rooms.end(room, player.id));
+    inRoom('room:report', ({ room, player }, p) => {
+      const res = rooms.report(room, player.id, p.playerId, p.reason);
+      if (!res.ok) return res;
+      if (res.autoKick && res.target.socketId) closeSocket(res.target.socketId, 'kicked');
+      deps.stats
+        .addReport({
+          roomCode: room.code, isPublic: room.isPublic, group: room.group, gameId: room.gameId, reporterName: player.name,
+          targetName: res.target.name, reason: String(p.reason), autoKicked: res.autoKick, at: Date.now(),
+        })
+        .catch((e) => console.error('report save failed', e));
+      return { ok: true };
+    });
 
     // Actions don't go through inRoom: unchanged state shouldn't trigger a broadcast.
     on('game:action', (p) => {

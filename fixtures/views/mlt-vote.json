@@ -1,7 +1,7 @@
 {
- "code": "QFVB",
+ "code": "PHCR",
  "me": {
-  "id": "7b72764b",
+  "id": "13e333ff",
   "name": "Ada",
   "isHost": true
  },
@@ -9,19 +9,19 @@
  "tier": "clean",
  "players": [
   {
-   "id": "7b72764b",
+   "id": "13e333ff",
    "name": "Ada",
    "connected": true,
    "isHost": true
   },
   {
-   "id": "0ae8004b",
+   "id": "aae309f0",
    "name": "Bayo",
    "connected": true,
    "isHost": false
   },
   {
-   "id": "8c3fc4cf",
+   "id": "2790a3cf",
    "name": "Chi",
    "connected": true,
    "isHost": false
@@ -34,20 +34,23 @@
   "round": 1,
   "rounds": 3,
   "players": [
-   "7b72764b",
-   "0ae8004b",
-   "8c3fc4cf"
+   "13e333ff",
+   "aae309f0",
+   "2790a3cf"
   ],
-  "prompt": "Who is most likely to know all the gossip first?",
+  "prompt": "Who is most likely to survive a zombie apocalypse?",
   "myVote": null,
   "voted": [],
   "tally": null,
   "titles": {
-   "7b72764b": 0,
-   "0ae8004b": 0,
-   "8c3fc4cf": 0
+   "13e333ff": 0,
+   "aae309f0": 0,
+   "2790a3cf": 0
   }
  },
  "mirror": null,
- "version": 7
+ "version": 7,
+ "isPublic": false,
+ "playId": "b386e910-04ec-4659-88ea-5ad6141230bb",
+ "serverNow": 1795702218873
 }

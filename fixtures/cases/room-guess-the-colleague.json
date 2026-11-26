@@ -1,0 +1,540 @@
+{
+ "name": "room-guess-the-colleague",
+ "engine": "room",
+ "init": {
+  "game": "guess-the-colleague",
+  "players": [
+   {
+    "id": "ada",
+    "name": "Ada"
+   },
+   {
+    "id": "bayo",
+    "name": "Bayo"
+   },
+   {
+    "id": "chi",
+    "name": "Chi"
+   },
+   {
+    "id": "dayo",
+    "name": "Dayo"
+   }
+  ],
+  "seed": 8,
+  "options": {
+   "rounds": 2
+  },
+  "cards": [
+   {
+    "id": "First job?",
+    "text": "First job?",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   },
+   {
+    "id": "Karaoke song?",
+    "text": "Karaoke song?",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   },
+   {
+    "id": "Hidden talent?",
+    "text": "Hidden talent?",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   }
+  ]
+ },
+ "actions": [
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "submit",
+    "text": "  Paper round "
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "submit",
+    "text": ""
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "submit",
+    "text": "Waiter"
+   }
+  },
+  {
+   "sync": [
+    {
+     "id": "ada",
+     "name": "Ada"
+    },
+    {
+     "id": "bayo",
+     "name": "Bayo"
+    },
+    {
+     "id": "chi",
+     "name": "Chi"
+    },
+    {
+     "id": "dayo",
+     "name": "Dayo"
+    },
+    {
+     "id": "efe",
+     "name": "Efe"
+    }
+   ]
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "submit",
+    "text": "Lifeguard"
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "startGuessing"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "guess",
+    "guesses": {
+     "0": "ada",
+     "1": "chi",
+     "2": "ada",
+     "7": "bayo"
+    }
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "guess",
+    "guesses": {
+     "0": "bayo",
+     "1": "chi",
+     "2": "ada",
+     "7": "bayo"
+    }
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "guess",
+    "guesses": {
+     "0": "chi",
+     "1": "chi",
+     "2": "ada",
+     "7": "bayo"
+    }
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "next"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "submit",
+    "text": "ada answer"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "submit",
+    "text": "bayo answer"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "submit",
+    "text": "chi answer"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "submit",
+    "text": "dayo answer"
+   }
+  },
+  {
+   "by": "efe",
+   "host": false,
+   "action": {
+    "type": "submit",
+    "text": "efe answer"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "guess",
+    "guesses": {
+     "0": "efe",
+     "1": "dayo",
+     "2": "ada",
+     "3": "bayo",
+     "4": "chi"
+    }
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "guess",
+    "guesses": {
+     "0": "efe",
+     "1": "dayo",
+     "2": "ada",
+     "3": "bayo",
+     "4": "chi"
+    }
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "guess",
+    "guesses": {
+     "0": "efe",
+     "1": "dayo",
+     "2": "ada",
+     "3": "bayo",
+     "4": "chi"
+    }
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "guess",
+    "guesses": {
+     "0": "efe",
+     "1": "dayo",
+     "2": "ada",
+     "3": "bayo",
+     "4": "chi"
+    }
+   }
+  },
+  {
+   "sync": [
+    {
+     "id": "ada",
+     "name": "Ada"
+    },
+    {
+     "id": "bayo",
+     "name": "Bayo"
+    },
+    {
+     "id": "chi",
+     "name": "Chi"
+    },
+    {
+     "id": "dayo",
+     "name": "Dayo"
+    }
+   ]
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "next"
+   }
+  }
+ ],
+ "expect": {
+  "state": {
+   "phase": "final",
+   "round": 2,
+   "rounds": 2,
+   "roster": [
+    "ada",
+    "bayo",
+    "chi",
+    "dayo"
+   ],
+   "players": [
+    "ada",
+    "bayo",
+    "chi",
+    "dayo"
+   ],
+   "prompt": "Karaoke song?",
+   "prompts": [
+    "First job?",
+    "Karaoke song?",
+    "Hidden talent?"
+   ],
+   "order": [
+    2,
+    1,
+    0
+   ],
+   "cursor": 2,
+   "rng": 1767624624,
+   "answers": {
+    "ada": "ada answer",
+    "bayo": "bayo answer",
+    "chi": "chi answer",
+    "dayo": "dayo answer",
+    "efe": "efe answer"
+   },
+   "shown": [
+    "efe",
+    "dayo",
+    "bayo",
+    "ada",
+    "chi"
+   ],
+   "guesses": {
+    "ada": {
+     "0": "efe",
+     "1": "dayo",
+     "2": "ada",
+     "4": "chi"
+    },
+    "bayo": {
+     "0": "efe",
+     "1": "dayo",
+     "3": "bayo",
+     "4": "chi"
+    },
+    "chi": {
+     "0": "efe",
+     "1": "dayo",
+     "2": "ada",
+     "3": "bayo"
+    },
+    "dayo": {
+     "0": "efe",
+     "2": "ada",
+     "3": "bayo",
+     "4": "chi"
+    }
+   },
+   "gained": {
+    "ada": 3,
+    "bayo": 3,
+    "chi": 2,
+    "dayo": 2
+   },
+   "scores": {
+    "ada": 4,
+    "bayo": 4,
+    "chi": 2,
+    "dayo": 2,
+    "efe": 0
+   }
+  },
+  "views": {
+   "ada": {
+    "phase": "final",
+    "round": 2,
+    "rounds": 2,
+    "prompt": "Karaoke song?",
+    "players": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "submitted": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo",
+     "efe"
+    ],
+    "myAnswer": "ada answer",
+    "answers": [],
+    "myGuesses": {
+     "0": "efe",
+     "1": "dayo",
+     "2": "ada",
+     "4": "chi"
+    },
+    "guessed": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "gained": null,
+    "scores": {
+     "ada": 4,
+     "bayo": 4,
+     "chi": 2,
+     "dayo": 2,
+     "efe": 0
+    }
+   },
+   "bayo": {
+    "phase": "final",
+    "round": 2,
+    "rounds": 2,
+    "prompt": "Karaoke song?",
+    "players": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "submitted": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo",
+     "efe"
+    ],
+    "myAnswer": "bayo answer",
+    "answers": [],
+    "myGuesses": {
+     "0": "efe",
+     "1": "dayo",
+     "3": "bayo",
+     "4": "chi"
+    },
+    "guessed": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "gained": null,
+    "scores": {
+     "ada": 4,
+     "bayo": 4,
+     "chi": 2,
+     "dayo": 2,
+     "efe": 0
+    }
+   },
+   "chi": {
+    "phase": "final",
+    "round": 2,
+    "rounds": 2,
+    "prompt": "Karaoke song?",
+    "players": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "submitted": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo",
+     "efe"
+    ],
+    "myAnswer": "chi answer",
+    "answers": [],
+    "myGuesses": {
+     "0": "efe",
+     "1": "dayo",
+     "2": "ada",
+     "3": "bayo"
+    },
+    "guessed": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "gained": null,
+    "scores": {
+     "ada": 4,
+     "bayo": 4,
+     "chi": 2,
+     "dayo": 2,
+     "efe": 0
+    }
+   },
+   "dayo": {
+    "phase": "final",
+    "round": 2,
+    "rounds": 2,
+    "prompt": "Karaoke song?",
+    "players": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "submitted": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo",
+     "efe"
+    ],
+    "myAnswer": "dayo answer",
+    "answers": [],
+    "myGuesses": {
+     "0": "efe",
+     "2": "ada",
+     "3": "bayo",
+     "4": "chi"
+    },
+    "guessed": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "gained": null,
+    "scores": {
+     "ada": 4,
+     "bayo": 4,
+     "chi": 2,
+     "dayo": 2,
+     "efe": 0
+    }
+   }
+  }
+ }
+}

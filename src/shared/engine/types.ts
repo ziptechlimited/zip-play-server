@@ -29,7 +29,7 @@ export interface Deck {
 export type EngineId = 'timedTeams' | 'deck' | 'toolkit' | 'room';
 
 /** Games with phase <= this are playable in the current build. */
-export const CURRENT_PHASE = 2;
+export const CURRENT_PHASE = 4;
 export type Mode = 'solo' | 'mirror' | 'party' | 'remote';
 
 export interface GameInfo {

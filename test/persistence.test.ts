@@ -43,7 +43,7 @@ async function client(url: string) {
 describe('MongoDB persistence', () => {
   it('a game in progress survives a restart and players resume their seats', async () => {
     // ── First server: start a game ───────────────────────────────────────
-    const app1 = await createApp(config, await mongoStore(mongod.getUri()));
+    const app1 = await createApp(config, { rooms: await mongoStore(mongod.getUri()) });
     const url1 = `http://localhost:${await app1.listen(0)}`;
     const names = ['Ada', 'Bayo', 'Chi'];
     const seats: { token: string; playerId: string }[] = [];
@@ -67,7 +67,7 @@ describe('MongoDB persistence', () => {
     // ── Redeploy: old server shuts down (flushes), new one restores ──────
     await app1.close();
     sockets.splice(0).forEach((s) => s.disconnect());
-    const app2 = await createApp(config, await mongoStore(mongod.getUri()));
+    const app2 = await createApp(config, { rooms: await mongoStore(mongod.getUri()) });
     expect(app2.rooms.rooms.size).toBe(1);
     const url2 = `http://localhost:${await app2.listen(0)}`;
 
@@ -104,6 +104,41 @@ describe('MongoDB persistence', () => {
 
   it('production refuses to boot without CORS_ORIGINS', () => {
     expect(() => loadConfig({ NODE_ENV: 'production' })).toThrow(/CORS_ORIGINS/);
-    expect(loadConfig({ NODE_ENV: 'production', CORS_ORIGINS: 'https://zipplay.vercel.app' }).corsOrigins).toEqual(['https://zipplay.vercel.app']);
+    expect(() => loadConfig({ NODE_ENV: 'production', CORS_ORIGINS: 'https://zipplay.vercel.app' })).toThrow(/JWT_SECRET/);
+    const secret = 'x'.repeat(40);
+    expect(loadConfig({ NODE_ENV: 'production', CORS_ORIGINS: 'https://zipplay.vercel.app', JWT_SECRET: secret }).corsOrigins).toEqual(['https://zipplay.vercel.app']);
   });
+});
+
+describe('MongoDB stats and accounts', () => {
+  it('stores plays (deduped, capped per device per day), ratings, reports and users', async () => {
+    const { connectMongo } = await import('../src/store');
+    const { mongoStats } = await import('../src/stats');
+    const { mongoUsers, Auth } = await import('../src/auth');
+    await connectMongo(mongod.getUri());
+    const stats = mongoStats();
+    const at = Date.UTC(2026, 10, 20, 12);
+    const plays = Array.from({ length: 8 }, (_, i) => ({ id: `d1:p${i}`, deviceId: 'd1', gameId: 'charades', group: 'friends' as const, mode: 'solo' as const, players: 5, at }));
+    await stats.addPlays(plays);
+    await stats.addPlays(plays.slice(0, 2)); // re-sent: ignored
+    await stats.addPlays([{ id: 'd2:p0', deviceId: 'd2', gameId: 'charades', group: 'friends', mode: 'local', players: 4, at }]);
+    await stats.rate({ deviceId: 'd1', playId: 'p0', gameId: 'charades', group: 'friends', vote: 1, at });
+    await stats.rate({ deviceId: 'd1', playId: 'p0', gameId: 'charades', group: 'friends', vote: -1, at }); // changed vote
+    await stats.rate({ deviceId: 'd2', playId: 'p0', gameId: 'charades', group: 'friends', vote: 1, at });
+    const s = await stats.summary(at - 1000);
+    const solo = s.plays.find((p) => p.mode === 'solo')!;
+    expect(solo).toMatchObject({ gameId: 'charades', group: 'friends', day: '2026-11-20', plays: 5 });
+    expect(s.plays.find((p) => p.mode === 'local')!.plays).toBe(1);
+    expect(s.ratings).toEqual([{ gameId: 'charades', group: 'friends', likes: 1, dislikes: 1 }]);
+    expect(s.devices).toBe(2);
+    await stats.addReport({ roomCode: 'BCDF', isPublic: true, group: 'friends', gameId: null, reporterName: 'A', targetName: 'T', reason: 'spam', autoKicked: false, at });
+    expect((await stats.reports(10))[0]).toMatchObject({ targetName: 'T', at });
+
+    const auth = new Auth(mongoUsers(), 'secret'.repeat(8), ['admin@x.co']);
+    const reg = await auth.register({ email: 'admin@x.co', password: 'longenough', name: 'Admin' });
+    expect(reg.ok).toBe(true);
+    expect((await auth.register({ email: 'ADMIN@x.co', password: 'longenough', name: 'Admin' })).ok).toBe(false);
+    const login = await auth.login({ email: 'admin@x.co', password: 'longenough' });
+    expect(login.ok && (await auth.verify(login.token))?.role).toBe('admin');
+  }, 60_000);
 });

@@ -11,7 +11,15 @@ export interface RoomCtx {
   cards: Card[];
   seed: number;
   options: Record<string, unknown>;
+  /** Server time (ms) when the game starts. Actions carry the server's `at` too. */
+  now?: number;
 }
+
+/** Server-stamped time on an action (clients can't set it). */
+export const actionTime = (a: object) => {
+  const at = (a as { at?: unknown }).at;
+  return typeof at === 'number' ? at : 0;
+};
 
 /**
  * A game played on everyone's device. The server holds the state and is the

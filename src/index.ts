@@ -1,10 +1,17 @@
 import { loadConfig } from './config';
 import { createApp } from './app';
+import { memoryUsers, mongoUsers } from './auth';
+import { memoryStats, mongoStats } from './stats';
 import { memoryStore, mongoStore } from './store';
 
 const config = loadConfig();
 const store = config.mongoUri ? await mongoStore(config.mongoUri) : memoryStore;
-const app = await createApp(config, store);
+const app = await createApp(config, {
+  rooms: store,
+  stats: config.mongoUri ? mongoStats() : memoryStats(),
+  users: config.mongoUri ? mongoUsers() : memoryUsers(),
+});
+if (!process.env.JWT_SECRET) console.warn('JWT_SECRET not set: using a temporary secret (sign-ins reset on restart).');
 const port = await app.listen(config.port);
 console.log(
   `ZipPlay server on :${port} (${config.mongoUri ? `MongoDB, ${app.rooms.rooms.size} rooms restored` : 'memory only'}), ` +

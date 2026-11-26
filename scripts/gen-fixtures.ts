@@ -16,6 +16,7 @@ const words = [word('Pizza', 'Food'), word('Lion', 'Animals'), word('Beach', 'Pl
 const prompts = ['Who is most likely to A?', 'Who is most likely to B?', 'Who is most likely to C?'].map((t) => ({ id: t, text: t, tier: 'clean', groups: ['*'] }));
 const act = (by: string, action: object, host = false) => ({ by, host, action });
 const four = P('Ada', 'Bayo', 'Chi', 'Dayo');
+const askPrompts = ['First job?', 'Karaoke song?', 'Hidden talent?'].map((t) => ({ id: t, text: t, tier: 'clean', groups: ['*'] }));
 const everyone = (type: string, extra: object = {}) => four.map((p) => act(p.id, { type, ...extra }));
 
 const scenarios: Fixture[] = [
@@ -161,6 +162,98 @@ const scenarios: Fixture[] = [
       ...['ada', 'bayo', 'dayo', 'efe'].map((id) => act(id, { type: 'guess', index: 1 })),
       act('ada', { type: 'next' }, true),
     ],
+  },
+  // ── Phase 4 room games ──
+  {
+    name: 'room-twenty-questions', engine: 'room',
+    init: { game: 'twenty-questions', players: P('Ada', 'Bayo', 'Chi'), seed: 14, options: {},
+      cards: [word('Lion', 'Animal'), word('Pizza', 'Food'), word('Moon', 'Place')] },
+    actions: [
+      // Whoever answers, try the actions from everyone: only valid ones count.
+      ...['ada', 'bayo', 'chi'].map((p) => act(p, { type: 'suggest' })),
+      ...['ada', 'bayo', 'chi'].map((p) => act(p, { type: 'pick', secret: '  The Eiffel Tower  ', category: 'Place' })),
+      ...['ada', 'bayo', 'chi'].map((p) => act(p, { type: 'ask', text: `Is it big, ${p}?` })),
+      ...['ada', 'bayo', 'chi'].map((p) => act(p, { type: 'ask', text: 'second?' })),
+      ...['ada', 'bayo', 'chi'].map((p) => act(p, { type: 'answer', index: 0, answer: 'yes' })),
+      ...['ada', 'bayo', 'chi'].map((p) => act(p, { type: 'answer', index: 1, answer: 'maybe' })),
+      { sync: P('Ada', 'Bayo', 'Chi', 'Dayo') },
+      act('dayo', { type: 'ask', text: 'Is it in Paris?' }),
+      ...['ada', 'bayo', 'chi'].map((p) => act(p, { type: 'answer', index: 2, answer: 'correct' })),
+      act('ada', { type: 'nextRound' }, true),
+      { sync: P('Ada', 'Chi', 'Dayo') },
+    ],
+  },
+  {
+    name: 'room-twenty-questions-stumped', engine: 'room',
+    init: { game: 'twenty-questions', players: P('Ada', 'Bayo'), seed: 2, options: {}, cards: [] },
+    actions: [
+      ...['ada', 'bayo'].map((p) => act(p, { type: 'pick', secret: 'Moon' })),
+      // Each round: both try to ask (only the asker can), then both try to answer.
+      ...Array.from({ length: 21 }, (_, i) => [
+        ...['ada', 'bayo'].map((p) => act(p, { type: 'ask', text: `Q${i}` })),
+        ...['ada', 'bayo'].map((p) => act(p, { type: 'answer', index: i, answer: 'no' })),
+      ]).flat(),
+      act('bayo', { type: 'reveal' }, true),
+    ],
+  },
+  {
+    name: 'room-trivia', engine: 'room',
+    init: {
+      game: 'trivia', players: P('Ada', 'Bayo', 'Chi'), seed: 6, now: 1000, options: { rounds: 3, seconds: 10 },
+      cards: [
+        { id: 'q1', text: '2+2?', options: ['4', '3', '5', '22'], answer: '4', kind: 'Maths', tier: 'clean', groups: ['*'] },
+        { id: 'q2', text: 'Capital of Japan?', options: ['Tokyo', 'Kyoto', 'Osaka', 'Seoul'], answer: 'Tokyo', tier: 'clean', groups: ['*'] },
+      ],
+    },
+    actions: [
+      // With seed 6 the right answers are option 3, then 0, then 0.
+      { by: 'ada', action: { type: 'answer', choice: 3, at: 1000 } },
+      { by: 'bayo', action: { type: 'answer', choice: 3, at: 4000 } },
+      { by: 'bayo', action: { type: 'answer', choice: 0, at: 4500 } },
+      { by: 'chi', action: { type: 'answer', choice: 2, at: 12_001 } },
+      { by: 'chi', action: { type: 'timeUp', at: 5000 } },
+      { by: 'chi', action: { type: 'timeUp', at: 11_000 } },
+      act('ada', { type: 'next', at: 20_000 }, true),
+      { by: 'ada', action: { type: 'answer', choice: 0, at: 23_000 } },
+      { sync: P('Ada', 'Bayo') },
+      { by: 'bayo', action: { type: 'answer', choice: 1, at: 25_000 } },
+      act('ada', { type: 'next', at: 30_000 }, true),
+      act('ada', { type: 'reveal' }, true),
+      act('ada', { type: 'next', at: 40_000 }, true),
+    ],
+  },
+  {
+    name: 'room-guess-the-colleague', engine: 'room',
+    init: { game: 'guess-the-colleague', players: four, seed: 8, options: { rounds: 2 }, cards: askPrompts },
+    actions: [
+      act('ada', { type: 'submit', text: '  Paper round ' }), act('bayo', { type: 'submit', text: '' }), act('bayo', { type: 'submit', text: 'Waiter' }),
+      { sync: P('Ada', 'Bayo', 'Chi', 'Dayo', 'Efe') },
+      act('chi', { type: 'submit', text: 'Lifeguard' }), act('ada', { type: 'startGuessing' }, true),
+      ...['ada', 'bayo', 'chi'].map((p, i) => act(p, { type: 'guess', guesses: { '0': ['ada', 'bayo', 'chi'][i], '1': 'chi', '2': 'ada', '7': 'bayo' } })),
+      act('ada', { type: 'next' }, true),
+      ...['ada', 'bayo', 'chi', 'dayo', 'efe'].map((p) => act(p, { type: 'submit', text: `${p} answer` })),
+      ...['ada', 'bayo', 'chi', 'dayo'].map((p) => act(p, { type: 'guess', guesses: { '0': 'efe', '1': 'dayo', '2': 'ada', '3': 'bayo', '4': 'chi' } })),
+      { sync: P('Ada', 'Bayo', 'Chi', 'Dayo') },
+      act('ada', { type: 'next' }, true),
+    ],
+  },
+  {
+    name: 'room-hot-takes', engine: 'room',
+    init: { game: 'hot-takes', players: four, seed: 4, options: { rounds: 2 }, cards: askPrompts },
+    actions: [
+      act('ada', { type: 'vote', agree: true, predict: true }), act('bayo', { type: 'vote', agree: 'yes', predict: true }),
+      act('bayo', { type: 'vote', agree: false, predict: true }), act('chi', { type: 'vote', agree: true, predict: false }),
+      { sync: P('Ada', 'Bayo', 'Chi') },
+      act('ada', { type: 'next' }, true),
+      act('ada', { type: 'vote', agree: false, predict: false }), act('ada', { type: 'closeVote' }, true),
+      act('ada', { type: 'next' }, true),
+    ],
+  },
+  {
+    name: 'mask-profanity', engine: 'mask',
+    init: { texts: ['What the fuck', 'sh1t happens', 'Shiiiit!', 'You are an ASS', 'classic glass assessment', 'grape juice',
+      'Sussex', 'cocktail hour', 'Dickens', 'b!tch please', 'Scunthorpe', 'shiitake', 'sexy dance', 'nude beach', 'F*ck',
+      'fuuuuck', 'Ünïcödé fine 🙂 ok', '$h!t', 'damn it', 'piss off', 'hello   world'] },
   },
   {
     name: 'mirror-truth-or-dare', engine: 'mirrorDeck',

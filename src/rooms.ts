@@ -2,8 +2,8 @@
 // these methods and broadcasts `viewFor` to every connected player afterwards.
 import { randomBytes, randomInt, randomUUID } from 'node:crypto';
 import {
-  GROUP_POLICY, ROOM_CODE_ALPHABET, ROOM_CODE_LENGTH, ROOM_GAMES, effectiveTier, normalizeCode,
-  type GroupType, type MirrorView, type RoomError, type RoomMode, type RoomView, type Session, type Tier,
+  GROUP_POLICY, REPORT_REASONS, ROOM_CODE_ALPHABET, ROOM_CODE_LENGTH, ROOM_GAMES, effectiveTier, maskStrings, normalizeCode,
+  type GroupType, type MirrorView, type PublicRoomInfo, type RoomError, type RoomMode, type RoomView, type Session, type Tier,
 } from './shared/engine';
 import type { Config } from './config';
 import { cardsFor, roomGameAllowed } from './content';
@@ -34,6 +34,22 @@ export interface Room {
   activeAt: number;
   hostAwaySince: number | null;
   version: number;
+  isPublic: boolean;
+  /** Signed-in account that opened a public room. */
+  hostUserId: string | null;
+  /** Current game play, recorded in stats and used for ratings. */
+  playId: string | null;
+  /** target player id → ids of players who reported them. */
+  reports: Record<string, string[]>;
+}
+
+/** A game started online; recorded by the stats store. */
+export interface PlayStarted {
+  playId: string;
+  room: Room;
+  gameId: string;
+  players: number;
+  at: number;
 }
 
 export type Result<T = object> = ({ ok: true } & T) | { ok: false; error: RoomError };
@@ -44,26 +60,35 @@ const MAX_MIRROR_BYTES = 16_000;
 export class RoomManager {
   readonly rooms = new Map<string, Room>();
 
+  /** Called whenever an online game starts (for play stats). */
+  onPlay: (p: PlayStarted) => void = () => {};
+
   constructor(
-    private config: Pick<Config, 'maxPlayers' | 'hostGraceMs' | 'idleRoomMs'>,
+    private config: Pick<Config, 'maxPlayers' | 'hostGraceMs' | 'idleRoomMs' | 'maxPublicPlayers'>,
     private now: () => number = Date.now,
   ) {}
 
+  private maxPlayers(room: Room) {
+    return room.isPublic ? Math.min(this.config.maxPlayers, this.config.maxPublicPlayers) : this.config.maxPlayers;
+  }
+
   // ── Seats ────────────────────────────────────────────────────────────────
 
-  create(input: { name: unknown; group: unknown; tier: unknown; gameId?: unknown }): Result<{ room: Room; player: Player }> {
+  create(input: { name: unknown; group: unknown; tier: unknown; gameId?: unknown; isPublic?: boolean; hostUserId?: string | null }): Result<{ room: Room; player: Player }> {
     const name = cleanName(input.name);
     if (!name) return fail('bad_name');
     if (typeof input.group !== 'string' || !(input.group in GROUP_POLICY)) return fail('bad_request');
     const group = input.group as GroupType;
     const requested = (['clean', 'regular', 'afterDark'] as Tier[]).includes(input.tier as Tier) ? (input.tier as Tier) : 'clean';
-    const tier = effectiveTier({ group, tier: requested, isPublic: false });
+    const isPublic = input.isPublic === true;
+    const tier = effectiveTier({ group, tier: requested, isPublic });
     const player = this.newPlayer(name);
     const t = this.now();
     const room: Room = {
       code: this.newCode(), group, tier, hostId: player.id, players: [player], mode: 'lobby',
-      gameId: typeof input.gameId === 'string' && roomGameAllowed(input.gameId, { group, tier, isPublic: false }) ? input.gameId : null,
+      gameId: typeof input.gameId === 'string' && roomGameAllowed(input.gameId, { group, tier, isPublic }) ? input.gameId : null,
       game: null, mirror: null, kickedTokens: [], createdAt: t, activeAt: t, hostAwaySince: null, version: 1,
+      isPublic, hostUserId: input.hostUserId ?? null, playId: null, reports: {},
     };
     this.rooms.set(room.code, room);
     return { ok: true, room, player };
@@ -81,7 +106,7 @@ export class RoomManager {
       same.token = randomBytes(18).toString('base64url');
       return { ok: true, room, player: same };
     }
-    if (room.players.length >= this.config.maxPlayers) return fail('room_full');
+    if (room.players.length >= this.maxPlayers(room)) return fail('room_full');
     const player = this.newPlayer(name);
     room.players.push(player);
     this.syncGame(room);
@@ -159,17 +184,21 @@ export class RoomManager {
     const def = ROOM_GAMES[gameId];
     if (room.players.length < def.minPlayers) return fail('not_enough_players');
     const opts = options && typeof options === 'object' ? (options as Record<string, unknown>) : {};
+    const t = this.now();
     const state = def.init({
       players: room.players.map(({ id, name }) => ({ id, name })),
       cards: cardsFor(gameId, this.session(room)),
       seed: randomInt(0, 2 ** 32 - 1),
       options: opts,
+      now: t,
     });
     room.mode = 'game';
     room.gameId = gameId;
     room.game = { id: gameId, state };
     room.mirror = null;
+    room.playId = randomUUID();
     this.touch(room);
+    this.onPlay({ playId: room.playId, room, gameId, players: room.players.length, at: t });
     return { ok: true };
   }
 
@@ -177,7 +206,11 @@ export class RoomManager {
     if (room.mode !== 'game' || !room.game) return fail('bad_request');
     if (!action || typeof action !== 'object' || typeof (action as { type?: unknown }).type !== 'string') return fail('bad_request');
     const def = ROOM_GAMES[room.game.id];
-    const next = def.reduce(room.game.state, action as { type: string }, by, by === room.hostId);
+    // The server's clock, never the phone's: trivia speed and deadlines rely on it.
+    let stamped = { ...(action as { type: string }), at: this.now() };
+    // Clean rooms (Office, Church, public, or Clean chosen) mask profanity in anything typed.
+    if (this.session(room).isPublic || room.tier === 'clean') stamped = maskStrings(stamped);
+    const next = def.reduce(room.game.state, stamped, by, by === room.hostId);
     if (next === room.game.state) return { ok: true, changed: false };
     room.game = { id: room.game.id, state: next };
     this.touch(room);
@@ -189,8 +222,46 @@ export class RoomManager {
     room.mode = 'lobby';
     room.game = null;
     room.mirror = null;
+    room.playId = null;
     this.touch(room);
     return { ok: true };
+  }
+
+  /**
+   * A player reports another. In public rooms, enough separate reports
+   * remove the player automatically (never the host: an admin reviews those).
+   */
+  report(room: Room, by: string, target: unknown, reason: unknown): Result<{ target: Player; autoKick: boolean }> {
+    const player = room.players.find((p) => p.id === target);
+    if (!player || player.id === by || !(REPORT_REASONS as readonly string[]).includes(reason as string)) return fail('bad_request');
+    const reporters = new Set([...(room.reports[player.id] ?? []), by]);
+    room.reports[player.id] = [...reporters];
+    const others = room.players.filter((p) => p.id !== player.id).length;
+    const needed = Math.min(3, Math.max(2, Math.ceil(others / 2)));
+    const autoKick = room.isPublic && player.id !== room.hostId && reporters.size >= needed;
+    if (autoKick) {
+      room.kickedTokens.push(player.token);
+      this.remove(room, player.id);
+    }
+    return { ok: true, target: player, autoKick };
+  }
+
+  /** Open public rooms for the lobby, busiest first. */
+  listPublic(group?: unknown): PublicRoomInfo[] {
+    return [...this.rooms.values()]
+      .filter((r) => r.isPublic && (group === undefined || r.group === group))
+      .filter((r) => r.players.some((p) => p.id === r.hostId && p.connected) && r.players.length < this.maxPlayers(r))
+      .sort((a, b) => b.players.length - a.players.length || b.createdAt - a.createdAt)
+      .slice(0, 50)
+      .map((r) => ({
+        code: r.code,
+        group: r.group,
+        hostName: r.players.find((p) => p.id === r.hostId)?.name ?? 'Host',
+        players: r.players.length,
+        maxPlayers: this.maxPlayers(r),
+        gameId: r.gameId,
+        mode: r.mode,
+      }));
   }
 
   mirrorUpdate(room: Room, by: string, view: unknown): Result {
@@ -219,6 +290,9 @@ export class RoomManager {
       game: room.game ? ROOM_GAMES[room.game.id].view(room.game.state, playerId) : null,
       mirror: room.mirror,
       version: room.version,
+      isPublic: room.isPublic,
+      playId: room.playId,
+      serverNow: this.now(),
     };
   }
 
@@ -257,6 +331,11 @@ export class RoomManager {
   }
 
   restore(room: Room) {
+    // Snapshots from before Phase 4 lack these fields.
+    room.isPublic ??= false;
+    room.hostUserId ??= null;
+    room.playId ??= null;
+    room.reports ??= {};
     for (const p of room.players) {
       p.connected = false;
       p.socketId = null;
@@ -266,7 +345,7 @@ export class RoomManager {
   }
 
   private session(room: Room): Session {
-    return { group: room.group, tier: room.tier, isPublic: false };
+    return { group: room.group, tier: room.tier, isPublic: room.isPublic };
   }
 
   private remove(room: Room, playerId: string) {

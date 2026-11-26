@@ -1,0 +1,1132 @@
+{
+ "name": "room-twenty-questions-stumped",
+ "engine": "room",
+ "init": {
+  "game": "twenty-questions",
+  "players": [
+   {
+    "id": "ada",
+    "name": "Ada"
+   },
+   {
+    "id": "bayo",
+    "name": "Bayo"
+   }
+  ],
+  "seed": 2,
+  "options": {},
+  "cards": []
+ },
+ "actions": [
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "pick",
+    "secret": "Moon"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "pick",
+    "secret": "Moon"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q0"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q0"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 0,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 0,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q1"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q1"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 1,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 1,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q2"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q2"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 2,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 2,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q3"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q3"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 3,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 3,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q4"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q4"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 4,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 4,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q5"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q5"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 5,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 5,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q6"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q6"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 6,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 6,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q7"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q7"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 7,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 7,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q8"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q8"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 8,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 8,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q9"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q9"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 9,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 9,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q10"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q10"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 10,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 10,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q11"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q11"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 11,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 11,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q12"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q12"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 12,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 12,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q13"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q13"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 13,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 13,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q14"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q14"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 14,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 14,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q15"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q15"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 15,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 15,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q16"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q16"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 16,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 16,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q17"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q17"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 17,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 17,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q18"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q18"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 18,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 18,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q19"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q19"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 19,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 19,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q20"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ask",
+    "text": "Q20"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 20,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "index": 20,
+    "answer": "no"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": true,
+   "action": {
+    "type": "reveal"
+   }
+  }
+ ],
+ "expect": {
+  "state": {
+   "phase": "over",
+   "round": 1,
+   "roster": [
+    "ada",
+    "bayo"
+   ],
+   "rotation": [
+    "ada",
+    "bayo"
+   ],
+   "answererId": "ada",
+   "secret": "Moon",
+   "category": "Thing",
+   "suggestion": null,
+   "questions": [
+    {
+     "by": "bayo",
+     "text": "Q0",
+     "answer": "no"
+    },
+    {
+     "by": "bayo",
+     "text": "Q1",
+     "answer": "no"
+    },
+    {
+     "by": "bayo",
+     "text": "Q2",
+     "answer": "no"
+    },
+    {
+     "by": "bayo",
+     "text": "Q3",
+     "answer": "no"
+    },
+    {
+     "by": "bayo",
+     "text": "Q4",
+     "answer": "no"
+    },
+    {
+     "by": "bayo",
+     "text": "Q5",
+     "answer": "no"
+    },
+    {
+     "by": "bayo",
+     "text": "Q6",
+     "answer": "no"
+    },
+    {
+     "by": "bayo",
+     "text": "Q7",
+     "answer": "no"
+    },
+    {
+     "by": "bayo",
+     "text": "Q8",
+     "answer": "no"
+    },
+    {
+     "by": "bayo",
+     "text": "Q9",
+     "answer": "no"
+    },
+    {
+     "by": "bayo",
+     "text": "Q10",
+     "answer": "no"
+    },
+    {
+     "by": "bayo",
+     "text": "Q11",
+     "answer": "no"
+    },
+    {
+     "by": "bayo",
+     "text": "Q12",
+     "answer": "no"
+    },
+    {
+     "by": "bayo",
+     "text": "Q13",
+     "answer": "no"
+    },
+    {
+     "by": "bayo",
+     "text": "Q14",
+     "answer": "no"
+    },
+    {
+     "by": "bayo",
+     "text": "Q15",
+     "answer": "no"
+    },
+    {
+     "by": "bayo",
+     "text": "Q16",
+     "answer": "no"
+    },
+    {
+     "by": "bayo",
+     "text": "Q17",
+     "answer": "no"
+    },
+    {
+     "by": "bayo",
+     "text": "Q18",
+     "answer": "no"
+    },
+    {
+     "by": "bayo",
+     "text": "Q19",
+     "answer": "no"
+    }
+   ],
+   "maxQuestions": 20,
+   "winnerId": "ada",
+   "outcome": "stumped",
+   "scores": {
+    "ada": 1,
+    "bayo": 0
+   },
+   "ideas": [],
+   "order": [],
+   "cursor": 0,
+   "rng": 1831565815
+  },
+  "views": {
+   "ada": {
+    "phase": "over",
+    "round": 1,
+    "answererId": "ada",
+    "isAnswerer": true,
+    "secret": "Moon",
+    "category": "Thing",
+    "suggestion": null,
+    "questions": [
+     {
+      "by": "bayo",
+      "text": "Q0",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q1",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q2",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q3",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q4",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q5",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q6",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q7",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q8",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q9",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q10",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q11",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q12",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q13",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q14",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q15",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q16",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q17",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q18",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q19",
+      "answer": "no"
+     }
+    ],
+    "asked": 20,
+    "maxQuestions": 20,
+    "myPending": false,
+    "winnerId": "ada",
+    "outcome": "stumped",
+    "scores": {
+     "ada": 1,
+     "bayo": 0
+    }
+   },
+   "bayo": {
+    "phase": "over",
+    "round": 1,
+    "answererId": "ada",
+    "isAnswerer": false,
+    "secret": "Moon",
+    "category": "Thing",
+    "suggestion": null,
+    "questions": [
+     {
+      "by": "bayo",
+      "text": "Q0",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q1",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q2",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q3",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q4",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q5",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q6",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q7",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q8",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q9",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q10",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q11",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q12",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q13",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q14",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q15",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q16",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q17",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q18",
+      "answer": "no"
+     },
+     {
+      "by": "bayo",
+      "text": "Q19",
+      "answer": "no"
+     }
+    ],
+    "asked": 20,
+    "maxQuestions": 20,
+    "myPending": false,
+    "winnerId": "ada",
+    "outcome": "stumped",
+    "scores": {
+     "ada": 1,
+     "bayo": 0
+    }
+   }
+  }
+ }
+}

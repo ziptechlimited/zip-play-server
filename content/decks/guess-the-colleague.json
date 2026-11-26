@@ -1,0 +1,33 @@
+[
+ {
+  "id": "guess-office",
+  "game": "guess-the-colleague",
+  "title": "Get to Know You",
+  "groups": [
+   "office"
+  ],
+  "defaults": {
+   "tier": "clean",
+   "groups": [
+    "office"
+   ]
+  },
+  "cards": [
+   "What was your very first job?",
+   "What's your go-to karaoke song?",
+   "What's the strangest food you've ever tried?",
+   "If you weren't in this job, what would you be doing?",
+   "What's your hidden talent?",
+   "What's the best holiday you've ever had?",
+   "What's a skill you'd love to learn?",
+   "What was your childhood dream job?",
+   "How do you like to spend a Saturday?",
+   "What's the last thing that made you laugh out loud?",
+   "Which celebrity would you swap lives with for a day?",
+   "What's your most-used emoji?",
+   "What food could you eat every day?",
+   "What's the most useful thing you own?",
+   "What's your favourite movie of all time?"
+  ]
+ }
+]

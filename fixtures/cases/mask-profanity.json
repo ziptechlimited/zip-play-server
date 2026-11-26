@@ -1,0 +1,52 @@
+{
+ "name": "mask-profanity",
+ "engine": "mask",
+ "init": {
+  "texts": [
+   "What the fuck",
+   "sh1t happens",
+   "Shiiiit!",
+   "You are an ASS",
+   "classic glass assessment",
+   "grape juice",
+   "Sussex",
+   "cocktail hour",
+   "Dickens",
+   "b!tch please",
+   "Scunthorpe",
+   "shiitake",
+   "sexy dance",
+   "nude beach",
+   "F*ck",
+   "fuuuuck",
+   "Ünïcödé fine 🙂 ok",
+   "$h!t",
+   "damn it",
+   "piss off",
+   "hello   world"
+  ]
+ },
+ "expect": [
+  "What the ****",
+  "**** happens",
+  "********",
+  "You are an ***",
+  "classic glass assessment",
+  "grape juice",
+  "Sussex",
+  "cocktail hour",
+  "Dickens",
+  "***** please",
+  "Scunthorpe",
+  "shiitake",
+  "**** dance",
+  "**** beach",
+  "F*ck",
+  "*******",
+  "Ünïcödé fine 🙂 ok",
+  "****",
+  "**** it",
+  "**** off",
+  "hello   world"
+ ]
+}

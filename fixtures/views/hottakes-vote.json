@@ -1,0 +1,60 @@
+{
+ "code": "HNGW",
+ "me": {
+  "id": "d3c5553f",
+  "name": "Chi",
+  "isHost": false
+ },
+ "group": "campus",
+ "tier": "clean",
+ "players": [
+  {
+   "id": "e82d01bb",
+   "name": "Ada",
+   "connected": true,
+   "isHost": true
+  },
+  {
+   "id": "f0b06abb",
+   "name": "Bayo",
+   "connected": true,
+   "isHost": false
+  },
+  {
+   "id": "d3c5553f",
+   "name": "Chi",
+   "connected": true,
+   "isHost": false
+  }
+ ],
+ "mode": "game",
+ "gameId": "hot-takes",
+ "game": {
+  "phase": "vote",
+  "round": 1,
+  "rounds": 10,
+  "take": "Board games are better than video games.",
+  "players": [
+   "e82d01bb",
+   "f0b06abb",
+   "d3c5553f"
+  ],
+  "voted": [],
+  "myVote": null,
+  "agree": null,
+  "disagree": null,
+  "majority": null,
+  "minority": null,
+  "gained": null,
+  "scores": {
+   "e82d01bb": 0,
+   "f0b06abb": 0,
+   "d3c5553f": 0
+  }
+ },
+ "mirror": null,
+ "version": 7,
+ "isPublic": false,
+ "playId": "d238a51b-ba9a-46cd-a8e1-f9d86e1ff07d",
+ "serverNow": 1795702172078
+}

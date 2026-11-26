@@ -73,6 +73,9 @@ export function buildBundle(): ContentBundle {
           if (d.game === 'finish-the-verse' && !card.answer) fail(`${where}: needs an answer`);
           if (d.game === 'truth-or-dare' && card.kind !== 'truth' && card.kind !== 'dare') fail(`${where}: kind must be truth/dare`);
           if (d.game === 'imposter' && !card.kind) fail(`${where}: imposter words need a category (kind)`);
+          if (d.game === 'trivia' && (card.options?.length !== 4 || !card.answer || !card.options.includes(card.answer) || new Set(card.options).size !== 4)) {
+            fail(`${where}: trivia needs 4 different options including the answer`);
+          }
           cardIds.add(card.id);
           cards.push(card);
         }

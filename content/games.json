@@ -368,9 +368,14 @@
     "id": "twenty-questions",
     "name": "20 Questions",
     "tagline": "Yes, no or maybe: twenty chances.",
-    "howToPlay": [],
+    "howToPlay": [
+      "One player secretly picks a person, place or thing (tap 'Need an idea?' for help).",
+      "Everyone else types yes/no questions. The answerer taps Yes, No or Maybe.",
+      "Guess it within 20 questions to win 2 points. Otherwise the answerer wins 1.",
+      "Then the next person picks."
+    ],
     "kind": "room",
-    "engine": null,
+    "engine": "room",
     "groups": [
       "*"
     ],
@@ -378,7 +383,11 @@
       "party",
       "remote"
     ],
-    "phase": 4
+    "phase": 4,
+    "config": {
+      "minPlayers": 2,
+      "needsDeck": true
+    }
   },
   {
     "id": "trivia",
@@ -387,9 +396,14 @@
       "church": "Bible Trivia"
     },
     "tagline": "Live quiz, live leaderboard.",
-    "howToPlay": [],
+    "howToPlay": [
+      "A question appears on everyone's phone at the same time.",
+      "Tap your answer before the timer runs out.",
+      "Right answers score 500 points, plus up to 500 more for being quick.",
+      "Leaderboard after every question."
+    ],
     "kind": "room",
-    "engine": null,
+    "engine": "room",
     "groups": [
       "*"
     ],
@@ -397,15 +411,24 @@
       "party",
       "remote"
     ],
-    "phase": 4
+    "phase": 4,
+    "config": {
+      "minPlayers": 2,
+      "needsDeck": true
+    }
   },
   {
     "id": "guess-the-colleague",
     "name": "Guess the Colleague",
     "tagline": "Who wrote that answer?",
-    "howToPlay": [],
+    "howToPlay": [
+      "Everyone answers the same fun question privately.",
+      "All the answers appear without names.",
+      "Match each answer to the colleague who wrote it.",
+      "One point for every correct match."
+    ],
     "kind": "room",
-    "engine": null,
+    "engine": "room",
     "groups": [
       "office"
     ],
@@ -413,15 +436,24 @@
       "party",
       "remote"
     ],
-    "phase": 4
+    "phase": 4,
+    "config": {
+      "minPlayers": 3,
+      "needsDeck": true
+    }
   },
   {
     "id": "hot-takes",
     "name": "Hot Takes",
     "tagline": "Agree or disagree? Then defend it.",
-    "howToPlay": [],
+    "howToPlay": [
+      "A spicy opinion appears on everyone's phone.",
+      "Vote Agree or Disagree, then predict what most people said.",
+      "Predict the majority right for a point.",
+      "The minority gets the floor to defend themselves."
+    ],
     "kind": "room",
-    "engine": null,
+    "engine": "room",
     "groups": [
       "campus",
       "friends"
@@ -430,7 +462,11 @@
       "party",
       "remote"
     ],
-    "phase": 4
+    "phase": 4,
+    "config": {
+      "minPlayers": 2,
+      "needsDeck": true
+    }
   },
   {
     "id": "funny-answers",

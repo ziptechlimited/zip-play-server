@@ -7,10 +7,11 @@ import { initScoreboard, scoreboardReducer, splitTeams, spin, type ScoreboardAct
 import { mirrorDeck, mirrorTimed } from '../src/shared/engine/mirror';
 import type { Card, GameInfo } from '../src/shared/engine/types';
 import { ROOM_GAMES } from '../src/shared/engine/room';
+import { maskText } from '../src/shared/engine/moderation';
 
 export interface Fixture {
   name: string;
-  engine: 'rng' | 'timedTeams' | 'deck' | 'scoreboard' | 'splitTeams' | 'spin' | 'mirrorTimed' | 'mirrorDeck' | 'room';
+  engine: 'rng' | 'timedTeams' | 'deck' | 'scoreboard' | 'splitTeams' | 'spin' | 'mirrorTimed' | 'mirrorDeck' | 'room' | 'mask';
   init: any;
   actions?: any[];
   expect?: unknown;
@@ -49,7 +50,7 @@ export function runFixture(f: Fixture): unknown {
       // init: { game, players, cards, seed, options }; actions: steps
       // { by, host?, action } or { sync: players[] }. Result: final state + every player's view.
       const def = ROOM_GAMES[f.init.game];
-      let state = def.init({ players: f.init.players, cards: f.init.cards, seed: f.init.seed, options: f.init.options ?? {} });
+      let state = def.init({ players: f.init.players, cards: f.init.cards, seed: f.init.seed, options: f.init.options ?? {}, now: f.init.now ?? 0 });
       let roster: { id: string; name: string }[] = f.init.players;
       for (const step of f.actions ?? []) {
         if (step.sync) {
@@ -59,6 +60,8 @@ export function runFixture(f: Fixture): unknown {
       }
       return { state, views: Object.fromEntries(roster.map((p) => [p.id, def.view(state, p.id)])) };
     }
+    case 'mask':
+      return (f.init.texts as string[]).map((t) => maskText(t));
     case 'mirrorDeck': {
       const state = (f.actions ?? []).reduce((s, a: DeckAction) => deckReducer(s, a), initDeck(f.init.state));
       return mirrorDeck(state, f.init.game as GameInfo, f.init.group, f.init.cards as Record<string, Card>, f.init.extra ?? {});

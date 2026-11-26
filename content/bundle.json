@@ -370,9 +370,14 @@
    "id": "twenty-questions",
    "name": "20 Questions",
    "tagline": "Yes, no or maybe: twenty chances.",
-   "howToPlay": [],
+   "howToPlay": [
+    "One player secretly picks a person, place or thing (tap 'Need an idea?' for help).",
+    "Everyone else types yes/no questions. The answerer taps Yes, No or Maybe.",
+    "Guess it within 20 questions to win 2 points. Otherwise the answerer wins 1.",
+    "Then the next person picks."
+   ],
    "kind": "room",
-   "engine": null,
+   "engine": "room",
    "groups": [
     "*"
    ],
@@ -380,7 +385,11 @@
     "party",
     "remote"
    ],
-   "phase": 4
+   "phase": 4,
+   "config": {
+    "minPlayers": 2,
+    "needsDeck": true
+   }
   },
   {
    "id": "trivia",
@@ -389,9 +398,14 @@
     "church": "Bible Trivia"
    },
    "tagline": "Live quiz, live leaderboard.",
-   "howToPlay": [],
+   "howToPlay": [
+    "A question appears on everyone's phone at the same time.",
+    "Tap your answer before the timer runs out.",
+    "Right answers score 500 points, plus up to 500 more for being quick.",
+    "Leaderboard after every question."
+   ],
    "kind": "room",
-   "engine": null,
+   "engine": "room",
    "groups": [
     "*"
    ],
@@ -399,15 +413,24 @@
     "party",
     "remote"
    ],
-   "phase": 4
+   "phase": 4,
+   "config": {
+    "minPlayers": 2,
+    "needsDeck": true
+   }
   },
   {
    "id": "guess-the-colleague",
    "name": "Guess the Colleague",
    "tagline": "Who wrote that answer?",
-   "howToPlay": [],
+   "howToPlay": [
+    "Everyone answers the same fun question privately.",
+    "All the answers appear without names.",
+    "Match each answer to the colleague who wrote it.",
+    "One point for every correct match."
+   ],
    "kind": "room",
-   "engine": null,
+   "engine": "room",
    "groups": [
     "office"
    ],
@@ -415,15 +438,24 @@
     "party",
     "remote"
    ],
-   "phase": 4
+   "phase": 4,
+   "config": {
+    "minPlayers": 3,
+    "needsDeck": true
+   }
   },
   {
    "id": "hot-takes",
    "name": "Hot Takes",
    "tagline": "Agree or disagree? Then defend it.",
-   "howToPlay": [],
+   "howToPlay": [
+    "A spicy opinion appears on everyone's phone.",
+    "Vote Agree or Disagree, then predict what most people said.",
+    "Predict the majority right for a point.",
+    "The minority gets the floor to defend themselves."
+   ],
    "kind": "room",
-   "engine": null,
+   "engine": "room",
    "groups": [
     "campus",
     "friends"
@@ -432,7 +464,11 @@
     "party",
     "remote"
    ],
-   "phase": 4
+   "phase": 4,
+   "config": {
+    "minPlayers": 2,
+    "needsDeck": true
+   }
   },
   {
    "id": "funny-answers",
@@ -4358,6 +4394,136 @@
    ]
   },
   {
+   "id": "guess-office",
+   "game": "guess-the-colleague",
+   "title": "Get to Know You",
+   "groups": [
+    "office"
+   ],
+   "cards": [
+    {
+     "id": "guess-office-7a2a1da7",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What was your very first job?"
+    },
+    {
+     "id": "guess-office-b36e6d1c",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What's your go-to karaoke song?"
+    },
+    {
+     "id": "guess-office-e1818135",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What's the strangest food you've ever tried?"
+    },
+    {
+     "id": "guess-office-782303d2",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "If you weren't in this job, what would you be doing?"
+    },
+    {
+     "id": "guess-office-17e92c5f",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What's your hidden talent?"
+    },
+    {
+     "id": "guess-office-0568f1d7",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What's the best holiday you've ever had?"
+    },
+    {
+     "id": "guess-office-95b535b5",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What's a skill you'd love to learn?"
+    },
+    {
+     "id": "guess-office-7a00892a",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What was your childhood dream job?"
+    },
+    {
+     "id": "guess-office-afdacfc6",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "How do you like to spend a Saturday?"
+    },
+    {
+     "id": "guess-office-91bd81b7",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What's the last thing that made you laugh out loud?"
+    },
+    {
+     "id": "guess-office-d2d54488",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Which celebrity would you swap lives with for a day?"
+    },
+    {
+     "id": "guess-office-c59ec52e",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What's your most-used emoji?"
+    },
+    {
+     "id": "guess-office-e3ff645d",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What food could you eat every day?"
+    },
+    {
+     "id": "guess-office-f360cb97",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What's the most useful thing you own?"
+    },
+    {
+     "id": "guess-office-af6ff811",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What's your favourite movie of all time?"
+    }
+   ]
+  },
+  {
    "id": "hotseat-classic",
    "game": "hot-seat",
    "title": "Classic",
@@ -4743,6 +4909,242 @@
       "office"
      ],
      "text": "Who in the office makes the best coffee?"
+    }
+   ]
+  },
+  {
+   "id": "hot-takes-classic",
+   "game": "hot-takes",
+   "title": "Classic",
+   "groups": [
+    "campus",
+    "friends"
+   ],
+   "cards": [
+    {
+     "id": "hot-takes-classic-0b0dcf0a",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Pineapple belongs on pizza."
+    },
+    {
+     "id": "hot-takes-classic-bf236bd6",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Breakfast is the best meal of the day."
+    },
+    {
+     "id": "hot-takes-classic-109f9740",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Cats are better than dogs."
+    },
+    {
+     "id": "hot-takes-classic-e6327c74",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Group projects should be banned."
+    },
+    {
+     "id": "hot-takes-classic-9a952789",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Morning people are happier than night owls."
+    },
+    {
+     "id": "hot-takes-classic-301c84bf",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Texting is better than calling."
+    },
+    {
+     "id": "hot-takes-classic-c12b8589",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Sequels are always worse than the original."
+    },
+    {
+     "id": "hot-takes-classic-5bb33e56",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Weekends should be three days long."
+    },
+    {
+     "id": "hot-takes-classic-a364db43",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Cold weather is better than hot weather."
+    },
+    {
+     "id": "hot-takes-classic-fc2d4b64",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "The book is always better than the movie."
+    },
+    {
+     "id": "hot-takes-classic-ed3d34d0",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Rice beats chips every time."
+    },
+    {
+     "id": "hot-takes-classic-d79befc3",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Cereal is a soup."
+    },
+    {
+     "id": "hot-takes-classic-f9920169",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "A hot dog is a sandwich."
+    },
+    {
+     "id": "hot-takes-classic-a23d1100",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Online classes are better than in-person classes."
+    },
+    {
+     "id": "hot-takes-classic-8bc1b8f0",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Social media does more harm than good."
+    },
+    {
+     "id": "hot-takes-classic-895d613f",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "You should always split the bill equally."
+    },
+    {
+     "id": "hot-takes-classic-352b8f38",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Going to bed early is underrated."
+    },
+    {
+     "id": "hot-takes-classic-8bb40b07",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Board games are better than video games."
+    },
+    {
+     "id": "hot-takes-classic-3f47d8de",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Long voice notes should come with a warning."
+    },
+    {
+     "id": "hot-takes-classic-eaf393ee",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Every party needs one person in charge of the music."
+    },
+    {
+     "id": "hot-takes-classic-140435e3",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "It's fine to check your crush's profile every day."
+    },
+    {
+     "id": "hot-takes-classic-585761e4",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Exes can be friends."
+    },
+    {
+     "id": "hot-takes-classic-8dd78ece",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Ghosting is sometimes the right move."
+    },
+    {
+     "id": "hot-takes-classic-dd8ad4a7",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Couples shouldn't share passwords."
+    },
+    {
+     "id": "hot-takes-classic-f0d50a2b",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "You should never date a friend's ex."
     }
    ]
   },
@@ -7143,6 +7545,1314 @@
    ]
   },
   {
+   "id": "trivia-general",
+   "game": "trivia",
+   "title": "General Knowledge",
+   "groups": [
+    "friends",
+    "office",
+    "campus"
+   ],
+   "cards": [
+    {
+     "id": "trivia-general-30d54bb6",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "What is the largest planet in our solar system?",
+     "kind": "General",
+     "options": [
+      "Jupiter",
+      "Saturn",
+      "Neptune",
+      "Earth"
+     ],
+     "answer": "Jupiter"
+    },
+    {
+     "id": "trivia-general-98c2068e",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "How many continents are there?",
+     "kind": "General",
+     "options": [
+      "7",
+      "5",
+      "6",
+      "8"
+     ],
+     "answer": "7"
+    },
+    {
+     "id": "trivia-general-e2b8239e",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "What is the chemical symbol for gold?",
+     "kind": "General",
+     "options": [
+      "Au",
+      "Ag",
+      "Gd",
+      "Go"
+     ],
+     "answer": "Au"
+    },
+    {
+     "id": "trivia-general-3c5fa9fc",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "Which is the largest ocean?",
+     "kind": "General",
+     "options": [
+      "Pacific",
+      "Atlantic",
+      "Indian",
+      "Arctic"
+     ],
+     "answer": "Pacific"
+    },
+    {
+     "id": "trivia-general-cf6e2a05",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "How many legs does a spider have?",
+     "kind": "General",
+     "options": [
+      "8",
+      "6",
+      "10",
+      "12"
+     ],
+     "answer": "8"
+    },
+    {
+     "id": "trivia-general-6a54cf28",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "What is the capital of Japan?",
+     "kind": "General",
+     "options": [
+      "Tokyo",
+      "Kyoto",
+      "Osaka",
+      "Seoul"
+     ],
+     "answer": "Tokyo"
+    },
+    {
+     "id": "trivia-general-6c7119ae",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "Which planet is known as the Red Planet?",
+     "kind": "General",
+     "options": [
+      "Mars",
+      "Venus",
+      "Jupiter",
+      "Mercury"
+     ],
+     "answer": "Mars"
+    },
+    {
+     "id": "trivia-general-212f03b1",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "How many days are in a leap year?",
+     "kind": "General",
+     "options": [
+      "366",
+      "365",
+      "364",
+      "367"
+     ],
+     "answer": "366"
+    },
+    {
+     "id": "trivia-general-b5c4d704",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "What is the tallest animal in the world?",
+     "kind": "General",
+     "options": [
+      "Giraffe",
+      "Elephant",
+      "Ostrich",
+      "Camel"
+     ],
+     "answer": "Giraffe"
+    },
+    {
+     "id": "trivia-general-46ace163",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "Which gas do plants take in from the air to make food?",
+     "kind": "General",
+     "options": [
+      "Carbon dioxide",
+      "Oxygen",
+      "Nitrogen",
+      "Helium"
+     ],
+     "answer": "Carbon dioxide"
+    },
+    {
+     "id": "trivia-general-c7dd25bd",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "How many sides does a hexagon have?",
+     "kind": "General",
+     "options": [
+      "6",
+      "5",
+      "7",
+      "8"
+     ],
+     "answer": "6"
+    },
+    {
+     "id": "trivia-general-2712c90a",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "What is the longest river in Africa?",
+     "kind": "General",
+     "options": [
+      "Nile",
+      "Congo",
+      "Niger",
+      "Zambezi"
+     ],
+     "answer": "Nile"
+    },
+    {
+     "id": "trivia-general-4b19141e",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "At what temperature does water freeze?",
+     "kind": "General",
+     "options": [
+      "0°C",
+      "32°C",
+      "-10°C",
+      "100°C"
+     ],
+     "answer": "0°C"
+    },
+    {
+     "id": "trivia-general-e5e4c8aa",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "Who painted the Mona Lisa?",
+     "kind": "General",
+     "options": [
+      "Leonardo da Vinci",
+      "Michelangelo",
+      "Pablo Picasso",
+      "Vincent van Gogh"
+     ],
+     "answer": "Leonardo da Vinci"
+    },
+    {
+     "id": "trivia-general-6b662dc0",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "What is the largest mammal?",
+     "kind": "General",
+     "options": [
+      "Blue whale",
+      "Elephant",
+      "Giraffe",
+      "Hippopotamus"
+     ],
+     "answer": "Blue whale"
+    },
+    {
+     "id": "trivia-general-5f6b4dfd",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "How many players does a football (soccer) team have on the pitch?",
+     "kind": "General",
+     "options": [
+      "11",
+      "10",
+      "9",
+      "12"
+     ],
+     "answer": "11"
+    },
+    {
+     "id": "trivia-general-91f1e383",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "Which African country has the largest population?",
+     "kind": "General",
+     "options": [
+      "Nigeria",
+      "Egypt",
+      "Ethiopia",
+      "South Africa"
+     ],
+     "answer": "Nigeria"
+    },
+    {
+     "id": "trivia-general-a3f8a883",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "What is the hardest natural substance?",
+     "kind": "General",
+     "options": [
+      "Diamond",
+      "Gold",
+      "Iron",
+      "Quartz"
+     ],
+     "answer": "Diamond"
+    },
+    {
+     "id": "trivia-general-1a2f9548",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "On which continent is the Sahara Desert?",
+     "kind": "General",
+     "options": [
+      "Africa",
+      "Asia",
+      "Australia",
+      "South America"
+     ],
+     "answer": "Africa"
+    },
+    {
+     "id": "trivia-general-e04ea025",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "How many minutes are in an hour and a half?",
+     "kind": "General",
+     "options": [
+      "90",
+      "60",
+      "120",
+      "150"
+     ],
+     "answer": "90"
+    },
+    {
+     "id": "trivia-general-ffc640a3",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "Which colour do you get by mixing blue and yellow?",
+     "kind": "General",
+     "options": [
+      "Green",
+      "Purple",
+      "Orange",
+      "Brown"
+     ],
+     "answer": "Green"
+    },
+    {
+     "id": "trivia-general-2ed6cb7f",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "Which instrument usually has 88 keys?",
+     "kind": "General",
+     "options": [
+      "Piano",
+      "Guitar",
+      "Violin",
+      "Flute"
+     ],
+     "answer": "Piano"
+    },
+    {
+     "id": "trivia-general-8cb3b8b8",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "What is the capital of Kenya?",
+     "kind": "General",
+     "options": [
+      "Nairobi",
+      "Mombasa",
+      "Kampala",
+      "Addis Ababa"
+     ],
+     "answer": "Nairobi"
+    },
+    {
+     "id": "trivia-general-8d12dae6",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "Which is the smallest planet in our solar system?",
+     "kind": "General",
+     "options": [
+      "Mercury",
+      "Mars",
+      "Venus",
+      "Earth"
+     ],
+     "answer": "Mercury"
+    },
+    {
+     "id": "trivia-general-9f524695",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "office",
+      "campus"
+     ],
+     "text": "What is H₂O more commonly called?",
+     "kind": "General",
+     "options": [
+      "Water",
+      "Salt",
+      "Oxygen",
+      "Hydrogen"
+     ],
+     "answer": "Water"
+    }
+   ]
+  },
+  {
+   "id": "trivia-bible",
+   "game": "trivia",
+   "title": "Bible",
+   "groups": [
+    "church"
+   ],
+   "cards": [
+    {
+     "id": "trivia-bible-3e9f58f5",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Who built the ark?",
+     "kind": "Bible",
+     "options": [
+      "Noah",
+      "Moses",
+      "Abraham",
+      "David"
+     ],
+     "answer": "Noah"
+    },
+    {
+     "id": "trivia-bible-6cf597fb",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "How many books are in the Protestant Bible?",
+     "kind": "Bible",
+     "options": [
+      "66",
+      "73",
+      "39",
+      "27"
+     ],
+     "answer": "66"
+    },
+    {
+     "id": "trivia-bible-c489438c",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "What was the first plague of Egypt?",
+     "kind": "Bible",
+     "options": [
+      "Water turned to blood",
+      "Frogs",
+      "Locusts",
+      "Darkness"
+     ],
+     "answer": "Water turned to blood"
+    },
+    {
+     "id": "trivia-bible-8523a664",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Who was swallowed by a great fish?",
+     "kind": "Bible",
+     "options": [
+      "Jonah",
+      "Elijah",
+      "Peter",
+      "Daniel"
+     ],
+     "answer": "Jonah"
+    },
+    {
+     "id": "trivia-bible-34d13d2a",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "In which town was Jesus born?",
+     "kind": "Bible",
+     "options": [
+      "Bethlehem",
+      "Nazareth",
+      "Jerusalem",
+      "Capernaum"
+     ],
+     "answer": "Bethlehem"
+    },
+    {
+     "id": "trivia-bible-ceebef74",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "How many disciples did Jesus choose as His apostles?",
+     "kind": "Bible",
+     "options": [
+      "12",
+      "10",
+      "7",
+      "70"
+     ],
+     "answer": "12"
+    },
+    {
+     "id": "trivia-bible-ccbf5b9d",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Who killed Goliath?",
+     "kind": "Bible",
+     "options": [
+      "David",
+      "Saul",
+      "Samson",
+      "Jonathan"
+     ],
+     "answer": "David"
+    },
+    {
+     "id": "trivia-bible-8682e458",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "What is the first book of the Bible?",
+     "kind": "Bible",
+     "options": [
+      "Genesis",
+      "Exodus",
+      "Matthew",
+      "Psalms"
+     ],
+     "answer": "Genesis"
+    },
+    {
+     "id": "trivia-bible-08d9c7f6",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "What is the last book of the Bible?",
+     "kind": "Bible",
+     "options": [
+      "Revelation",
+      "Jude",
+      "Malachi",
+      "Acts"
+     ],
+     "answer": "Revelation"
+    },
+    {
+     "id": "trivia-bible-74c2422b",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Who denied Jesus three times?",
+     "kind": "Bible",
+     "options": [
+      "Peter",
+      "Judas",
+      "Thomas",
+      "John"
+     ],
+     "answer": "Peter"
+    },
+    {
+     "id": "trivia-bible-fe00aa3f",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "What did God create on the first day?",
+     "kind": "Bible",
+     "options": [
+      "Light",
+      "Animals",
+      "Man",
+      "Plants"
+     ],
+     "answer": "Light"
+    },
+    {
+     "id": "trivia-bible-bd36b7dd",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Who was thrown into the lions' den?",
+     "kind": "Bible",
+     "options": [
+      "Daniel",
+      "Joseph",
+      "Shadrach",
+      "Jonah"
+     ],
+     "answer": "Daniel"
+    },
+    {
+     "id": "trivia-bible-08a8b1bd",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Which disciple doubted the resurrection until he saw Jesus?",
+     "kind": "Bible",
+     "options": [
+      "Thomas",
+      "Peter",
+      "Andrew",
+      "Philip"
+     ],
+     "answer": "Thomas"
+    },
+    {
+     "id": "trivia-bible-8b756935",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "For how many days and nights did it rain in the flood?",
+     "kind": "Bible",
+     "options": [
+      "40",
+      "7",
+      "12",
+      "100"
+     ],
+     "answer": "40"
+    },
+    {
+     "id": "trivia-bible-2105cd95",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Who led the Israelites out of Egypt?",
+     "kind": "Bible",
+     "options": [
+      "Moses",
+      "Joshua",
+      "Aaron",
+      "Abraham"
+     ],
+     "answer": "Moses"
+    },
+    {
+     "id": "trivia-bible-9b6ec5ad",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "What was Paul's name before his conversion?",
+     "kind": "Bible",
+     "options": [
+      "Saul",
+      "Simon",
+      "Silas",
+      "Barnabas"
+     ],
+     "answer": "Saul"
+    },
+    {
+     "id": "trivia-bible-0ba6d818",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Who was the mother of Jesus?",
+     "kind": "Bible",
+     "options": [
+      "Mary",
+      "Martha",
+      "Elizabeth",
+      "Ruth"
+     ],
+     "answer": "Mary"
+    },
+    {
+     "id": "trivia-bible-75b0789b",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "In which river was Jesus baptised?",
+     "kind": "Bible",
+     "options": [
+      "Jordan",
+      "Nile",
+      "Euphrates",
+      "Tigris"
+     ],
+     "answer": "Jordan"
+    },
+    {
+     "id": "trivia-bible-69e01e3a",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Which judge's strength was tied to his uncut hair?",
+     "kind": "Bible",
+     "options": [
+      "Samson",
+      "Gideon",
+      "Samuel",
+      "Joshua"
+     ],
+     "answer": "Samson"
+    },
+    {
+     "id": "trivia-bible-df3d4b02",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "How many loaves did Jesus use to feed the 5,000?",
+     "kind": "Bible",
+     "options": [
+      "Five",
+      "Two",
+      "Seven",
+      "Twelve"
+     ],
+     "answer": "Five"
+    }
+   ]
+  },
+  {
+   "id": "trivia-office",
+   "game": "trivia",
+   "title": "Work Life",
+   "groups": [
+    "office"
+   ],
+   "cards": [
+    {
+     "id": "trivia-office-1937905f",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What does CEO stand for?",
+     "kind": "Work",
+     "options": [
+      "Chief Executive Officer",
+      "Chief Economic Officer",
+      "Central Executive Officer",
+      "Chief Operating Executive"
+     ],
+     "answer": "Chief Executive Officer"
+    },
+    {
+     "id": "trivia-office-be84be26",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "In an email, what does CC stand for?",
+     "kind": "Work",
+     "options": [
+      "Carbon copy",
+      "Copy confirm",
+      "Central copy",
+      "Clear copy"
+     ],
+     "answer": "Carbon copy"
+    },
+    {
+     "id": "trivia-office-d375b4d3",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What does ASAP mean?",
+     "kind": "Work",
+     "options": [
+      "As soon as possible",
+      "As simple as possible",
+      "Always send a proposal",
+      "After sales and payment"
+     ],
+     "answer": "As soon as possible"
+    },
+    {
+     "id": "trivia-office-f84831e2",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Which company makes Excel?",
+     "kind": "Work",
+     "options": [
+      "Microsoft",
+      "Google",
+      "Apple",
+      "Oracle"
+     ],
+     "answer": "Microsoft"
+    },
+    {
+     "id": "trivia-office-b9b11e2a",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What does HR stand for?",
+     "kind": "Work",
+     "options": [
+      "Human Resources",
+      "Hiring Review",
+      "Head Recruiter",
+      "Help Request"
+     ],
+     "answer": "Human Resources"
+    },
+    {
+     "id": "trivia-office-0e3a9ee9",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "How many hours are in a five-day week of eight-hour days?",
+     "kind": "Work",
+     "options": [
+      "40",
+      "35",
+      "45",
+      "48"
+     ],
+     "answer": "40"
+    },
+    {
+     "id": "trivia-office-282203e2",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What does ROI stand for?",
+     "kind": "Work",
+     "options": [
+      "Return on investment",
+      "Rate of inflation",
+      "Revenue over income",
+      "Risk of interest"
+     ],
+     "answer": "Return on investment"
+    },
+    {
+     "id": "trivia-office-c6ad872d",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What does the shortcut Ctrl+C (Cmd+C) do?",
+     "kind": "Work",
+     "options": [
+      "Copy",
+      "Cut",
+      "Close",
+      "Cancel"
+     ],
+     "answer": "Copy"
+    },
+    {
+     "id": "trivia-office-aab4eb40",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What does FYI stand for?",
+     "kind": "Work",
+     "options": [
+      "For your information",
+      "Follow your instincts",
+      "For your inbox",
+      "File your invoice"
+     ],
+     "answer": "For your information"
+    },
+    {
+     "id": "trivia-office-b77e4e2b",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "In \"Q1 results\", what does the Q stand for?",
+     "kind": "Work",
+     "options": [
+      "Quarter",
+      "Quality",
+      "Quota",
+      "Question"
+     ],
+     "answer": "Quarter"
+    },
+    {
+     "id": "trivia-office-e8ece90a",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Which shortcut undoes your last action on most computers?",
+     "kind": "Work",
+     "options": [
+      "Ctrl+Z",
+      "Ctrl+U",
+      "Ctrl+X",
+      "Ctrl+B"
+     ],
+     "answer": "Ctrl+Z"
+    },
+    {
+     "id": "trivia-office-53ca64cc",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What does B2B mean?",
+     "kind": "Work",
+     "options": [
+      "Business to business",
+      "Back to basics",
+      "Bring to boss",
+      "Budget to budget"
+     ],
+     "answer": "Business to business"
+    },
+    {
+     "id": "trivia-office-ee1f5b7a",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What does PDF stand for?",
+     "kind": "Work",
+     "options": [
+      "Portable Document Format",
+      "Printed Document File",
+      "Public Data Format",
+      "Personal Document File"
+     ],
+     "answer": "Portable Document Format"
+    },
+    {
+     "id": "trivia-office-038f9781",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "In a work email, what does OOO usually mean?",
+     "kind": "Work",
+     "options": [
+      "Out of office",
+      "On our own",
+      "Order of operations",
+      "Over our objectives"
+     ],
+     "answer": "Out of office"
+    },
+    {
+     "id": "trivia-office-99c151b3",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What is the usual name for the yearly review of an employee's work?",
+     "kind": "Work",
+     "options": [
+      "Appraisal",
+      "Audit",
+      "Invoice",
+      "Onboarding"
+     ],
+     "answer": "Appraisal"
+    }
+   ]
+  },
+  {
+   "id": "trivia-pop",
+   "game": "trivia",
+   "title": "Pop Culture",
+   "groups": [
+    "campus",
+    "friends"
+   ],
+   "cards": [
+    {
+     "id": "trivia-pop-7045ba1d",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Which app is known for short videos and a \"For You\" page?",
+     "kind": "Pop culture",
+     "options": [
+      "TikTok",
+      "LinkedIn",
+      "Snapchat",
+      "Pinterest"
+     ],
+     "answer": "TikTok"
+    },
+    {
+     "id": "trivia-pop-5c2769c1",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "What does LOL stand for?",
+     "kind": "Pop culture",
+     "options": [
+      "Laugh out loud",
+      "Lots of love",
+      "Living out loud",
+      "Look online"
+     ],
+     "answer": "Laugh out loud"
+    },
+    {
+     "id": "trivia-pop-4633a6ef",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Which company makes the iPhone?",
+     "kind": "Pop culture",
+     "options": [
+      "Apple",
+      "Samsung",
+      "Google",
+      "Huawei"
+     ],
+     "answer": "Apple"
+    },
+    {
+     "id": "trivia-pop-15d49f4f",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Which superhero is known as the Dark Knight?",
+     "kind": "Pop culture",
+     "options": [
+      "Batman",
+      "Superman",
+      "Spider-Man",
+      "Iron Man"
+     ],
+     "answer": "Batman"
+    },
+    {
+     "id": "trivia-pop-e77eee10",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "On social media, what is a DM?",
+     "kind": "Pop culture",
+     "options": [
+      "Direct message",
+      "Daily meme",
+      "Digital media",
+      "Double mention"
+     ],
+     "answer": "Direct message"
+    },
+    {
+     "id": "trivia-pop-5be8774b",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "In which country did the ancient Olympic Games begin?",
+     "kind": "Pop culture",
+     "options": [
+      "Greece",
+      "Italy",
+      "Egypt",
+      "China"
+     ],
+     "answer": "Greece"
+    },
+    {
+     "id": "trivia-pop-4f3b9c7a",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Which Disney film features the song \"Let It Go\"?",
+     "kind": "Pop culture",
+     "options": [
+      "Frozen",
+      "Moana",
+      "Tangled",
+      "Encanto"
+     ],
+     "answer": "Frozen"
+    },
+    {
+     "id": "trivia-pop-9b2a0378",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Which school does Harry Potter attend?",
+     "kind": "Pop culture",
+     "options": [
+      "Hogwarts",
+      "Durmstrang",
+      "Beauxbatons",
+      "Ilvermorny"
+     ],
+     "answer": "Hogwarts"
+    },
+    {
+     "id": "trivia-pop-16343b65",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Which company owns WhatsApp?",
+     "kind": "Pop culture",
+     "options": [
+      "Meta",
+      "Google",
+      "Microsoft",
+      "Apple"
+     ],
+     "answer": "Meta"
+    },
+    {
+     "id": "trivia-pop-f1312c73",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "In slang, what does GOAT mean?",
+     "kind": "Pop culture",
+     "options": [
+      "Greatest of all time",
+      "Going over all things",
+      "Good on any team",
+      "Gone out all tonight"
+     ],
+     "answer": "Greatest of all time"
+    },
+    {
+     "id": "trivia-pop-6abaa4f2",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "How many strings does a standard guitar have?",
+     "kind": "Pop culture",
+     "options": [
+      "6",
+      "4",
+      "5",
+      "7"
+     ],
+     "answer": "6"
+    },
+    {
+     "id": "trivia-pop-39efc610",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Which planet is Superman from?",
+     "kind": "Pop culture",
+     "options": [
+      "Krypton",
+      "Vulcan",
+      "Tatooine",
+      "Mars"
+     ],
+     "answer": "Krypton"
+    },
+    {
+     "id": "trivia-pop-97f2ce7a",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Which sport is played at Wimbledon?",
+     "kind": "Pop culture",
+     "options": [
+      "Tennis",
+      "Golf",
+      "Cricket",
+      "Football"
+     ],
+     "answer": "Tennis"
+    },
+    {
+     "id": "trivia-pop-aacb6870",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "In chess, which piece only ever moves diagonally?",
+     "kind": "Pop culture",
+     "options": [
+      "Bishop",
+      "Rook",
+      "Knight",
+      "King"
+     ],
+     "answer": "Bishop"
+    },
+    {
+     "id": "trivia-pop-32e17d95",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "What does FOMO stand for?",
+     "kind": "Pop culture",
+     "options": [
+      "Fear of missing out",
+      "Friends of my office",
+      "First on my order",
+      "Free online movie offers"
+     ],
+     "answer": "Fear of missing out"
+    }
+   ]
+  },
+  {
    "id": "tod-classic",
    "game": "truth-or-dare",
    "title": "Classic",
@@ -8049,6 +9759,549 @@
      ],
      "text": "Give the group a 20-second 'all hands' announcement in a news anchor voice.",
      "kind": "dare"
+    }
+   ]
+  },
+  {
+   "id": "twentyq-ideas",
+   "game": "twenty-questions",
+   "title": "Ideas",
+   "groups": [
+    "*"
+   ],
+   "cards": [
+    {
+     "id": "twentyq-ideas-730af99f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Lion",
+     "kind": "Animal"
+    },
+    {
+     "id": "twentyq-ideas-e1dc1e1f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Penguin",
+     "kind": "Animal"
+    },
+    {
+     "id": "twentyq-ideas-037e5ccf",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Giraffe",
+     "kind": "Animal"
+    },
+    {
+     "id": "twentyq-ideas-ef6886ae",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Octopus",
+     "kind": "Animal"
+    },
+    {
+     "id": "twentyq-ideas-0d22a2ea",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Tortoise",
+     "kind": "Animal"
+    },
+    {
+     "id": "twentyq-ideas-20ac7b8f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Eagle",
+     "kind": "Animal"
+    },
+    {
+     "id": "twentyq-ideas-45b74e3b",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Eiffel Tower",
+     "kind": "Place"
+    },
+    {
+     "id": "twentyq-ideas-c6aedde8",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Beach",
+     "kind": "Place"
+    },
+    {
+     "id": "twentyq-ideas-c9bc0450",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Airport",
+     "kind": "Place"
+    },
+    {
+     "id": "twentyq-ideas-30217ad3",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Hospital",
+     "kind": "Place"
+    },
+    {
+     "id": "twentyq-ideas-29ead825",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "The Moon",
+     "kind": "Place"
+    },
+    {
+     "id": "twentyq-ideas-a8532270",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Library",
+     "kind": "Place"
+    },
+    {
+     "id": "twentyq-ideas-74398292",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Smartphone",
+     "kind": "Thing"
+    },
+    {
+     "id": "twentyq-ideas-ef623a05",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Umbrella",
+     "kind": "Thing"
+    },
+    {
+     "id": "twentyq-ideas-081bf8ba",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Bicycle",
+     "kind": "Thing"
+    },
+    {
+     "id": "twentyq-ideas-dd29c103",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Toothbrush",
+     "kind": "Thing"
+    },
+    {
+     "id": "twentyq-ideas-f53c5c2f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Guitar",
+     "kind": "Thing"
+    },
+    {
+     "id": "twentyq-ideas-cc056b54",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Fridge",
+     "kind": "Thing"
+    },
+    {
+     "id": "twentyq-ideas-50553805",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Pizza",
+     "kind": "Food"
+    },
+    {
+     "id": "twentyq-ideas-8580a1d0",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Rice",
+     "kind": "Food"
+    },
+    {
+     "id": "twentyq-ideas-bd20ff39",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Chocolate",
+     "kind": "Food"
+    },
+    {
+     "id": "twentyq-ideas-e2e9eb75",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Mango",
+     "kind": "Food"
+    },
+    {
+     "id": "twentyq-ideas-90852ebe",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Ice cream",
+     "kind": "Food"
+    },
+    {
+     "id": "twentyq-ideas-da6a9c31",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Pancakes",
+     "kind": "Food"
+    },
+    {
+     "id": "twentyq-ideas-8adca5a1",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Spider-Man",
+     "kind": "Character"
+    },
+    {
+     "id": "twentyq-ideas-09ac56d2",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Cinderella",
+     "kind": "Character"
+    },
+    {
+     "id": "twentyq-ideas-e6f617fc",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Batman",
+     "kind": "Character"
+    },
+    {
+     "id": "twentyq-ideas-a95a881c",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Mickey Mouse",
+     "kind": "Character"
+    },
+    {
+     "id": "twentyq-ideas-0b3e6de9",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Harry Potter",
+     "kind": "Character"
+    },
+    {
+     "id": "twentyq-ideas-1a836c35",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Teacher",
+     "kind": "Person"
+    },
+    {
+     "id": "twentyq-ideas-c8b43881",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Pilot",
+     "kind": "Person"
+    },
+    {
+     "id": "twentyq-ideas-91c5cb32",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Doctor",
+     "kind": "Person"
+    },
+    {
+     "id": "twentyq-ideas-e5ef666f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Footballer",
+     "kind": "Person"
+    },
+    {
+     "id": "twentyq-ideas-246f4e95",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Chef",
+     "kind": "Person"
+    }
+   ]
+  },
+  {
+   "id": "twentyq-bible",
+   "game": "twenty-questions",
+   "title": "Bible",
+   "groups": [
+    "church"
+   ],
+   "cards": [
+    {
+     "id": "twentyq-bible-bf02c992",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Moses",
+     "kind": "Person"
+    },
+    {
+     "id": "twentyq-bible-0560fd6b",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Noah",
+     "kind": "Person"
+    },
+    {
+     "id": "twentyq-bible-9ae2514e",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Esther",
+     "kind": "Person"
+    },
+    {
+     "id": "twentyq-bible-8c782229",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Peter",
+     "kind": "Person"
+    },
+    {
+     "id": "twentyq-bible-405a9816",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Mary",
+     "kind": "Person"
+    },
+    {
+     "id": "twentyq-bible-8aba8bfd",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "David",
+     "kind": "Person"
+    },
+    {
+     "id": "twentyq-bible-c8315757",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Bethlehem",
+     "kind": "Place"
+    },
+    {
+     "id": "twentyq-bible-0b198115",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Jerusalem",
+     "kind": "Place"
+    },
+    {
+     "id": "twentyq-bible-a6582bd5",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Garden of Eden",
+     "kind": "Place"
+    },
+    {
+     "id": "twentyq-bible-cabd0bd3",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Red Sea",
+     "kind": "Place"
+    },
+    {
+     "id": "twentyq-bible-5a399019",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Noah's ark",
+     "kind": "Thing"
+    },
+    {
+     "id": "twentyq-bible-3b464baa",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Ten Commandments",
+     "kind": "Thing"
+    },
+    {
+     "id": "twentyq-bible-a9bf9ae2",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Burning bush",
+     "kind": "Thing"
+    },
+    {
+     "id": "twentyq-bible-d8d89296",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Manna",
+     "kind": "Thing"
+    }
+   ]
+  },
+  {
+   "id": "twentyq-office",
+   "game": "twenty-questions",
+   "title": "Office",
+   "groups": [
+    "office"
+   ],
+   "cards": [
+    {
+     "id": "twentyq-office-d968e116",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Stapler",
+     "kind": "Thing"
+    },
+    {
+     "id": "twentyq-office-ad783c9f",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Printer",
+     "kind": "Thing"
+    },
+    {
+     "id": "twentyq-office-c6828630",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Coffee machine",
+     "kind": "Thing"
+    },
+    {
+     "id": "twentyq-office-8864914d",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Laptop",
+     "kind": "Thing"
+    },
+    {
+     "id": "twentyq-office-29db3ade",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Whiteboard",
+     "kind": "Thing"
+    },
+    {
+     "id": "twentyq-office-d2bef5f2",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Receptionist",
+     "kind": "Person"
+    },
+    {
+     "id": "twentyq-office-14ed354d",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Accountant",
+     "kind": "Person"
+    },
+    {
+     "id": "twentyq-office-3869ad2c",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Boss",
+     "kind": "Person"
+    },
+    {
+     "id": "twentyq-office-337acc25",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Intern",
+     "kind": "Person"
     }
    ]
   },

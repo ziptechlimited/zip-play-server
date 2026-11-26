@@ -1,3 +1,5 @@
+import { randomBytes } from 'node:crypto';
+
 /** A web origin allowed to connect: exact, or a pattern like https://zipplay-*.vercel.app (previews). */
 export type Origin = string | RegExp;
 
@@ -19,12 +21,18 @@ export interface Config {
   hostGraceMs: number;
   /** Room with nobody connected for this long is deleted. */
   idleRoomMs: number;
+  maxPublicPlayers: number;
+  jwtSecret: string;
+  adminEmails: string[];
 }
 
 export function loadConfig(env = process.env): Config {
   if (env.NODE_ENV === 'production' && !env.CORS_ORIGINS) {
     // Without this the real website would be refused. Fail loudly at boot instead.
     throw new Error('CORS_ORIGINS must be set in production (the web app URL, e.g. https://zipplay.vercel.app)');
+  }
+  if (env.NODE_ENV === 'production' && (!env.JWT_SECRET || env.JWT_SECRET.length < 32)) {
+    throw new Error('JWT_SECRET must be set in production (a random string of 32+ characters)');
   }
   return {
     port: Number(env.PORT ?? 4000),
@@ -34,5 +42,9 @@ export function loadConfig(env = process.env): Config {
     maxPlayers: Number(env.MAX_PLAYERS ?? 50),
     hostGraceMs: 60_000,
     idleRoomMs: 6 * 60 * 60_000,
+    maxPublicPlayers: Number(env.MAX_PUBLIC_PLAYERS ?? 20),
+    // Dev only: a fresh secret per run (sign-ins reset on restart). Production must set JWT_SECRET.
+    jwtSecret: env.JWT_SECRET || randomBytes(32).toString('hex'),
+    adminEmails: (env.ADMIN_EMAILS ?? '').split(',').map((e) => e.trim().toLowerCase()).filter(Boolean),
   };
 }

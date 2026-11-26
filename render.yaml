@@ -28,6 +28,12 @@ services:
         sync: false
       - key: PUBLIC_WEB_URL
         sync: false
-      # MongoDB Atlas connection string (keeps rooms across restarts/deploys).
+      # MongoDB Atlas connection string (rooms, accounts, plays and likes).
       - key: MONGODB_URI
+        sync: false
+      # Signs host sign-ins. Render generates a random one; never share it.
+      - key: JWT_SECRET
+        generateValue: true
+      # Emails that get the /admin stats dashboard (comma-separated).
+      - key: ADMIN_EMAILS
         sync: false
