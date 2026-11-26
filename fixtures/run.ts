@@ -1,0 +1,67 @@
+// Runs one parity fixture through the TS engine. mobile/test/parity_test.dart
+// does the same with the Dart port and must produce identical JSON.
+import { nextU32 } from '../src/shared/engine/rng';
+import { initTimedTeams, timedTeamsReducer, type TimedTeamsAction, type TimedTeamsInit } from '../src/shared/engine/timedTeams';
+import { initDeck, deckReducer, type DeckAction, type DeckInit } from '../src/shared/engine/deck';
+import { initScoreboard, scoreboardReducer, splitTeams, spin, type ScoreboardAction } from '../src/shared/engine/toolkit';
+import { mirrorDeck, mirrorTimed } from '../src/shared/engine/mirror';
+import type { Card, GameInfo } from '../src/shared/engine/types';
+import { ROOM_GAMES } from '../src/shared/engine/room';
+
+export interface Fixture {
+  name: string;
+  engine: 'rng' | 'timedTeams' | 'deck' | 'scoreboard' | 'splitTeams' | 'spin' | 'mirrorTimed' | 'mirrorDeck' | 'room';
+  init: any;
+  actions?: any[];
+  expect?: unknown;
+}
+
+export function runFixture(f: Fixture): unknown {
+  switch (f.engine) {
+    case 'rng': {
+      let state = f.init.seed as number;
+      const values: number[] = [];
+      for (let i = 0; i < f.init.count; i++) {
+        const r = nextU32(state);
+        values.push(r.value);
+        state = r.state;
+      }
+      return { values, state };
+    }
+    case 'timedTeams':
+      return (f.actions ?? []).reduce(
+        (s, a: TimedTeamsAction) => timedTeamsReducer(s, a),
+        initTimedTeams(f.init as TimedTeamsInit),
+      );
+    case 'deck':
+      return (f.actions ?? []).reduce((s, a: DeckAction) => deckReducer(s, a), initDeck(f.init as DeckInit));
+    case 'scoreboard':
+      return (f.actions ?? []).reduce((s, a: ScoreboardAction) => scoreboardReducer(s, a), initScoreboard(f.init.names));
+    case 'splitTeams':
+      return splitTeams(f.init.names, f.init.teamCount, f.init.seed);
+    case 'spin':
+      return spin(f.init.count, f.init.seed);
+    case 'mirrorTimed': {
+      const state = (f.actions ?? []).reduce((s, a: TimedTeamsAction) => timedTeamsReducer(s, a), initTimedTeams(f.init.state));
+      return mirrorTimed(state, f.init.game as GameInfo, f.init.group, f.init.cards as Record<string, Card>, f.init.now);
+    }
+    case 'room': {
+      // init: { game, players, cards, seed, options }; actions: steps
+      // { by, host?, action } or { sync: players[] }. Result: final state + every player's view.
+      const def = ROOM_GAMES[f.init.game];
+      let state = def.init({ players: f.init.players, cards: f.init.cards, seed: f.init.seed, options: f.init.options ?? {} });
+      let roster: { id: string; name: string }[] = f.init.players;
+      for (const step of f.actions ?? []) {
+        if (step.sync) {
+          roster = step.sync;
+          state = def.syncPlayers(state, roster);
+        } else state = def.reduce(state, step.action, step.by, step.host === true);
+      }
+      return { state, views: Object.fromEntries(roster.map((p) => [p.id, def.view(state, p.id)])) };
+    }
+    case 'mirrorDeck': {
+      const state = (f.actions ?? []).reduce((s, a: DeckAction) => deckReducer(s, a), initDeck(f.init.state));
+      return mirrorDeck(state, f.init.game as GameInfo, f.init.group, f.init.cards as Record<string, Card>, f.init.extra ?? {});
+    }
+  }
+}

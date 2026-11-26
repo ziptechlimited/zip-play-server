@@ -1,0 +1,156 @@
+{
+ "name": "charades-full-game",
+ "engine": "timedTeams",
+ "init": {
+  "game": "charades",
+  "config": {
+   "roundSeconds": 60,
+   "maxCardsPerRound": null,
+   "judgeAfterTime": false,
+   "roundsPerTeam": 2,
+   "scoring": {
+    "correct": 1,
+    "pass": 0,
+    "foul": -1
+   }
+  },
+  "teams": [
+   "Lions",
+   "Eagles"
+  ],
+  "cardIds": [
+   "c1",
+   "c2",
+   "c3",
+   "c4",
+   "c5",
+   "c6",
+   "c7"
+  ],
+  "seed": 42
+ },
+ "actions": [
+  {
+   "type": "startRound",
+   "now": 1000
+  },
+  {
+   "type": "mark",
+   "result": "correct"
+  },
+  {
+   "type": "mark",
+   "result": "pass"
+  },
+  {
+   "type": "mark",
+   "result": "correct"
+  },
+  {
+   "type": "mark",
+   "result": "foul"
+  },
+  {
+   "type": "timeUp"
+  },
+  {
+   "type": "nextTurn"
+  },
+  {
+   "type": "startRound",
+   "now": 70000
+  },
+  {
+   "type": "mark",
+   "result": "correct"
+  },
+  {
+   "type": "mark",
+   "result": "correct"
+  },
+  {
+   "type": "mark",
+   "result": "correct"
+  },
+  {
+   "type": "mark",
+   "result": "correct"
+  },
+  {
+   "type": "endRound"
+  },
+  {
+   "type": "nextTurn"
+  },
+  {
+   "type": "startRound",
+   "now": 140000
+  },
+  {
+   "type": "mark",
+   "result": "correct"
+  },
+  {
+   "type": "timeUp"
+  },
+  {
+   "type": "nextTurn"
+  },
+  {
+   "type": "startRound",
+   "now": 210000
+  },
+  {
+   "type": "timeUp"
+  },
+  {
+   "type": "nextTurn"
+  },
+  {
+   "type": "adjustScore",
+   "team": 1,
+   "delta": 2
+  }
+ ],
+ "expect": {
+  "game": "charades",
+  "config": {
+   "roundSeconds": 60,
+   "maxCardsPerRound": null,
+   "judgeAfterTime": false,
+   "roundsPerTeam": 2,
+   "scoring": {
+    "correct": 1,
+    "pass": 0,
+    "foul": -1
+   }
+  },
+  "phase": "gameOver",
+  "teams": [
+   {
+    "name": "Lions",
+    "score": 2
+   },
+   {
+    "name": "Eagles",
+    "score": 6
+   }
+  ],
+  "teamIndex": 1,
+  "round": 2,
+  "order": [
+   "c4",
+   "c2",
+   "c6",
+   "c7",
+   "c3",
+   "c5",
+   "c1"
+  ],
+  "cursor": 6,
+  "currentCardId": null,
+  "roundEndsAt": null,
+  "roundLog": [],
+  "rng": 503953318
+ }
+}

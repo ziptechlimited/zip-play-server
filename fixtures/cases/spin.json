@@ -1,0 +1,12 @@
+{
+ "name": "spin",
+ "engine": "spin",
+ "init": {
+  "count": 9,
+  "seed": 271828
+ },
+ "expect": {
+  "index": 1,
+  "rng": 1831837641
+ }
+}

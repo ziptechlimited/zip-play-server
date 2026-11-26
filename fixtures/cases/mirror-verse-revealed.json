@@ -1,0 +1,54 @@
+{
+ "name": "mirror-verse-revealed",
+ "engine": "mirrorDeck",
+ "init": {
+  "state": {
+   "game": "finish-the-verse",
+   "players": [],
+   "seed": 1,
+   "cards": [
+    {
+     "id": "v1"
+    }
+   ]
+  },
+  "game": {
+   "id": "finish-the-verse",
+   "name": "Finish the Verse",
+   "config": {}
+  },
+  "group": "church",
+  "cards": {
+   "v1": {
+    "id": "v1",
+    "text": "The LORD is my shepherd…",
+    "answer": "…I shall not want.",
+    "tier": "clean",
+    "groups": [
+     "church"
+    ]
+   }
+  }
+ },
+ "actions": [
+  {
+   "type": "draw"
+  },
+  {
+   "type": "reveal"
+  }
+ ],
+ "expect": {
+  "gameId": "finish-the-verse",
+  "title": "Finish the Verse",
+  "headline": "Card 1",
+  "card": {
+   "text": "The LORD is my shepherd…",
+   "answer": "…I shall not want."
+  },
+  "cardHidden": false,
+  "remainingMs": null,
+  "scores": [],
+  "log": []
+ }
+}

@@ -1,0 +1,8692 @@
+{
+ "version": 1,
+ "games": [
+  {
+   "id": "charades",
+   "name": "Charades",
+   "groupNames": {
+    "church": "Bible Charades"
+   },
+   "tagline": "Phone on your forehead. Your team acts it out.",
+   "howToPlay": [
+    "Hold the phone on your forehead, screen facing your team.",
+    "Your team acts out the word without speaking.",
+    "Tilt down (or tap Got it) when you guess it, tilt up to pass.",
+    "Most correct in 60 seconds wins the round."
+   ],
+   "kind": "host",
+   "engine": "timedTeams",
+   "groups": [
+    "*"
+   ],
+   "modes": [
+    "solo",
+    "mirror"
+   ],
+   "phase": 1,
+   "config": {
+    "roundSeconds": 60,
+    "maxCardsPerRound": null,
+    "judgeAfterTime": false,
+    "roundsPerTeam": 3,
+    "scoring": {
+     "correct": 1,
+     "pass": 0,
+     "foul": 0
+    },
+    "tilt": true
+   }
+  },
+  {
+   "id": "forbidden-words",
+   "name": "Forbidden Words",
+   "tagline": "Describe the word. Don't say the banned ones.",
+   "howToPlay": [
+    "The describer sees a word and five banned words.",
+    "Get your team to say the word without using any banned word.",
+    "Said a banned word? The other team taps Foul: minus one point.",
+    "Most correct in 60 seconds wins the round."
+   ],
+   "kind": "host",
+   "engine": "timedTeams",
+   "groups": [
+    "*"
+   ],
+   "modes": [
+    "solo",
+    "mirror"
+   ],
+   "phase": 1,
+   "config": {
+    "roundSeconds": 60,
+    "maxCardsPerRound": null,
+    "judgeAfterTime": false,
+    "roundsPerTeam": 3,
+    "scoring": {
+     "correct": 1,
+     "pass": 0,
+     "foul": -1
+    },
+    "mirrorHidesCard": true
+   }
+  },
+  {
+   "id": "truth-or-dare",
+   "name": "Truth or Dare",
+   "groupNames": {
+    "office": "Truth or Task",
+    "church": "Truth or Task"
+   },
+   "tagline": "Answer honestly or take on the challenge.",
+   "howToPlay": [
+    "On your turn, choose Truth or Dare.",
+    "Answer the truth honestly, or complete the dare.",
+    "Skip if a card isn't right for your group.",
+    "Pass the phone to the next player."
+   ],
+   "kind": "host",
+   "engine": "deck",
+   "groups": [
+    "*"
+   ],
+   "modes": [
+    "solo",
+    "mirror"
+   ],
+   "phase": 1,
+   "config": {
+    "turnBased": true,
+    "kinds": [
+     "truth",
+     "dare"
+    ],
+    "kindLabels": {
+     "office": {
+      "dare": "Task"
+     },
+     "church": {
+      "dare": "Task"
+     }
+    }
+   }
+  },
+  {
+   "id": "never-have-i-ever",
+   "name": "Never Have I Ever",
+   "tagline": "Hold up five fingers. Fold one if you've done it.",
+   "howToPlay": [
+    "Everyone holds up five fingers.",
+    "Read the statement out loud.",
+    "If you HAVE done it, fold a finger.",
+    "Last person with fingers up wins."
+   ],
+   "kind": "host",
+   "engine": "deck",
+   "groups": [
+    "*"
+   ],
+   "modes": [
+    "solo",
+    "mirror"
+   ],
+   "phase": 1,
+   "config": {
+    "turnBased": false
+   }
+  },
+  {
+   "id": "would-you-rather",
+   "name": "Would You Rather",
+   "tagline": "Two options. Pick a side. Defend it.",
+   "howToPlay": [
+    "Read both options out loud.",
+    "Everyone points left or right on the count of three.",
+    "The smaller side has to defend their choice."
+   ],
+   "kind": "host",
+   "engine": "deck",
+   "groups": [
+    "*"
+   ],
+   "modes": [
+    "solo",
+    "mirror"
+   ],
+   "phase": 1,
+   "config": {
+    "turnBased": false
+   }
+  },
+  {
+   "id": "hot-seat",
+   "name": "Hot Seat",
+   "tagline": "One person. Rapid-fire questions. No dodging.",
+   "howToPlay": [
+    "One player sits in the hot seat.",
+    "Fire questions from the deck for 60 seconds.",
+    "They must answer every one, fast.",
+    "Then the next person takes the seat."
+   ],
+   "kind": "host",
+   "engine": "deck",
+   "groups": [
+    "*"
+   ],
+   "modes": [
+    "solo",
+    "mirror"
+   ],
+   "phase": 1,
+   "config": {
+    "turnBased": true,
+    "timerSeconds": 60
+   }
+  },
+  {
+   "id": "five-second",
+   "name": "5-Second Challenge",
+   "tagline": "Name three things. You've got five seconds.",
+   "howToPlay": [
+    "The player reads the challenge and the clock starts.",
+    "Name three things before the buzzer.",
+    "The group judges: Got it or Missed.",
+    "Highest score after all rounds wins."
+   ],
+   "kind": "host",
+   "engine": "timedTeams",
+   "groups": [
+    "*"
+   ],
+   "modes": [
+    "solo",
+    "mirror"
+   ],
+   "phase": 1,
+   "config": {
+    "roundSeconds": 5,
+    "maxCardsPerRound": 1,
+    "judgeAfterTime": true,
+    "roundsPerTeam": 5,
+    "scoring": {
+     "correct": 1,
+     "pass": 0,
+     "foul": 0
+    },
+    "playersNotTeams": true
+   }
+  },
+  {
+   "id": "draw-it",
+   "name": "Draw It",
+   "tagline": "Draw on paper. No letters. No numbers.",
+   "howToPlay": [
+    "The artist peeks at the word, then hides the phone.",
+    "Draw it on paper for your team: no letters, numbers or talking.",
+    "Tap Got it when your team guesses within 60 seconds.",
+    "Take turns being the artist."
+   ],
+   "kind": "host",
+   "engine": "timedTeams",
+   "groups": [
+    "*"
+   ],
+   "modes": [
+    "solo",
+    "mirror"
+   ],
+   "phase": 1,
+   "config": {
+    "roundSeconds": 60,
+    "maxCardsPerRound": 1,
+    "judgeAfterTime": false,
+    "roundsPerTeam": 4,
+    "scoring": {
+     "correct": 1,
+     "pass": 0,
+     "foul": 0
+    },
+    "mirrorHidesCard": true
+   }
+  },
+  {
+   "id": "finish-the-verse",
+   "name": "Finish the Verse",
+   "tagline": "Read the start. Who can finish the scripture?",
+   "howToPlay": [
+    "Read the first part of the verse out loud.",
+    "First to finish it correctly gets the point.",
+    "Tap Reveal to check the answer (KJV)."
+   ],
+   "kind": "host",
+   "engine": "deck",
+   "groups": [
+    "church"
+   ],
+   "modes": [
+    "solo",
+    "mirror"
+   ],
+   "phase": 1,
+   "config": {
+    "turnBased": false,
+    "reveal": true
+   }
+  },
+  {
+   "id": "toolkit",
+   "name": "Host Toolkit",
+   "tagline": "Teams, scores, timer, buzzer and a spinner.",
+   "howToPlay": [
+    "Everything a host needs to run any game, even ones that aren't in the app."
+   ],
+   "kind": "host",
+   "engine": "toolkit",
+   "groups": [
+    "*"
+   ],
+   "modes": [
+    "solo",
+    "mirror"
+   ],
+   "phase": 1
+  },
+  {
+   "id": "imposter",
+   "name": "Imposter",
+   "tagline": "Everyone knows the word, except one of you.",
+   "howToPlay": [
+    "Everyone joins on their own phone.",
+    "Everyone sees the same secret word, except the imposter, who only sees the category.",
+    "Take turns giving a one-word clue. Not too obvious!",
+    "Vote for who you think the imposter is.",
+    "If caught, the imposter can still win by guessing the word."
+   ],
+   "kind": "room",
+   "engine": "room",
+   "groups": [
+    "*"
+   ],
+   "modes": [
+    "party",
+    "remote"
+   ],
+   "phase": 2,
+   "config": {
+    "minPlayers": 3,
+    "needsDeck": true
+   }
+  },
+  {
+   "id": "most-likely-to",
+   "name": "Most Likely To",
+   "tagline": "Vote anonymously. Reveal the truth.",
+   "howToPlay": [
+    "Everyone joins on their own phone.",
+    "Read the prompt and vote for the person who fits best.",
+    "Votes are anonymous: only the totals are shown.",
+    "Whoever gets the most votes earns the title."
+   ],
+   "kind": "room",
+   "engine": "room",
+   "groups": [
+    "*"
+   ],
+   "modes": [
+    "party",
+    "remote"
+   ],
+   "phase": 2,
+   "config": {
+    "minPlayers": 3,
+    "needsDeck": true
+   }
+  },
+  {
+   "id": "two-truths",
+   "name": "Two Truths and a Lie",
+   "tagline": "Spot the lie.",
+   "howToPlay": [
+    "Everyone joins on their own phone.",
+    "Write two true things about yourself and one lie.",
+    "Each player takes the spotlight while everyone guesses the lie.",
+    "Guess right: +1. Fool someone: +1 for you."
+   ],
+   "kind": "room",
+   "engine": "room",
+   "groups": [
+    "*"
+   ],
+   "modes": [
+    "party",
+    "remote"
+   ],
+   "phase": 2,
+   "config": {
+    "minPlayers": 3,
+    "needsDeck": false
+   }
+  },
+  {
+   "id": "twenty-questions",
+   "name": "20 Questions",
+   "tagline": "Yes, no or maybe: twenty chances.",
+   "howToPlay": [],
+   "kind": "room",
+   "engine": null,
+   "groups": [
+    "*"
+   ],
+   "modes": [
+    "party",
+    "remote"
+   ],
+   "phase": 4
+  },
+  {
+   "id": "trivia",
+   "name": "Group Trivia",
+   "groupNames": {
+    "church": "Bible Trivia"
+   },
+   "tagline": "Live quiz, live leaderboard.",
+   "howToPlay": [],
+   "kind": "room",
+   "engine": null,
+   "groups": [
+    "*"
+   ],
+   "modes": [
+    "party",
+    "remote"
+   ],
+   "phase": 4
+  },
+  {
+   "id": "guess-the-colleague",
+   "name": "Guess the Colleague",
+   "tagline": "Who wrote that answer?",
+   "howToPlay": [],
+   "kind": "room",
+   "engine": null,
+   "groups": [
+    "office"
+   ],
+   "modes": [
+    "party",
+    "remote"
+   ],
+   "phase": 4
+  },
+  {
+   "id": "hot-takes",
+   "name": "Hot Takes",
+   "tagline": "Agree or disagree? Then defend it.",
+   "howToPlay": [],
+   "kind": "room",
+   "engine": null,
+   "groups": [
+    "campus",
+    "friends"
+   ],
+   "modes": [
+    "party",
+    "remote"
+   ],
+   "phase": 4
+  },
+  {
+   "id": "funny-answers",
+   "name": "Funny Answers",
+   "tagline": "Funniest answer wins the vote.",
+   "howToPlay": [],
+   "kind": "room",
+   "engine": null,
+   "groups": [
+    "friends",
+    "campus"
+   ],
+   "modes": [
+    "party",
+    "remote"
+   ],
+   "phase": 5
+  },
+  {
+   "id": "mafia",
+   "name": "Mafia",
+   "groupNames": {
+    "church": "Village & Spies",
+    "office": "Village & Spies"
+   },
+   "tagline": "The app narrates. Trust no one.",
+   "howToPlay": [],
+   "kind": "room",
+   "engine": null,
+   "groups": [
+    "*"
+   ],
+   "modes": [
+    "party"
+   ],
+   "phase": 5
+  }
+ ],
+ "decks": [
+  {
+   "id": "charades-classic",
+   "game": "charades",
+   "title": "Classic",
+   "groups": [
+    "*"
+   ],
+   "cards": [
+    {
+     "id": "charades-classic-d2617a42",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Brushing your teeth"
+    },
+    {
+     "id": "charades-classic-d4c6c75a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Riding a horse"
+    },
+    {
+     "id": "charades-classic-c23bfe86",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Changing a baby's diaper"
+    },
+    {
+     "id": "charades-classic-5dab9240",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Flying a kite"
+    },
+    {
+     "id": "charades-classic-f1977a07",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Washing a car"
+    },
+    {
+     "id": "charades-classic-fd79c9a4",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Climbing a mountain"
+    },
+    {
+     "id": "charades-classic-b284ef66",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Taking a selfie"
+    },
+    {
+     "id": "charades-classic-7e406f48",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Swimming"
+    },
+    {
+     "id": "charades-classic-0ab9a0f0",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Playing the guitar"
+    },
+    {
+     "id": "charades-classic-fc621da5",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Walking a dog"
+    },
+    {
+     "id": "charades-classic-f8d343a1",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Cooking pancakes"
+    },
+    {
+     "id": "charades-classic-abd33b00",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Getting a haircut"
+    },
+    {
+     "id": "charades-classic-dd659260",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Sneezing"
+    },
+    {
+     "id": "charades-classic-c42eecd5",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Fishing"
+    },
+    {
+     "id": "charades-classic-62a5fcc5",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Ironing clothes"
+    },
+    {
+     "id": "charades-classic-2b30785b",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Bowling"
+    },
+    {
+     "id": "charades-classic-a7be792b",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Doing push-ups"
+    },
+    {
+     "id": "charades-classic-0d6788ce",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Driving in traffic"
+    },
+    {
+     "id": "charades-classic-4d0c435e",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Riding a bicycle"
+    },
+    {
+     "id": "charades-classic-e151b008",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Blowing up a balloon"
+    },
+    {
+     "id": "charades-classic-623913f1",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Catching a bus"
+    },
+    {
+     "id": "charades-classic-a911519e",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Painting a wall"
+    },
+    {
+     "id": "charades-classic-62ade3a9",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Yoga"
+    },
+    {
+     "id": "charades-classic-09b2a8a4",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Rowing a boat"
+    },
+    {
+     "id": "charades-classic-440bc292",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Skipping rope"
+    },
+    {
+     "id": "charades-classic-2b4789de",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Making a phone call with bad network"
+    },
+    {
+     "id": "charades-classic-0b611965",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Opening a stuck jar"
+    },
+    {
+     "id": "charades-classic-fd3ca888",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Getting stung by a bee"
+    },
+    {
+     "id": "charades-classic-5f83e091",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Waiting for a lift"
+    },
+    {
+     "id": "charades-classic-c71b2243",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Dancing at a wedding"
+    },
+    {
+     "id": "charades-classic-bcde66a6",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Hanging laundry"
+    },
+    {
+     "id": "charades-classic-3528c41a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Playing football"
+    },
+    {
+     "id": "charades-classic-bb64fa1b",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Being a waiter"
+    },
+    {
+     "id": "charades-classic-66760515",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Stepping on Lego"
+    },
+    {
+     "id": "charades-classic-9284a650",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Looking for your keys"
+    },
+    {
+     "id": "charades-classic-a0543ec1",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Archery"
+    },
+    {
+     "id": "charades-classic-21c6c787",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Surfing"
+    },
+    {
+     "id": "charades-classic-8c043ec5",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Being a statue"
+    },
+    {
+     "id": "charades-classic-82d727a1",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Popcorn popping"
+    },
+    {
+     "id": "charades-classic-730af99f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Lion"
+    },
+    {
+     "id": "charades-classic-8d91d924",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Elephant"
+    },
+    {
+     "id": "charades-classic-57718c28",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Monkey"
+    },
+    {
+     "id": "charades-classic-e1dc1e1f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Penguin"
+    },
+    {
+     "id": "charades-classic-582d4ffb",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Snake"
+    },
+    {
+     "id": "charades-classic-1af54fcb",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Kangaroo"
+    },
+    {
+     "id": "charades-classic-34fd36bc",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Chicken"
+    },
+    {
+     "id": "charades-classic-73d1357f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Robot"
+    },
+    {
+     "id": "charades-classic-835720ff",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Zombie"
+    },
+    {
+     "id": "charades-classic-b2f85144",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Superhero"
+    },
+    {
+     "id": "charades-classic-aa217f5c",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Magician"
+    },
+    {
+     "id": "charades-classic-f816112c",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Astronaut"
+    },
+    {
+     "id": "charades-classic-c8b43881",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Pilot"
+    },
+    {
+     "id": "charades-classic-91c5cb32",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Doctor"
+    },
+    {
+     "id": "charades-classic-1a836c35",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Teacher"
+    },
+    {
+     "id": "charades-classic-616dd36e",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Firefighter"
+    },
+    {
+     "id": "charades-classic-246f4e95",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Chef"
+    },
+    {
+     "id": "charades-classic-0d906f2a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Photographer"
+    },
+    {
+     "id": "charades-classic-d56d3d3d",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Mime"
+    },
+    {
+     "id": "charades-classic-bd88b8c1",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Juggler"
+    },
+    {
+     "id": "charades-classic-32be5bef",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Referee"
+    }
+   ]
+  },
+  {
+   "id": "charades-movies-music",
+   "game": "charades",
+   "title": "Movies & Music",
+   "groups": [
+    "*"
+   ],
+   "cards": [
+    {
+     "id": "charades-movies-music-186cef04",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Singing in the shower"
+    },
+    {
+     "id": "charades-movies-music-f5cd42c2",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Air guitar solo"
+    },
+    {
+     "id": "charades-movies-music-6d62d0eb",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Playing the drums"
+    },
+    {
+     "id": "charades-movies-music-1f554aef",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "DJ at a party"
+    },
+    {
+     "id": "charades-movies-music-a835275f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Conducting an orchestra"
+    },
+    {
+     "id": "charades-movies-music-50e33dfd",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Karaoke"
+    },
+    {
+     "id": "charades-movies-music-cc2d2608",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Ballet dancer"
+    },
+    {
+     "id": "charades-movies-music-a38ad743",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Rock concert crowd"
+    },
+    {
+     "id": "charades-movies-music-f6b19934",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Boy band dance move"
+    },
+    {
+     "id": "charades-movies-music-349f63e0",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Opera singer"
+    },
+    {
+     "id": "charades-movies-music-d1120b7c",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Rapping"
+    },
+    {
+     "id": "charades-movies-music-cebfb80d",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Slow-motion action scene"
+    },
+    {
+     "id": "charades-movies-music-666533be",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Horror movie scream"
+    },
+    {
+     "id": "charades-movies-music-99c27bed",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Romantic movie ending"
+    },
+    {
+     "id": "charades-movies-music-5117c793",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Cowboy showdown"
+    },
+    {
+     "id": "charades-movies-music-cdfd1700",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Pirate"
+    },
+    {
+     "id": "charades-movies-music-a0402c4b",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Ninja"
+    },
+    {
+     "id": "charades-movies-music-c9b43af7",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Spy sneaking"
+    },
+    {
+     "id": "charades-movies-music-1c70dd7a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Dinosaur"
+    },
+    {
+     "id": "charades-movies-music-9ce48b82",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Shark attack"
+    },
+    {
+     "id": "charades-movies-music-08c170ef",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Alien landing"
+    },
+    {
+     "id": "charades-movies-music-e60c91b7",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Car chase"
+    },
+    {
+     "id": "charades-movies-music-2c3facfc",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Sword fight"
+    },
+    {
+     "id": "charades-movies-music-505c102a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Wizard casting a spell"
+    },
+    {
+     "id": "charades-movies-music-14a21f8d",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Vampire"
+    },
+    {
+     "id": "charades-movies-music-93ef4860",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Mummy"
+    },
+    {
+     "id": "charades-movies-music-79043050",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Detective"
+    },
+    {
+     "id": "charades-movies-music-a8192ad6",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Princess"
+    },
+    {
+     "id": "charades-movies-music-cd17325c",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Knight"
+    },
+    {
+     "id": "charades-movies-music-cec295e7",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Superhero landing"
+    },
+    {
+     "id": "charades-movies-music-239a970f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Talent show judge"
+    },
+    {
+     "id": "charades-movies-music-fe8564dc",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Red carpet pose"
+    },
+    {
+     "id": "charades-movies-music-1bce92c2",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Movie trailer voice"
+    },
+    {
+     "id": "charades-movies-music-15b088f3",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Popcorn at the cinema"
+    },
+    {
+     "id": "charades-movies-music-4e5bacbe",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Taking a bow"
+    }
+   ]
+  },
+  {
+   "id": "charades-bible",
+   "game": "charades",
+   "title": "Bible",
+   "groups": [
+    "church"
+   ],
+   "cards": [
+    {
+     "id": "charades-bible-d16129b6",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Noah building the ark"
+    },
+    {
+     "id": "charades-bible-699a8c78",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "David and Goliath"
+    },
+    {
+     "id": "charades-bible-83c9f2f9",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Jonah and the big fish"
+    },
+    {
+     "id": "charades-bible-83dd69e2",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Moses parting the Red Sea"
+    },
+    {
+     "id": "charades-bible-373320e1",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Daniel in the lions' den"
+    },
+    {
+     "id": "charades-bible-8334faad",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Adam and Eve"
+    },
+    {
+     "id": "charades-bible-067b208c",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Walls of Jericho falling"
+    },
+    {
+     "id": "charades-bible-1e621948",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Samson"
+    },
+    {
+     "id": "charades-bible-19fa7263",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Feeding the 5,000"
+    },
+    {
+     "id": "charades-bible-e511a9e4",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Jesus walking on water"
+    },
+    {
+     "id": "charades-bible-3af28d93",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "The Good Samaritan"
+    },
+    {
+     "id": "charades-bible-3a5cacbc",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "The Prodigal Son"
+    },
+    {
+     "id": "charades-bible-8e7c0bc6",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Zacchaeus up a tree"
+    },
+    {
+     "id": "charades-bible-c53535ce",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Baby Moses in a basket"
+    },
+    {
+     "id": "charades-bible-5039e98b",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "The burning bush"
+    },
+    {
+     "id": "charades-bible-4cd48f02",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Joseph's coat of many colours"
+    },
+    {
+     "id": "charades-bible-3e16f9a7",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Peter fishing"
+    },
+    {
+     "id": "charades-bible-cd07b336",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Turning water into wine"
+    },
+    {
+     "id": "charades-bible-7aed858f",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "The Last Supper"
+    },
+    {
+     "id": "charades-bible-c259cd11",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Paul's shipwreck"
+    },
+    {
+     "id": "charades-bible-5ba167bb",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Elijah and the chariot of fire"
+    },
+    {
+     "id": "charades-bible-093ec4a9",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Esther before the king"
+    },
+    {
+     "id": "charades-bible-8235d3d6",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Ruth gathering grain"
+    },
+    {
+     "id": "charades-bible-c4c29ad2",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "The Tower of Babel"
+    },
+    {
+     "id": "charades-bible-2327847f",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Lot's wife"
+    },
+    {
+     "id": "charades-bible-57ce0592",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Shepherds watching their flocks"
+    },
+    {
+     "id": "charades-bible-07fac17f",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Wise men following the star"
+    },
+    {
+     "id": "charades-bible-59fc1c78",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Lost sheep"
+    },
+    {
+     "id": "charades-bible-fbd0606a",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Mustard seed"
+    },
+    {
+     "id": "charades-bible-936618bf",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Baptism"
+    },
+    {
+     "id": "charades-bible-7dda9d2f",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Praying"
+    },
+    {
+     "id": "charades-bible-1cf36295",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Choir singing"
+    },
+    {
+     "id": "charades-bible-58fb323d",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Collection plate"
+    },
+    {
+     "id": "charades-bible-a58000f1",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Pastor preaching"
+    },
+    {
+     "id": "charades-bible-d16482e8",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Ushering"
+    },
+    {
+     "id": "charades-bible-83a5901b",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Clapping during praise and worship"
+    }
+   ]
+  },
+  {
+   "id": "charades-office",
+   "game": "charades",
+   "title": "Office Life",
+   "groups": [
+    "office"
+   ],
+   "cards": [
+    {
+     "id": "charades-office-cedf98d3",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Printer jam"
+    },
+    {
+     "id": "charades-office-66c6aa26",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Video call on mute"
+    },
+    {
+     "id": "charades-office-e35cc124",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Reply all"
+    },
+    {
+     "id": "charades-office-511196a6",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Coffee break"
+    },
+    {
+     "id": "charades-office-4c063d89",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Presentation with a broken projector"
+    },
+    {
+     "id": "charades-office-2bff8fb5",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Monday morning"
+    },
+    {
+     "id": "charades-office-5d3df8d6",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Friday afternoon"
+    },
+    {
+     "id": "charades-office-0667bdc2",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Deadline panic"
+    },
+    {
+     "id": "charades-office-3aa27498",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Typing very fast"
+    },
+    {
+     "id": "charades-office-c9ec2705",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Swivel chair race"
+    },
+    {
+     "id": "charades-office-d2c446c4",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Team building"
+    },
+    {
+     "id": "charades-office-ab070ec4",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Fire drill"
+    },
+    {
+     "id": "charades-office-3551d072",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Office birthday cake"
+    },
+    {
+     "id": "charades-office-c84ecb6d",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Lost Wi-Fi"
+    },
+    {
+     "id": "charades-office-d52f2863",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Signing a contract"
+    },
+    {
+     "id": "charades-office-a8a9baff",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Job interview"
+    },
+    {
+     "id": "charades-office-ec251d11",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Boss walking past"
+    },
+    {
+     "id": "charades-office-ebdbf0cf",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Hiding a snack"
+    },
+    {
+     "id": "charades-office-d968e116",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Stapler"
+    },
+    {
+     "id": "charades-office-69cd7352",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Elevator small talk"
+    },
+    {
+     "id": "charades-office-6a405d81",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Payday"
+    },
+    {
+     "id": "charades-office-97d4ddef",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Whiteboard brainstorm"
+    },
+    {
+     "id": "charades-office-f3eeaee0",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Out of office"
+    },
+    {
+     "id": "charades-office-4e4f9879",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Spreadsheet"
+    },
+    {
+     "id": "charades-office-9196bc8b",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Water cooler gossip"
+    },
+    {
+     "id": "charades-office-42afb6cd",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Getting promoted"
+    },
+    {
+     "id": "charades-office-cddb75cf",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Leaving early quietly"
+    },
+    {
+     "id": "charades-office-99abf20f",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Inbox zero"
+    }
+   ]
+  },
+  {
+   "id": "charades-campus",
+   "game": "charades",
+   "title": "Campus Life",
+   "groups": [
+    "campus"
+   ],
+   "cards": [
+    {
+     "id": "charades-campus-22fed722",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Night before the exam"
+    },
+    {
+     "id": "charades-campus-04a79246",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Sleeping in a lecture"
+    },
+    {
+     "id": "charades-campus-eb3e6d89",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Group project"
+    },
+    {
+     "id": "charades-campus-a8532270",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Library"
+    },
+    {
+     "id": "charades-campus-2c9a19d1",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Graduation"
+    },
+    {
+     "id": "charades-campus-f83f72a5",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Hostel queue for the bathroom"
+    },
+    {
+     "id": "charades-campus-422e57fe",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Instant noodles"
+    },
+    {
+     "id": "charades-campus-39a22092",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Late for class"
+    },
+    {
+     "id": "charades-campus-c0be16c5",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Borrowing notes"
+    },
+    {
+     "id": "charades-campus-5f5bd431",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Lecturer cancelling class"
+    },
+    {
+     "id": "charades-campus-95add84b",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Results day"
+    },
+    {
+     "id": "charades-campus-fc39f05f",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Orientation day"
+    },
+    {
+     "id": "charades-campus-040a1327",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Roommate snoring"
+    },
+    {
+     "id": "charades-campus-434df9e0",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Laundry day"
+    },
+    {
+     "id": "charades-campus-bf956f73",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Running out of data"
+    },
+    {
+     "id": "charades-campus-b6122cdf",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Campus crush"
+    },
+    {
+     "id": "charades-campus-5d46ec60",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Taking notes"
+    },
+    {
+     "id": "charades-campus-405db1e0",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Raising your hand"
+    },
+    {
+     "id": "charades-campus-605be78b",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Cramming"
+    },
+    {
+     "id": "charades-campus-c92bd778",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Group selfie"
+    },
+    {
+     "id": "charades-campus-c01c0ae1",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Student budget"
+    },
+    {
+     "id": "charades-campus-0d5e9198",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Power cut during assignment"
+    },
+    {
+     "id": "charades-campus-8c82be84",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Fresher"
+    },
+    {
+     "id": "charades-campus-06f9c789",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Final year project"
+    },
+    {
+     "id": "charades-campus-0720a042",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Sneaking in after curfew"
+    },
+    {
+     "id": "charades-campus-55d96925",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "The morning after a party"
+    }
+   ]
+  },
+  {
+   "id": "draw-classic",
+   "game": "draw-it",
+   "title": "Classic",
+   "groups": [
+    "*"
+   ],
+   "cards": [
+    {
+     "id": "draw-classic-081bf8ba",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Bicycle"
+    },
+    {
+     "id": "draw-classic-5c15be49",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Rainbow"
+    },
+    {
+     "id": "draw-classic-7a0f5fbe",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Snowman"
+    },
+    {
+     "id": "draw-classic-b65fec19",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Lighthouse"
+    },
+    {
+     "id": "draw-classic-5fbbf45e",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Spider web"
+    },
+    {
+     "id": "draw-classic-b21f8d5d",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Volcano"
+    },
+    {
+     "id": "draw-classic-50553805",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Pizza"
+    },
+    {
+     "id": "draw-classic-0fbc72c0",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Birthday cake"
+    },
+    {
+     "id": "draw-classic-ef623a05",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Umbrella"
+    },
+    {
+     "id": "draw-classic-2c8f7a75",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Rocket"
+    },
+    {
+     "id": "draw-classic-e0d61e79",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Castle"
+    },
+    {
+     "id": "draw-classic-ef6886ae",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Octopus"
+    },
+    {
+     "id": "draw-classic-bb50feb6",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Traffic light"
+    },
+    {
+     "id": "draw-classic-045830e7",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Sunglasses"
+    },
+    {
+     "id": "draw-classic-b7b94c2a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Tornado"
+    },
+    {
+     "id": "draw-classic-82a33360",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Mermaid"
+    },
+    {
+     "id": "draw-classic-467435c9",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Ladder"
+    },
+    {
+     "id": "draw-classic-c13811f2",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Treasure map"
+    },
+    {
+     "id": "draw-classic-0f2e074f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Hot air balloon"
+    },
+    {
+     "id": "draw-classic-f9ce5d9c",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Scarecrow"
+    },
+    {
+     "id": "draw-classic-cb5a0399",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Waterfall"
+    },
+    {
+     "id": "draw-classic-dd29c103",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Toothbrush"
+    },
+    {
+     "id": "draw-classic-8bd4939d",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Igloo"
+    },
+    {
+     "id": "draw-classic-9d6a5d6a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Haunted house"
+    },
+    {
+     "id": "draw-classic-2aa5cd2b",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Football stadium"
+    },
+    {
+     "id": "draw-classic-037e5ccf",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Giraffe"
+    },
+    {
+     "id": "draw-classic-5d4a9704",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Butterfly"
+    },
+    {
+     "id": "draw-classic-1e127109",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Train"
+    },
+    {
+     "id": "draw-classic-fea3910c",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Island"
+    },
+    {
+     "id": "draw-classic-76250725",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Fireworks"
+    },
+    {
+     "id": "draw-classic-cc1ebe3e",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Dragon"
+    },
+    {
+     "id": "draw-classic-9e038687",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Pyramid"
+    },
+    {
+     "id": "draw-classic-90852ebe",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Ice cream"
+    },
+    {
+     "id": "draw-classic-bb5f80fd",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Clock"
+    },
+    {
+     "id": "draw-classic-b54055d4",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Anchor"
+    },
+    {
+     "id": "draw-classic-1e839906",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Cactus"
+    },
+    {
+     "id": "draw-classic-e74c7b6e",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Camera"
+    },
+    {
+     "id": "draw-classic-d8134330",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Bridge"
+    },
+    {
+     "id": "draw-classic-c1595930",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Crown"
+    },
+    {
+     "id": "draw-classic-73d1357f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Robot"
+    }
+   ]
+  },
+  {
+   "id": "draw-bible",
+   "game": "draw-it",
+   "title": "Bible",
+   "groups": [
+    "church"
+   ],
+   "cards": [
+    {
+     "id": "draw-bible-5a399019",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Noah's ark"
+    },
+    {
+     "id": "draw-bible-a9bf9ae2",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Burning bush"
+    },
+    {
+     "id": "draw-bible-3b464baa",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Ten Commandments"
+    },
+    {
+     "id": "draw-bible-3d4c068f",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Manger"
+    },
+    {
+     "id": "draw-bible-cd74d83e",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Star of Bethlehem"
+    },
+    {
+     "id": "draw-bible-f22d8f54",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Five loaves and two fish"
+    },
+    {
+     "id": "draw-bible-fa99cdce",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Slingshot"
+    },
+    {
+     "id": "draw-bible-3c30fb29",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Big fish"
+    },
+    {
+     "id": "draw-bible-9d3b2d38",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Rainbow promise"
+    },
+    {
+     "id": "draw-bible-383c8ef3",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Tower of Babel"
+    },
+    {
+     "id": "draw-bible-5dfcecf9",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Crown of thorns"
+    },
+    {
+     "id": "draw-bible-626ba2ec",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Empty tomb"
+    },
+    {
+     "id": "draw-bible-59fc1c78",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Lost sheep"
+    },
+    {
+     "id": "draw-bible-ec1d3b5b",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Lamp"
+    },
+    {
+     "id": "draw-bible-b589dba2",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Shepherd's staff"
+    },
+    {
+     "id": "draw-bible-34ad328a",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Angel"
+    }
+   ]
+  },
+  {
+   "id": "draw-office",
+   "game": "draw-it",
+   "title": "Office",
+   "groups": [
+    "office"
+   ],
+   "cards": [
+    {
+     "id": "draw-office-8864914d",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Laptop"
+    },
+    {
+     "id": "draw-office-46e6280e",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Coffee mug"
+    },
+    {
+     "id": "draw-office-da634fe5",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Org chart"
+    },
+    {
+     "id": "draw-office-45e821bd",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Paper clip"
+    },
+    {
+     "id": "draw-office-a05bcc85",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Meeting room"
+    },
+    {
+     "id": "draw-office-fc2132d9",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Pie chart"
+    },
+    {
+     "id": "draw-office-006ecdc6",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Handshake"
+    },
+    {
+     "id": "draw-office-9e52653f",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Calendar"
+    },
+    {
+     "id": "draw-office-b391d999",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Name badge"
+    },
+    {
+     "id": "draw-office-a4905bbd",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Desk plant"
+    },
+    {
+     "id": "draw-office-43352167",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Email"
+    },
+    {
+     "id": "draw-office-3b80190a",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Promotion"
+    },
+    {
+     "id": "draw-office-d6ba1263",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Briefcase"
+    },
+    {
+     "id": "draw-office-866bde7b",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Sticky notes"
+    },
+    {
+     "id": "draw-office-fea3c833",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Rush hour"
+    }
+   ]
+  },
+  {
+   "id": "verse-kjv",
+   "game": "finish-the-verse",
+   "title": "Famous Verses (KJV)",
+   "groups": [
+    "church"
+   ],
+   "cards": [
+    {
+     "id": "verse-kjv-fa6aef2a",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "In the beginning God created…",
+     "answer": "…the heaven and the earth. (Genesis 1:1)"
+    },
+    {
+     "id": "verse-kjv-a4eaa59e",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "For God so loved the world, that he gave his only begotten Son…",
+     "answer": "…that whosoever believeth in him should not perish, but have everlasting life. (John 3:16)"
+    },
+    {
+     "id": "verse-kjv-ad0e5e4a",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "The LORD is my shepherd…",
+     "answer": "…I shall not want. (Psalm 23:1)"
+    },
+    {
+     "id": "verse-kjv-7c0f008d",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "I can do all things…",
+     "answer": "…through Christ which strengtheneth me. (Philippians 4:13)"
+    },
+    {
+     "id": "verse-kjv-f46f9cdf",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Trust in the LORD with all thine heart…",
+     "answer": "…and lean not unto thine own understanding. (Proverbs 3:5)"
+    },
+    {
+     "id": "verse-kjv-d557e959",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "And we know that all things work together for good…",
+     "answer": "…to them that love God, to them who are the called according to his purpose. (Romans 8:28)"
+    },
+    {
+     "id": "verse-kjv-67798d8f",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "But seek ye first the kingdom of God, and his righteousness…",
+     "answer": "…and all these things shall be added unto you. (Matthew 6:33)"
+    },
+    {
+     "id": "verse-kjv-d9681e28",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "But they that wait upon the LORD shall renew their strength…",
+     "answer": "…they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint. (Isaiah 40:31)"
+    },
+    {
+     "id": "verse-kjv-9edadebd",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Thy word is a lamp unto my feet…",
+     "answer": "…and a light unto my path. (Psalm 119:105)"
+    },
+    {
+     "id": "verse-kjv-b33a9dee",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Ye are the light of the world…",
+     "answer": "…A city that is set on an hill cannot be hid. (Matthew 5:14)"
+    },
+    {
+     "id": "verse-kjv-bd09663a",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "For all have sinned…",
+     "answer": "…and come short of the glory of God. (Romans 3:23)"
+    },
+    {
+     "id": "verse-kjv-da1d3011",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Jesus saith unto him, I am the way…",
+     "answer": "…the truth, and the life: no man cometh unto the Father, but by me. (John 14:6)"
+    },
+    {
+     "id": "verse-kjv-054dc7bf",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Now faith is the substance of things hoped for…",
+     "answer": "…the evidence of things not seen. (Hebrews 11:1)"
+    },
+    {
+     "id": "verse-kjv-c12ff614",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Be still…",
+     "answer": "…and know that I am God. (Psalm 46:10)"
+    },
+    {
+     "id": "verse-kjv-0f04a770",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Train up a child in the way he should go…",
+     "answer": "…and when he is old, he will not depart from it. (Proverbs 22:6)"
+    },
+    {
+     "id": "verse-kjv-dc5feae1",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "For by grace are ye saved through faith…",
+     "answer": "…and that not of yourselves: it is the gift of God. (Ephesians 2:8)"
+    },
+    {
+     "id": "verse-kjv-c1117f95",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "For the wages of sin is death…",
+     "answer": "…but the gift of God is eternal life through Jesus Christ our Lord. (Romans 6:23)"
+    },
+    {
+     "id": "verse-kjv-d37af327",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "This is the day which the LORD hath made…",
+     "answer": "…we will rejoice and be glad in it. (Psalm 118:24)"
+    },
+    {
+     "id": "verse-kjv-f77968da",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Come unto me, all ye that labour and are heavy laden…",
+     "answer": "…and I will give you rest. (Matthew 11:28)"
+    },
+    {
+     "id": "verse-kjv-ff4be8d6",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "For God hath not given us the spirit of fear…",
+     "answer": "…but of power, and of love, and of a sound mind. (2 Timothy 1:7)"
+    },
+    {
+     "id": "verse-kjv-5697671e",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "In the beginning was the Word…",
+     "answer": "…and the Word was with God, and the Word was God. (John 1:1)"
+    },
+    {
+     "id": "verse-kjv-fa1a98b5",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "The LORD is my light and my salvation…",
+     "answer": "…whom shall I fear? (Psalm 27:1)"
+    },
+    {
+     "id": "verse-kjv-b330da2d",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "The name of the LORD is a strong tower…",
+     "answer": "…the righteous runneth into it, and is safe. (Proverbs 18:10)"
+    },
+    {
+     "id": "verse-kjv-938d9c7b",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "O taste and see…",
+     "answer": "…that the LORD is good: blessed is the man that trusteth in him. (Psalm 34:8)"
+    },
+    {
+     "id": "verse-kjv-f3b08e49",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Ask, and it shall be given you…",
+     "answer": "…seek, and ye shall find; knock, and it shall be opened unto you. (Matthew 7:7)"
+    },
+    {
+     "id": "verse-kjv-e0126df5",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "He that loveth not knoweth not God…",
+     "answer": "…for God is love. (1 John 4:8)"
+    },
+    {
+     "id": "verse-kjv-278b3505",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Delight thyself also in the LORD…",
+     "answer": "…and he shall give thee the desires of thine heart. (Psalm 37:4)"
+    },
+    {
+     "id": "verse-kjv-789d0f31",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Jesus Christ the same yesterday…",
+     "answer": "…and to day, and for ever. (Hebrews 13:8)"
+    },
+    {
+     "id": "verse-kjv-857c0b38",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "I will lift up mine eyes unto the hills…",
+     "answer": "…from whence cometh my help. (Psalm 121:1)"
+    },
+    {
+     "id": "verse-kjv-c794c8a0",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "With men this is impossible…",
+     "answer": "…but with God all things are possible. (Matthew 19:26)"
+    },
+    {
+     "id": "verse-kjv-dbfc3e95",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Commit thy works unto the LORD…",
+     "answer": "…and thy thoughts shall be established. (Proverbs 16:3)"
+    },
+    {
+     "id": "verse-kjv-8e137312",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Be not overcome of evil…",
+     "answer": "…but overcome evil with good. (Romans 12:21)"
+    },
+    {
+     "id": "verse-kjv-bc1272e3",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Go ye into all the world…",
+     "answer": "…and preach the gospel to every creature. (Mark 16:15)"
+    },
+    {
+     "id": "verse-kjv-f35fa956",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "For I know the thoughts that I think toward you, saith the LORD…",
+     "answer": "…thoughts of peace, and not of evil, to give you an expected end. (Jeremiah 29:11)"
+    }
+   ]
+  },
+  {
+   "id": "five-classic",
+   "game": "five-second",
+   "title": "Classic",
+   "groups": [
+    "*"
+   ],
+   "cards": [
+    {
+     "id": "five-classic-b0c02372",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 fruits"
+    },
+    {
+     "id": "five-classic-d4e34e1e",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 countries in Africa"
+    },
+    {
+     "id": "five-classic-dd5de554",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 things in a kitchen"
+    },
+    {
+     "id": "five-classic-24e00d11",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 football clubs"
+    },
+    {
+     "id": "five-classic-2ef27d6a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 colours of the rainbow"
+    },
+    {
+     "id": "five-classic-333ecdab",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 things that are cold"
+    },
+    {
+     "id": "five-classic-93274e0b",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 musical instruments"
+    },
+    {
+     "id": "five-classic-269ab139",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 car brands"
+    },
+    {
+     "id": "five-classic-a1739383",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 things you take on holiday"
+    },
+    {
+     "id": "five-classic-f24cab91",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 animals that live in water"
+    },
+    {
+     "id": "five-classic-b8094904",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 superheroes"
+    },
+    {
+     "id": "five-classic-6cca705f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 types of shoes"
+    },
+    {
+     "id": "five-classic-de00fc38",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 things that fly"
+    },
+    {
+     "id": "five-classic-baa8c20c",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 board games"
+    },
+    {
+     "id": "five-classic-a7ae9362",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 capital cities"
+    },
+    {
+     "id": "five-classic-35eb08a7",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 breakfast foods"
+    },
+    {
+     "id": "five-classic-c0447a5a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 things in a bathroom"
+    },
+    {
+     "id": "five-classic-6633ee82",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 jobs that wear uniforms"
+    },
+    {
+     "id": "five-classic-d3e05f0a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 social media apps"
+    },
+    {
+     "id": "five-classic-206f371d",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 vegetables"
+    },
+    {
+     "id": "five-classic-fd132eb7",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 things that are round"
+    },
+    {
+     "id": "five-classic-baceabf5",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 famous singers"
+    },
+    {
+     "id": "five-classic-a321cc6f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 cartoon characters"
+    },
+    {
+     "id": "five-classic-dac432bc",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 things you plug in"
+    },
+    {
+     "id": "five-classic-0398e369",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 sports played with a ball"
+    },
+    {
+     "id": "five-classic-85973942",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 desserts"
+    },
+    {
+     "id": "five-classic-0d3c8a24",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 things you find at a wedding"
+    },
+    {
+     "id": "five-classic-05eebabc",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 planets"
+    },
+    {
+     "id": "five-classic-fbd06125",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 things that are yellow"
+    },
+    {
+     "id": "five-classic-a0a4f5e4",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 languages"
+    },
+    {
+     "id": "five-classic-86e69977",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 birds"
+    },
+    {
+     "id": "five-classic-572eb45f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 things in a classroom"
+    },
+    {
+     "id": "five-classic-b96de50e",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Name 3 pickup lines"
+    },
+    {
+     "id": "five-classic-0aa05373",
+     "tier": "regular",
+     "groups": [
+      "*"
+     ],
+     "text": "Name 3 excuses for being late"
+    },
+    {
+     "id": "five-classic-238942cf",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Name 3 reasons to break up with someone"
+    },
+    {
+     "id": "five-classic-20b605f9",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Name 3 things you'd never say on a first date"
+    },
+    {
+     "id": "five-classic-638d1e9a",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Name 3 things you'd never post on your status"
+    }
+   ]
+  },
+  {
+   "id": "five-bible",
+   "game": "five-second",
+   "title": "Bible",
+   "groups": [
+    "church"
+   ],
+   "cards": [
+    {
+     "id": "five-bible-aabc963b",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Name 3 books of the Bible"
+    },
+    {
+     "id": "five-bible-6a948cc0",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Name 3 of the twelve disciples"
+    },
+    {
+     "id": "five-bible-61f993ab",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Name 3 animals in Noah's ark"
+    },
+    {
+     "id": "five-bible-c6797fc3",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Name 3 kings in the Bible"
+    },
+    {
+     "id": "five-bible-8abd5b35",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Name 3 women in the Bible"
+    },
+    {
+     "id": "five-bible-19ad6ff8",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Name 3 miracles of Jesus"
+    },
+    {
+     "id": "five-bible-6bc37c8a",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Name 3 of the Ten Commandments"
+    },
+    {
+     "id": "five-bible-0076976d",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Name 3 parables"
+    },
+    {
+     "id": "five-bible-370dbd52",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Name 3 prophets"
+    },
+    {
+     "id": "five-bible-3342480d",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Name 3 fruits of the Spirit"
+    },
+    {
+     "id": "five-bible-e00ef0c1",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Name 3 places in the Bible"
+    },
+    {
+     "id": "five-bible-eb50d122",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Name 3 hymns"
+    },
+    {
+     "id": "five-bible-5892d03e",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Name 3 plagues of Egypt"
+    },
+    {
+     "id": "five-bible-6ab730aa",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Name 3 sons of Jacob"
+    },
+    {
+     "id": "five-bible-e32ccccb",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Name 3 books written by Paul"
+    }
+   ]
+  },
+  {
+   "id": "five-office",
+   "game": "five-second",
+   "title": "Office",
+   "groups": [
+    "office"
+   ],
+   "cards": [
+    {
+     "id": "five-office-f66f21b1",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Name 3 things on your desk"
+    },
+    {
+     "id": "five-office-71b0e37f",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Name 3 job titles"
+    },
+    {
+     "id": "five-office-c33da2d4",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Name 3 apps used at work"
+    },
+    {
+     "id": "five-office-16f6cc88",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Name 3 excuses for missing a meeting"
+    },
+    {
+     "id": "five-office-3be5a650",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Name 3 office snacks"
+    },
+    {
+     "id": "five-office-51a43ba8",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Name 3 things you do on a call while muted"
+    },
+    {
+     "id": "five-office-2f1918a7",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Name 3 famous companies"
+    },
+    {
+     "id": "five-office-aedaa058",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Name 3 things in a meeting room"
+    },
+    {
+     "id": "five-office-c58853c5",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Name 3 words that mean 'busy'"
+    },
+    {
+     "id": "five-office-f07e7b29",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Name 3 public holidays"
+    }
+   ]
+  },
+  {
+   "id": "forbidden-classic",
+   "game": "forbidden-words",
+   "title": "Classic",
+   "groups": [
+    "*"
+   ],
+   "cards": [
+    {
+     "id": "forbidden-classic-50553805",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Pizza",
+     "banned": [
+      "cheese",
+      "slice",
+      "Italian",
+      "delivery",
+      "pepperoni"
+     ]
+    },
+    {
+     "id": "forbidden-classic-c6aedde8",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Beach",
+     "banned": [
+      "sand",
+      "sea",
+      "waves",
+      "sun",
+      "swim"
+     ]
+    },
+    {
+     "id": "forbidden-classic-c150b74c",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Birthday",
+     "banned": [
+      "cake",
+      "party",
+      "candles",
+      "age",
+      "gift"
+     ]
+    },
+    {
+     "id": "forbidden-classic-91c5cb32",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Doctor",
+     "banned": [
+      "hospital",
+      "sick",
+      "nurse",
+      "medicine",
+      "patient"
+     ]
+    },
+    {
+     "id": "forbidden-classic-4930944f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Phone",
+     "banned": [
+      "call",
+      "mobile",
+      "screen",
+      "text",
+      "ring"
+     ]
+    },
+    {
+     "id": "forbidden-classic-5f6d2198",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Football",
+     "banned": [
+      "ball",
+      "goal",
+      "kick",
+      "match",
+      "team"
+     ]
+    },
+    {
+     "id": "forbidden-classic-7c260697",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Wedding",
+     "banned": [
+      "bride",
+      "groom",
+      "marry",
+      "ring",
+      "dress"
+     ]
+    },
+    {
+     "id": "forbidden-classic-09d001f3",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Rain",
+     "banned": [
+      "water",
+      "umbrella",
+      "cloud",
+      "wet",
+      "weather"
+     ]
+    },
+    {
+     "id": "forbidden-classic-c9bc0450",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Airport",
+     "banned": [
+      "plane",
+      "fly",
+      "travel",
+      "passport",
+      "luggage"
+     ]
+    },
+    {
+     "id": "forbidden-classic-1a836c35",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Teacher",
+     "banned": [
+      "school",
+      "class",
+      "students",
+      "lesson",
+      "exam"
+     ]
+    },
+    {
+     "id": "forbidden-classic-bd20ff39",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Chocolate",
+     "banned": [
+      "sweet",
+      "brown",
+      "cocoa",
+      "bar",
+      "candy"
+     ]
+    },
+    {
+     "id": "forbidden-classic-2fa62ca8",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Sleep",
+     "banned": [
+      "bed",
+      "night",
+      "tired",
+      "dream",
+      "pillow"
+     ]
+    },
+    {
+     "id": "forbidden-classic-584a1d74",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Music",
+     "banned": [
+      "song",
+      "listen",
+      "sing",
+      "beat",
+      "radio"
+     ]
+    },
+    {
+     "id": "forbidden-classic-b34b4bef",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Money",
+     "banned": [
+      "cash",
+      "bank",
+      "pay",
+      "rich",
+      "spend"
+     ]
+    },
+    {
+     "id": "forbidden-classic-ba872bcf",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Kitchen",
+     "banned": [
+      "cook",
+      "food",
+      "stove",
+      "fridge",
+      "room"
+     ]
+    },
+    {
+     "id": "forbidden-classic-4b6dbda9",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Dog",
+     "banned": [
+      "bark",
+      "pet",
+      "puppy",
+      "bone",
+      "walk"
+     ]
+    },
+    {
+     "id": "forbidden-classic-58644560",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Moon",
+     "banned": [
+      "night",
+      "sky",
+      "star",
+      "full",
+      "space"
+     ]
+    },
+    {
+     "id": "forbidden-classic-58c1fbf3",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Shoes",
+     "banned": [
+      "feet",
+      "wear",
+      "laces",
+      "sneakers",
+      "walk"
+     ]
+    },
+    {
+     "id": "forbidden-classic-8368886f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Movie",
+     "banned": [
+      "film",
+      "cinema",
+      "watch",
+      "actor",
+      "popcorn"
+     ]
+    },
+    {
+     "id": "forbidden-classic-90852ebe",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Ice cream",
+     "banned": [
+      "cold",
+      "cone",
+      "sweet",
+      "vanilla",
+      "scoop"
+     ]
+    },
+    {
+     "id": "forbidden-classic-4b589266",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Traffic",
+     "banned": [
+      "cars",
+      "road",
+      "jam",
+      "late",
+      "lights"
+     ]
+    },
+    {
+     "id": "forbidden-classic-429867bb",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Holiday",
+     "banned": [
+      "vacation",
+      "travel",
+      "break",
+      "trip",
+      "relax"
+     ]
+    },
+    {
+     "id": "forbidden-classic-e15532ad",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Selfie",
+     "banned": [
+      "photo",
+      "camera",
+      "picture",
+      "phone",
+      "pose"
+     ]
+    },
+    {
+     "id": "forbidden-classic-a8532270",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Library",
+     "banned": [
+      "books",
+      "read",
+      "quiet",
+      "borrow",
+      "study"
+     ]
+    },
+    {
+     "id": "forbidden-classic-1d247ee2",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Mirror",
+     "banned": [
+      "reflection",
+      "glass",
+      "look",
+      "bathroom",
+      "face"
+     ]
+    },
+    {
+     "id": "forbidden-classic-515cb682",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Grandmother",
+     "banned": [
+      "old",
+      "family",
+      "mother",
+      "parent",
+      "grandma"
+     ]
+    },
+    {
+     "id": "forbidden-classic-081bf8ba",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Bicycle",
+     "banned": [
+      "ride",
+      "wheels",
+      "pedal",
+      "bike",
+      "cycle"
+     ]
+    },
+    {
+     "id": "forbidden-classic-9cd96b85",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Bread",
+     "banned": [
+      "loaf",
+      "bake",
+      "toast",
+      "sandwich",
+      "slice"
+     ]
+    },
+    {
+     "id": "forbidden-classic-0ed762f9",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Fire",
+     "banned": [
+      "hot",
+      "burn",
+      "flame",
+      "smoke",
+      "camp"
+     ]
+    },
+    {
+     "id": "forbidden-classic-b2f85144",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Superhero",
+     "banned": [
+      "power",
+      "cape",
+      "save",
+      "villain",
+      "fly"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "forbidden-bible",
+   "game": "forbidden-words",
+   "title": "Bible",
+   "groups": [
+    "church"
+   ],
+   "cards": [
+    {
+     "id": "forbidden-bible-0560fd6b",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Noah",
+     "banned": [
+      "ark",
+      "flood",
+      "animals",
+      "rain",
+      "boat"
+     ]
+    },
+    {
+     "id": "forbidden-bible-bf02c992",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Moses",
+     "banned": [
+      "Red Sea",
+      "Egypt",
+      "commandments",
+      "Pharaoh",
+      "staff"
+     ]
+    },
+    {
+     "id": "forbidden-bible-8aba8bfd",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "David",
+     "banned": [
+      "Goliath",
+      "king",
+      "sling",
+      "shepherd",
+      "psalms"
+     ]
+    },
+    {
+     "id": "forbidden-bible-a9bd7d9b",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Christmas",
+     "banned": [
+      "Jesus",
+      "birth",
+      "December",
+      "manger",
+      "Santa"
+     ]
+    },
+    {
+     "id": "forbidden-bible-3cc6086b",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Easter",
+     "banned": [
+      "resurrection",
+      "cross",
+      "tomb",
+      "risen",
+      "egg"
+     ]
+    },
+    {
+     "id": "forbidden-bible-e4b745ca",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Prayer",
+     "banned": [
+      "pray",
+      "God",
+      "amen",
+      "talk",
+      "kneel"
+     ]
+    },
+    {
+     "id": "forbidden-bible-10760fb4",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Choir",
+     "banned": [
+      "sing",
+      "songs",
+      "voices",
+      "church",
+      "hymn"
+     ]
+    },
+    {
+     "id": "forbidden-bible-34ad328a",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Angel",
+     "banned": [
+      "wings",
+      "heaven",
+      "Gabriel",
+      "halo",
+      "messenger"
+     ]
+    },
+    {
+     "id": "forbidden-bible-6e767fd9",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Jonah",
+     "banned": [
+      "whale",
+      "fish",
+      "Nineveh",
+      "swallowed",
+      "three days"
+     ]
+    },
+    {
+     "id": "forbidden-bible-a8d1d11f",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Eden",
+     "banned": [
+      "garden",
+      "Adam",
+      "Eve",
+      "apple",
+      "serpent"
+     ]
+    },
+    {
+     "id": "forbidden-bible-95277db3",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Disciples",
+     "banned": [
+      "twelve",
+      "Peter",
+      "followers",
+      "Jesus",
+      "apostles"
+     ]
+    },
+    {
+     "id": "forbidden-bible-c8315757",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Bethlehem",
+     "banned": [
+      "born",
+      "town",
+      "Jesus",
+      "manger",
+      "star"
+     ]
+    },
+    {
+     "id": "forbidden-bible-04decca5",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Tithe",
+     "banned": [
+      "ten",
+      "percent",
+      "offering",
+      "money",
+      "give"
+     ]
+    },
+    {
+     "id": "forbidden-bible-a081ed3d",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Psalms",
+     "banned": [
+      "David",
+      "songs",
+      "book",
+      "23",
+      "praise"
+     ]
+    },
+    {
+     "id": "forbidden-bible-936618bf",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Baptism",
+     "banned": [
+      "water",
+      "John",
+      "dip",
+      "river",
+      "wash"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "forbidden-office",
+   "game": "forbidden-words",
+   "title": "Office",
+   "groups": [
+    "office"
+   ],
+   "cards": [
+    {
+     "id": "forbidden-office-c06d00da",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Meeting",
+     "banned": [
+      "room",
+      "discuss",
+      "agenda",
+      "team",
+      "boring"
+     ]
+    },
+    {
+     "id": "forbidden-office-402e1ed5",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Deadline",
+     "banned": [
+      "date",
+      "due",
+      "late",
+      "time",
+      "finish"
+     ]
+    },
+    {
+     "id": "forbidden-office-8b05cb63",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Salary",
+     "banned": [
+      "pay",
+      "money",
+      "month",
+      "earn",
+      "raise"
+     ]
+    },
+    {
+     "id": "forbidden-office-43352167",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Email",
+     "banned": [
+      "inbox",
+      "send",
+      "mail",
+      "reply",
+      "message"
+     ]
+    },
+    {
+     "id": "forbidden-office-3869ad2c",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Boss",
+     "banned": [
+      "manager",
+      "head",
+      "leader",
+      "in charge",
+      "report"
+     ]
+    },
+    {
+     "id": "forbidden-office-ad783c9f",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Printer",
+     "banned": [
+      "paper",
+      "ink",
+      "print",
+      "jam",
+      "copy"
+     ]
+    },
+    {
+     "id": "forbidden-office-3b80190a",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Promotion",
+     "banned": [
+      "raise",
+      "new role",
+      "title",
+      "move up",
+      "senior"
+     ]
+    },
+    {
+     "id": "forbidden-office-8864914d",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Laptop",
+     "banned": [
+      "computer",
+      "screen",
+      "keyboard",
+      "work",
+      "charge"
+     ]
+    },
+    {
+     "id": "forbidden-office-e9ad2040",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Lunch break",
+     "banned": [
+      "eat",
+      "food",
+      "noon",
+      "rest",
+      "canteen"
+     ]
+    },
+    {
+     "id": "forbidden-office-4e4f9879",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Spreadsheet",
+     "banned": [
+      "Excel",
+      "cells",
+      "rows",
+      "columns",
+      "numbers"
+     ]
+    },
+    {
+     "id": "forbidden-office-47260334",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Interview",
+     "banned": [
+      "job",
+      "questions",
+      "hire",
+      "CV",
+      "candidate"
+     ]
+    },
+    {
+     "id": "forbidden-office-cb7a9702",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Weekend",
+     "banned": [
+      "Saturday",
+      "Sunday",
+      "rest",
+      "off",
+      "Friday"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hotseat-classic",
+   "game": "hot-seat",
+   "title": "Classic",
+   "groups": [
+    "*"
+   ],
+   "cards": [
+    {
+     "id": "hotseat-classic-16d41e4d",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Favourite food?"
+    },
+    {
+     "id": "hotseat-classic-5db0de3d",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Cats or dogs?"
+    },
+    {
+     "id": "hotseat-classic-405391dd",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Best movie of all time?"
+    },
+    {
+     "id": "hotseat-classic-11d02045",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Dream holiday destination?"
+    },
+    {
+     "id": "hotseat-classic-54ba235e",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Morning person or night owl?"
+    },
+    {
+     "id": "hotseat-classic-dd40543f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Last song you listened to?"
+    },
+    {
+     "id": "hotseat-classic-b89c3f1b",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Favourite childhood cartoon?"
+    },
+    {
+     "id": "hotseat-classic-46b93807",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Tea or coffee?"
+    },
+    {
+     "id": "hotseat-classic-70ba52e2",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "One thing you can't live without?"
+    },
+    {
+     "id": "hotseat-classic-5fdce941",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Best day of your life so far?"
+    },
+    {
+     "id": "hotseat-classic-38a6aa0f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "If you won the lottery, first purchase?"
+    },
+    {
+     "id": "hotseat-classic-393098ff",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Celebrity you'd love to meet?"
+    },
+    {
+     "id": "hotseat-classic-cff1cdcc",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Your most-used emoji?"
+    },
+    {
+     "id": "hotseat-classic-65597f86",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Hidden talent?"
+    },
+    {
+     "id": "hotseat-classic-2396a9a9",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Worst food you've ever tasted?"
+    },
+    {
+     "id": "hotseat-classic-fec74f16",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Superpower of choice?"
+    },
+    {
+     "id": "hotseat-classic-7b6fbd11",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who in this room is the funniest?"
+    },
+    {
+     "id": "hotseat-classic-7305dc8d",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who in this room would survive a zombie apocalypse?"
+    },
+    {
+     "id": "hotseat-classic-0e66abc9",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Describe yourself in three words."
+    },
+    {
+     "id": "hotseat-classic-3a1c5fc1",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Biggest pet peeve?"
+    },
+    {
+     "id": "hotseat-classic-4cd90b12",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Most embarrassing childhood memory?"
+    },
+    {
+     "id": "hotseat-classic-85b1865a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Favourite season?"
+    },
+    {
+     "id": "hotseat-classic-37864a9c",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Sweet or savoury?"
+    },
+    {
+     "id": "hotseat-classic-93593638",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "What would your autobiography be called?"
+    },
+    {
+     "id": "hotseat-classic-dd586a2f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "The app you'd delete last?"
+    },
+    {
+     "id": "hotseat-classic-321bfada",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Best compliment you've ever received?"
+    },
+    {
+     "id": "hotseat-classic-bc0e6c75",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who here would you call in an emergency?"
+    },
+    {
+     "id": "hotseat-classic-60398e58",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Dream job?"
+    },
+    {
+     "id": "hotseat-classic-ec26074a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Beach or mountains?"
+    },
+    {
+     "id": "hotseat-classic-4e03b00f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "One word to describe tonight?"
+    },
+    {
+     "id": "hotseat-classic-439a5a6a",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Last person you texted?"
+    },
+    {
+     "id": "hotseat-classic-a3479f16",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Biggest red flag in a partner?"
+    },
+    {
+     "id": "hotseat-classic-19f55feb",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who here would make the worst roommate?"
+    },
+    {
+     "id": "hotseat-classic-704bf1a2",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Celebrity crush?"
+    },
+    {
+     "id": "hotseat-classic-9f12a9eb",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Most awkward date story?"
+    },
+    {
+     "id": "hotseat-classic-8e970456",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who here would you trust with your phone unlocked?"
+    },
+    {
+     "id": "hotseat-classic-3e9b33f5",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Ideal first date?"
+    },
+    {
+     "id": "hotseat-classic-96233fea",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Biggest turn-on?"
+    },
+    {
+     "id": "hotseat-classic-a6a01293",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Craziest thing you've done for love?"
+    },
+    {
+     "id": "hotseat-classic-ea2e8067",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who in this room is the best kisser, in your guess?"
+    },
+    {
+     "id": "hotseat-classic-52b5f958",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Favourite Bible story?"
+    },
+    {
+     "id": "hotseat-classic-4e23cdb8",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Favourite worship song?"
+    },
+    {
+     "id": "hotseat-classic-c4435229",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Which disciple would you be?"
+    },
+    {
+     "id": "hotseat-classic-0eacb810",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Best part of your job?"
+    },
+    {
+     "id": "hotseat-classic-ee998a96",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "friends"
+     ],
+     "text": "Worst job you've ever had?"
+    },
+    {
+     "id": "hotseat-classic-bd4cee42",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Who in the office makes the best coffee?"
+    }
+   ]
+  },
+  {
+   "id": "imposter-classic",
+   "game": "imposter",
+   "title": "Classic",
+   "groups": [
+    "*"
+   ],
+   "cards": [
+    {
+     "id": "imposter-classic-50553805",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Pizza",
+     "kind": "Food"
+    },
+    {
+     "id": "imposter-classic-8580a1d0",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Rice",
+     "kind": "Food"
+    },
+    {
+     "id": "imposter-classic-90852ebe",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Ice cream",
+     "kind": "Food"
+    },
+    {
+     "id": "imposter-classic-bef519b0",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Burger",
+     "kind": "Food"
+    },
+    {
+     "id": "imposter-classic-da6a9c31",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Pancakes",
+     "kind": "Food"
+    },
+    {
+     "id": "imposter-classic-bd20ff39",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Chocolate",
+     "kind": "Food"
+    },
+    {
+     "id": "imposter-classic-9a55e2aa",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Popcorn",
+     "kind": "Food"
+    },
+    {
+     "id": "imposter-classic-f4a13e05",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Sushi",
+     "kind": "Food"
+    },
+    {
+     "id": "imposter-classic-f2f758dc",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Spaghetti",
+     "kind": "Food"
+    },
+    {
+     "id": "imposter-classic-23374c6e",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Fried chicken",
+     "kind": "Food"
+    },
+    {
+     "id": "imposter-classic-1bdc60ca",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Salad",
+     "kind": "Food"
+    },
+    {
+     "id": "imposter-classic-e2e9eb75",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Mango",
+     "kind": "Food"
+    },
+    {
+     "id": "imposter-classic-c6aedde8",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Beach",
+     "kind": "Places"
+    },
+    {
+     "id": "imposter-classic-c9bc0450",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Airport",
+     "kind": "Places"
+    },
+    {
+     "id": "imposter-classic-30217ad3",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Hospital",
+     "kind": "Places"
+    },
+    {
+     "id": "imposter-classic-a8532270",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Library",
+     "kind": "Places"
+    },
+    {
+     "id": "imposter-classic-e6b3ffba",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Cinema",
+     "kind": "Places"
+    },
+    {
+     "id": "imposter-classic-a3536b91",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Market",
+     "kind": "Places"
+    },
+    {
+     "id": "imposter-classic-9dddcf20",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Gym",
+     "kind": "Places"
+    },
+    {
+     "id": "imposter-classic-f50866cb",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Zoo",
+     "kind": "Places"
+    },
+    {
+     "id": "imposter-classic-60225e02",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Church",
+     "kind": "Places"
+    },
+    {
+     "id": "imposter-classic-0e06f700",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Stadium",
+     "kind": "Places"
+    },
+    {
+     "id": "imposter-classic-a274c5b7",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Bank",
+     "kind": "Places"
+    },
+    {
+     "id": "imposter-classic-2347d87d",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Hotel",
+     "kind": "Places"
+    },
+    {
+     "id": "imposter-classic-730af99f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Lion",
+     "kind": "Animals"
+    },
+    {
+     "id": "imposter-classic-8d91d924",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Elephant",
+     "kind": "Animals"
+    },
+    {
+     "id": "imposter-classic-582d4ffb",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Snake",
+     "kind": "Animals"
+    },
+    {
+     "id": "imposter-classic-e1dc1e1f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Penguin",
+     "kind": "Animals"
+    },
+    {
+     "id": "imposter-classic-037e5ccf",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Giraffe",
+     "kind": "Animals"
+    },
+    {
+     "id": "imposter-classic-4b6dbda9",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Dog",
+     "kind": "Animals"
+    },
+    {
+     "id": "imposter-classic-68fef3a7",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Cat",
+     "kind": "Animals"
+    },
+    {
+     "id": "imposter-classic-4d856ab2",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Shark",
+     "kind": "Animals"
+    },
+    {
+     "id": "imposter-classic-57718c28",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Monkey",
+     "kind": "Animals"
+    },
+    {
+     "id": "imposter-classic-20ac7b8f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Eagle",
+     "kind": "Animals"
+    },
+    {
+     "id": "imposter-classic-0d22a2ea",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Tortoise",
+     "kind": "Animals"
+    },
+    {
+     "id": "imposter-classic-8e9ba7fe",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Goat",
+     "kind": "Animals"
+    },
+    {
+     "id": "imposter-classic-91c5cb32",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Doctor",
+     "kind": "Jobs"
+    },
+    {
+     "id": "imposter-classic-1a836c35",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Teacher",
+     "kind": "Jobs"
+    },
+    {
+     "id": "imposter-classic-c8b43881",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Pilot",
+     "kind": "Jobs"
+    },
+    {
+     "id": "imposter-classic-246f4e95",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Chef",
+     "kind": "Jobs"
+    },
+    {
+     "id": "imposter-classic-d9945c72",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Farmer",
+     "kind": "Jobs"
+    },
+    {
+     "id": "imposter-classic-1b66c321",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Lawyer",
+     "kind": "Jobs"
+    },
+    {
+     "id": "imposter-classic-d941ac7f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Barber",
+     "kind": "Jobs"
+    },
+    {
+     "id": "imposter-classic-e5ef666f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Footballer",
+     "kind": "Jobs"
+    },
+    {
+     "id": "imposter-classic-a26ce354",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Musician",
+     "kind": "Jobs"
+    },
+    {
+     "id": "imposter-classic-cbcf766d",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Police officer",
+     "kind": "Jobs"
+    },
+    {
+     "id": "imposter-classic-f7a1b142",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Tailor",
+     "kind": "Jobs"
+    },
+    {
+     "id": "imposter-classic-9d5aab4a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Nurse",
+     "kind": "Jobs"
+    },
+    {
+     "id": "imposter-classic-cc056b54",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Fridge",
+     "kind": "Things at home"
+    },
+    {
+     "id": "imposter-classic-b47cd771",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Television",
+     "kind": "Things at home"
+    },
+    {
+     "id": "imposter-classic-58756da0",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Pillow",
+     "kind": "Things at home"
+    },
+    {
+     "id": "imposter-classic-1d247ee2",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Mirror",
+     "kind": "Things at home"
+    },
+    {
+     "id": "imposter-classic-0b842512",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Fan",
+     "kind": "Things at home"
+    },
+    {
+     "id": "imposter-classic-dd29c103",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Toothbrush",
+     "kind": "Things at home"
+    },
+    {
+     "id": "imposter-classic-5f7782c6",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Sofa",
+     "kind": "Things at home"
+    },
+    {
+     "id": "imposter-classic-037c913a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Broom",
+     "kind": "Things at home"
+    },
+    {
+     "id": "imposter-classic-5926af22",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Kettle",
+     "kind": "Things at home"
+    },
+    {
+     "id": "imposter-classic-b79f81e2",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Remote control",
+     "kind": "Things at home"
+    },
+    {
+     "id": "imposter-classic-f1184e79",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Curtain",
+     "kind": "Things at home"
+    },
+    {
+     "id": "imposter-classic-e34e3557",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Bucket",
+     "kind": "Things at home"
+    },
+    {
+     "id": "imposter-classic-5f6d2198",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Football",
+     "kind": "Sports"
+    },
+    {
+     "id": "imposter-classic-5f3f8676",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Basketball",
+     "kind": "Sports"
+    },
+    {
+     "id": "imposter-classic-622705c2",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Tennis",
+     "kind": "Sports"
+    },
+    {
+     "id": "imposter-classic-7e406f48",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Swimming",
+     "kind": "Sports"
+    },
+    {
+     "id": "imposter-classic-42723e8e",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Boxing",
+     "kind": "Sports"
+    },
+    {
+     "id": "imposter-classic-f258c9e2",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Athletics",
+     "kind": "Sports"
+    },
+    {
+     "id": "imposter-classic-9bc4f019",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Volleyball",
+     "kind": "Sports"
+    },
+    {
+     "id": "imposter-classic-8ea0fe3a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Table tennis",
+     "kind": "Sports"
+    },
+    {
+     "id": "imposter-classic-6e94b9d9",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Golf",
+     "kind": "Sports"
+    },
+    {
+     "id": "imposter-classic-03d050e2",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Cycling",
+     "kind": "Sports"
+    },
+    {
+     "id": "imposter-classic-c4da6e99",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Bus",
+     "kind": "Transport"
+    },
+    {
+     "id": "imposter-classic-4d71310f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Motorbike",
+     "kind": "Transport"
+    },
+    {
+     "id": "imposter-classic-1e127109",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Train",
+     "kind": "Transport"
+    },
+    {
+     "id": "imposter-classic-081bf8ba",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Bicycle",
+     "kind": "Transport"
+    },
+    {
+     "id": "imposter-classic-a0843b10",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Helicopter",
+     "kind": "Transport"
+    },
+    {
+     "id": "imposter-classic-b6243161",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Canoe",
+     "kind": "Transport"
+    },
+    {
+     "id": "imposter-classic-91052cc9",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Taxi",
+     "kind": "Transport"
+    },
+    {
+     "id": "imposter-classic-47a36eaf",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Airplane",
+     "kind": "Transport"
+    },
+    {
+     "id": "imposter-classic-2c833d9f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Ship",
+     "kind": "Transport"
+    },
+    {
+     "id": "imposter-classic-088f20d0",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Tricycle",
+     "kind": "Transport"
+    },
+    {
+     "id": "imposter-classic-7c260697",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Wedding",
+     "kind": "Events"
+    },
+    {
+     "id": "imposter-classic-fb42dc68",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Birthday party",
+     "kind": "Events"
+    },
+    {
+     "id": "imposter-classic-2c9a19d1",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Graduation",
+     "kind": "Events"
+    },
+    {
+     "id": "imposter-classic-37e99ebc",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Funeral",
+     "kind": "Events"
+    },
+    {
+     "id": "imposter-classic-a8a9baff",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Job interview",
+     "kind": "Events"
+    },
+    {
+     "id": "imposter-classic-ce900601",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Concert",
+     "kind": "Events"
+    },
+    {
+     "id": "imposter-classic-a9bd7d9b",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Christmas",
+     "kind": "Events"
+    },
+    {
+     "id": "imposter-classic-11cc204a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "New Year's Eve",
+     "kind": "Events"
+    },
+    {
+     "id": "imposter-classic-af150d89",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Baby shower",
+     "kind": "Events"
+    },
+    {
+     "id": "imposter-classic-958ba80e",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Road trip",
+     "kind": "Events"
+    }
+   ]
+  },
+  {
+   "id": "imposter-bible",
+   "game": "imposter",
+   "title": "Bible",
+   "groups": [
+    "church"
+   ],
+   "cards": [
+    {
+     "id": "imposter-bible-bf02c992",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Moses",
+     "kind": "Bible characters"
+    },
+    {
+     "id": "imposter-bible-8aba8bfd",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "David",
+     "kind": "Bible characters"
+    },
+    {
+     "id": "imposter-bible-0560fd6b",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Noah",
+     "kind": "Bible characters"
+    },
+    {
+     "id": "imposter-bible-9ae2514e",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Esther",
+     "kind": "Bible characters"
+    },
+    {
+     "id": "imposter-bible-8c782229",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Peter",
+     "kind": "Bible characters"
+    },
+    {
+     "id": "imposter-bible-cd6a86b3",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Paul",
+     "kind": "Bible characters"
+    },
+    {
+     "id": "imposter-bible-a76e585c",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Ruth",
+     "kind": "Bible characters"
+    },
+    {
+     "id": "imposter-bible-086a9f4a",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Daniel",
+     "kind": "Bible characters"
+    },
+    {
+     "id": "imposter-bible-1e621948",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Samson",
+     "kind": "Bible characters"
+    },
+    {
+     "id": "imposter-bible-405a9816",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Mary",
+     "kind": "Bible characters"
+    },
+    {
+     "id": "imposter-bible-e976399f",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Abraham",
+     "kind": "Bible characters"
+    },
+    {
+     "id": "imposter-bible-6e767fd9",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Jonah",
+     "kind": "Bible characters"
+    },
+    {
+     "id": "imposter-bible-3e9d584e",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Elijah",
+     "kind": "Bible characters"
+    },
+    {
+     "id": "imposter-bible-37d93076",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Joseph",
+     "kind": "Bible characters"
+    },
+    {
+     "id": "imposter-bible-a6e7a410",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "The Flood",
+     "kind": "Bible stories"
+    },
+    {
+     "id": "imposter-bible-fe1de129",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Red Sea crossing",
+     "kind": "Bible stories"
+    },
+    {
+     "id": "imposter-bible-d5484662",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Lions' den",
+     "kind": "Bible stories"
+    },
+    {
+     "id": "imposter-bible-19fa7263",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Feeding the 5,000",
+     "kind": "Bible stories"
+    },
+    {
+     "id": "imposter-bible-7aed858f",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "The Last Supper",
+     "kind": "Bible stories"
+    },
+    {
+     "id": "imposter-bible-6eb158b3",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Walls of Jericho",
+     "kind": "Bible stories"
+    },
+    {
+     "id": "imposter-bible-b7f57e75",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Prodigal Son",
+     "kind": "Bible stories"
+    },
+    {
+     "id": "imposter-bible-46b5bd8e",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Good Samaritan",
+     "kind": "Bible stories"
+    },
+    {
+     "id": "imposter-bible-383c8ef3",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Tower of Babel",
+     "kind": "Bible stories"
+    },
+    {
+     "id": "imposter-bible-a9bf9ae2",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Burning bush",
+     "kind": "Bible stories"
+    },
+    {
+     "id": "imposter-bible-10760fb4",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Choir",
+     "kind": "Church life"
+    },
+    {
+     "id": "imposter-bible-10f05a23",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Offering",
+     "kind": "Church life"
+    },
+    {
+     "id": "imposter-bible-931f9fcf",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Sunday school",
+     "kind": "Church life"
+    },
+    {
+     "id": "imposter-bible-936618bf",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Baptism",
+     "kind": "Church life"
+    },
+    {
+     "id": "imposter-bible-803cbc21",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Altar call",
+     "kind": "Church life"
+    },
+    {
+     "id": "imposter-bible-aa365940",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Bible study",
+     "kind": "Church life"
+    },
+    {
+     "id": "imposter-bible-83b4fc2d",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Youth camp",
+     "kind": "Church life"
+    },
+    {
+     "id": "imposter-bible-147d3469",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Ushers",
+     "kind": "Church life"
+    },
+    {
+     "id": "imposter-bible-716d67bb",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Prayer meeting",
+     "kind": "Church life"
+    },
+    {
+     "id": "imposter-bible-f4d07cb2",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Harvest",
+     "kind": "Church life"
+    }
+   ]
+  },
+  {
+   "id": "imposter-office",
+   "game": "imposter",
+   "title": "Office",
+   "groups": [
+    "office"
+   ],
+   "cards": [
+    {
+     "id": "imposter-office-ad783c9f",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Printer",
+     "kind": "At the office"
+    },
+    {
+     "id": "imposter-office-d968e116",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Stapler",
+     "kind": "At the office"
+    },
+    {
+     "id": "imposter-office-c6828630",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Coffee machine",
+     "kind": "At the office"
+    },
+    {
+     "id": "imposter-office-a05bcc85",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Meeting room",
+     "kind": "At the office"
+    },
+    {
+     "id": "imposter-office-29db3ade",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Whiteboard",
+     "kind": "At the office"
+    },
+    {
+     "id": "imposter-office-76f5399c",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Lift",
+     "kind": "At the office"
+    },
+    {
+     "id": "imposter-office-29e32f3e",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Reception",
+     "kind": "At the office"
+    },
+    {
+     "id": "imposter-office-c39d31b3",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Water dispenser",
+     "kind": "At the office"
+    },
+    {
+     "id": "imposter-office-b391d999",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Name badge",
+     "kind": "At the office"
+    },
+    {
+     "id": "imposter-office-e35af620",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Swivel chair",
+     "kind": "At the office"
+    },
+    {
+     "id": "imposter-office-402e1ed5",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Deadline",
+     "kind": "Work life"
+    },
+    {
+     "id": "imposter-office-6a405d81",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Payday",
+     "kind": "Work life"
+    },
+    {
+     "id": "imposter-office-d2c446c4",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Team building",
+     "kind": "Work life"
+    },
+    {
+     "id": "imposter-office-0128eb94",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Appraisal",
+     "kind": "Work life"
+    },
+    {
+     "id": "imposter-office-3b80190a",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Promotion",
+     "kind": "Work life"
+    },
+    {
+     "id": "imposter-office-2bb4625e",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Overtime",
+     "kind": "Work life"
+    },
+    {
+     "id": "imposter-office-e13498dd",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Annual leave",
+     "kind": "Work life"
+    },
+    {
+     "id": "imposter-office-3e6b0ae4",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Video call",
+     "kind": "Work life"
+    },
+    {
+     "id": "imposter-office-2bff8fb5",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Monday morning",
+     "kind": "Work life"
+    },
+    {
+     "id": "imposter-office-ae4ecdaa",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "End-of-year party",
+     "kind": "Work life"
+    }
+   ]
+  },
+  {
+   "id": "imposter-campus",
+   "game": "imposter",
+   "title": "Campus",
+   "groups": [
+    "campus",
+    "friends"
+   ],
+   "cards": [
+    {
+     "id": "imposter-campus-554bb468",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Lecture hall",
+     "kind": "Campus life"
+    },
+    {
+     "id": "imposter-campus-acba77b6",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Hostel",
+     "kind": "Campus life"
+    },
+    {
+     "id": "imposter-campus-2be1be32",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Exam",
+     "kind": "Campus life"
+    },
+    {
+     "id": "imposter-campus-a8532270",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Library",
+     "kind": "Campus life"
+    },
+    {
+     "id": "imposter-campus-e8aeffed",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Cafeteria",
+     "kind": "Campus life"
+    },
+    {
+     "id": "imposter-campus-eb3e6d89",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Group project",
+     "kind": "Campus life"
+    },
+    {
+     "id": "imposter-campus-14224ef9",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Matriculation",
+     "kind": "Campus life"
+    },
+    {
+     "id": "imposter-campus-7bc160ea",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Convocation",
+     "kind": "Campus life"
+    },
+    {
+     "id": "imposter-campus-2dcd0a79",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Lecturer",
+     "kind": "Campus life"
+    },
+    {
+     "id": "imposter-campus-5ac08604",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Handout",
+     "kind": "Campus life"
+    },
+    {
+     "id": "imposter-campus-6b83b325",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Night class",
+     "kind": "Campus life"
+    },
+    {
+     "id": "imposter-campus-ec6f7347",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Student union",
+     "kind": "Campus life"
+    },
+    {
+     "id": "imposter-campus-0f95701b",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Instagram",
+     "kind": "Social media"
+    },
+    {
+     "id": "imposter-campus-c8a113f3",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "TikTok",
+     "kind": "Social media"
+    },
+    {
+     "id": "imposter-campus-b1332787",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "WhatsApp",
+     "kind": "Social media"
+    },
+    {
+     "id": "imposter-campus-609c44c1",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "X (Twitter)",
+     "kind": "Social media"
+    },
+    {
+     "id": "imposter-campus-220c8f33",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Snapchat",
+     "kind": "Social media"
+    },
+    {
+     "id": "imposter-campus-be3a531e",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "YouTube",
+     "kind": "Social media"
+    },
+    {
+     "id": "imposter-campus-e15532ad",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Selfie",
+     "kind": "Social media"
+    },
+    {
+     "id": "imposter-campus-b4f62c47",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Hashtag",
+     "kind": "Social media"
+    },
+    {
+     "id": "imposter-campus-4803d1af",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Livestream",
+     "kind": "Social media"
+    },
+    {
+     "id": "imposter-campus-707551db",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Voice note",
+     "kind": "Social media"
+    },
+    {
+     "id": "imposter-campus-ed3376ad",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Club",
+     "kind": "Night out"
+    },
+    {
+     "id": "imposter-campus-50e33dfd",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Karaoke",
+     "kind": "Night out"
+    },
+    {
+     "id": "imposter-campus-547af833",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "House party",
+     "kind": "Night out"
+    },
+    {
+     "id": "imposter-campus-0f6cf594",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Bonfire",
+     "kind": "Night out"
+    },
+    {
+     "id": "imposter-campus-c8e5454b",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Late-night food run",
+     "kind": "Night out"
+    },
+    {
+     "id": "imposter-campus-3ece821b",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "DJ",
+     "kind": "Night out"
+    }
+   ]
+  },
+  {
+   "id": "mlt-classic",
+   "game": "most-likely-to",
+   "title": "Classic",
+   "groups": [
+    "*"
+   ],
+   "cards": [
+    {
+     "id": "mlt-classic-0730d5e0",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to become famous?"
+    },
+    {
+     "id": "mlt-classic-9495e114",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to be late to their own wedding?"
+    },
+    {
+     "id": "mlt-classic-ea85d7e2",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to survive a zombie apocalypse?"
+    },
+    {
+     "id": "mlt-classic-e3c3c9b2",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to win a reality show?"
+    },
+    {
+     "id": "mlt-classic-0193aabb",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to forget a friend's birthday?"
+    },
+    {
+     "id": "mlt-classic-9cd503b6",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to cry at a movie?"
+    },
+    {
+     "id": "mlt-classic-791a6243",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to become a millionaire?"
+    },
+    {
+     "id": "mlt-classic-7954ef49",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to get lost with GPS on?"
+    },
+    {
+     "id": "mlt-classic-e1bb8785",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to start a business?"
+    },
+    {
+     "id": "mlt-classic-153b337e",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to laugh at the wrong moment?"
+    },
+    {
+     "id": "mlt-classic-805e34a6",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to eat the last slice without asking?"
+    },
+    {
+     "id": "mlt-classic-01235b01",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to talk their way out of trouble?"
+    },
+    {
+     "id": "mlt-classic-b0b157bf",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to adopt ten pets?"
+    },
+    {
+     "id": "mlt-classic-645f7cf3",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to become a world traveller?"
+    },
+    {
+     "id": "mlt-classic-b86cc5bf",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to fall asleep at a party?"
+    },
+    {
+     "id": "mlt-classic-24a51a18",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to lose their phone today?"
+    },
+    {
+     "id": "mlt-classic-3bfa012d",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to win an argument with a lawyer?"
+    },
+    {
+     "id": "mlt-classic-717ce690",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to become a motivational speaker?"
+    },
+    {
+     "id": "mlt-classic-48ce6798",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to give the best advice?"
+    },
+    {
+     "id": "mlt-classic-676293f2",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to burn water?"
+    },
+    {
+     "id": "mlt-classic-8f003e88",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to reply to messages three days later?"
+    },
+    {
+     "id": "mlt-classic-f6702258",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to become a TV chef?"
+    },
+    {
+     "id": "mlt-classic-c4500178",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to sing in public without being asked?"
+    },
+    {
+     "id": "mlt-classic-5d8e9d90",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to plan the whole trip?"
+    },
+    {
+     "id": "mlt-classic-482bb765",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to keep a secret forever?"
+    },
+    {
+     "id": "mlt-classic-f6327acc",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to know all the gossip first?"
+    },
+    {
+     "id": "mlt-classic-31b3fb2c",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to be the last one to leave?"
+    },
+    {
+     "id": "mlt-classic-ede5e7e4",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to win at every board game?"
+    },
+    {
+     "id": "mlt-classic-9d6ba0cf",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Who is most likely to fall asleep in church?"
+    },
+    {
+     "id": "mlt-classic-a9bb244f",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Who is most likely to become a pastor?"
+    },
+    {
+     "id": "mlt-classic-28b1196c",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Who is most likely to lead praise and worship with full energy?"
+    },
+    {
+     "id": "mlt-classic-c4c0c90e",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Who is most likely to know every Bible verse by heart?"
+    },
+    {
+     "id": "mlt-classic-6a3d519a",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Who is most likely to arrive just as service ends?"
+    },
+    {
+     "id": "mlt-classic-5a934a5c",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Who is most likely to become CEO?"
+    },
+    {
+     "id": "mlt-classic-827b0fc5",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Who is most likely to reply-all by mistake?"
+    },
+    {
+     "id": "mlt-classic-0e17be1d",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Who is most likely to bring snacks for everyone?"
+    },
+    {
+     "id": "mlt-classic-131b5778",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Who is most likely to be on mute while talking?"
+    },
+    {
+     "id": "mlt-classic-3a948cd2",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Who is most likely to work through the weekend?"
+    },
+    {
+     "id": "mlt-classic-f17eeed2",
+     "tier": "clean",
+     "groups": [
+      "campus"
+     ],
+     "text": "Who is most likely to sleep through an exam?"
+    },
+    {
+     "id": "mlt-classic-98fc1049",
+     "tier": "clean",
+     "groups": [
+      "campus"
+     ],
+     "text": "Who is most likely to graduate with first class?"
+    },
+    {
+     "id": "mlt-classic-57a2bd7e",
+     "tier": "clean",
+     "groups": [
+      "campus"
+     ],
+     "text": "Who is most likely to become class rep?"
+    },
+    {
+     "id": "mlt-classic-971c06ae",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to go viral?"
+    },
+    {
+     "id": "mlt-classic-edf5773f",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to slide into a celebrity's DMs?"
+    },
+    {
+     "id": "mlt-classic-d6eee89d",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to get back with an ex?"
+    },
+    {
+     "id": "mlt-classic-d008556f",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to ghost someone?"
+    },
+    {
+     "id": "mlt-classic-542db458",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to have a secret crush in this room?"
+    },
+    {
+     "id": "mlt-classic-f9629f16",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to have the wildest dating history?"
+    },
+    {
+     "id": "mlt-classic-4da5d4e2",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to kiss on the first date?"
+    },
+    {
+     "id": "mlt-classic-e2b4eb3b",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to wake up somewhere unexpected?"
+    },
+    {
+     "id": "mlt-classic-b7830f2b",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to send a risky text tonight?"
+    }
+   ]
+  },
+  {
+   "id": "nhie-classic",
+   "game": "never-have-i-ever",
+   "title": "Classic",
+   "groups": [
+    "*"
+   ],
+   "cards": [
+    {
+     "id": "nhie-classic-a878540a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever fallen asleep in a meeting or class."
+    },
+    {
+     "id": "nhie-classic-6ae300ba",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever sent a message to the wrong person."
+    },
+    {
+     "id": "nhie-classic-a216b6e0",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever forgotten someone's name right after meeting them."
+    },
+    {
+     "id": "nhie-classic-6665501f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever pretended to know a song I didn't know."
+    },
+    {
+     "id": "nhie-classic-9a2bed5b",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever burnt food so badly the smoke alarm went off."
+    },
+    {
+     "id": "nhie-classic-4506695a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever laughed at a joke I didn't understand."
+    },
+    {
+     "id": "nhie-classic-f43113a2",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever waved back at someone who wasn't waving at me."
+    },
+    {
+     "id": "nhie-classic-50beb58d",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever missed a flight or bus."
+    },
+    {
+     "id": "nhie-classic-e7df5d4f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever cried during a movie."
+    },
+    {
+     "id": "nhie-classic-d1f78088",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever broken a bone."
+    },
+    {
+     "id": "nhie-classic-39c957a1",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever eaten food that fell on the floor."
+    },
+    {
+     "id": "nhie-classic-69ffe6f5",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever walked into a glass door."
+    },
+    {
+     "id": "nhie-classic-e920e30d",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever re-gifted a present."
+    },
+    {
+     "id": "nhie-classic-89439344",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever stayed up all night."
+    },
+    {
+     "id": "nhie-classic-52e15240",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever talked to myself out loud in public."
+    },
+    {
+     "id": "nhie-classic-476688e3",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever lost my phone while it was in my hand."
+    },
+    {
+     "id": "nhie-classic-234b6a6b",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever sung in the shower."
+    },
+    {
+     "id": "nhie-classic-883d01b7",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever had a nickname I hated."
+    },
+    {
+     "id": "nhie-classic-1d0804e9",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever been on TV or radio."
+    },
+    {
+     "id": "nhie-classic-595432a9",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever finished a whole series in one weekend."
+    },
+    {
+     "id": "nhie-classic-f256b80e",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever cut my own hair."
+    },
+    {
+     "id": "nhie-classic-2b245819",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever gotten lost in my own neighbourhood."
+    },
+    {
+     "id": "nhie-classic-774d2b1e",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever been told off by a stranger."
+    },
+    {
+     "id": "nhie-classic-a34ba6d9",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever skipped breakfast and regretted it."
+    },
+    {
+     "id": "nhie-classic-70419ab0",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever lied about my age."
+    },
+    {
+     "id": "nhie-classic-bc9978a6",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever ghosted someone."
+    },
+    {
+     "id": "nhie-classic-6265783e",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever stalked someone's profile back three years."
+    },
+    {
+     "id": "nhie-classic-36e99ecd",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever had a crush on a teacher."
+    },
+    {
+     "id": "nhie-classic-15465d9c",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever snuck out of the house."
+    },
+    {
+     "id": "nhie-classic-8b4a61ea",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever been kicked out of a place."
+    },
+    {
+     "id": "nhie-classic-b059842c",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever read someone else's messages without them knowing."
+    },
+    {
+     "id": "nhie-classic-e9abe9f8",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever kissed someone I just met."
+    },
+    {
+     "id": "nhie-classic-1c63e797",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever gone on a date with two people in one day."
+    },
+    {
+     "id": "nhie-classic-59cf3bf0",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever woken up not knowing where I was."
+    },
+    {
+     "id": "nhie-classic-438b847a",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever had a crush on someone in this room."
+    },
+    {
+     "id": "nhie-classic-41f68511",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever texted an ex at 2am."
+    },
+    {
+     "id": "nhie-classic-60b4086a",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Never have I ever fallen asleep during a church service."
+    },
+    {
+     "id": "nhie-classic-77316388",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Never have I ever pretended to pray while thinking about food."
+    },
+    {
+     "id": "nhie-classic-f597ec1e",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Never have I ever forgotten my Bible at church."
+    },
+    {
+     "id": "nhie-classic-0c4d4e6b",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever joined a video call still in pyjamas."
+    },
+    {
+     "id": "nhie-classic-1def8c36",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Never have I ever replied 'noted' without reading the email."
+    },
+    {
+     "id": "nhie-classic-2e77c136",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Never have I ever eaten someone else's lunch from the office fridge."
+    }
+   ]
+  },
+  {
+   "id": "tod-classic",
+   "game": "truth-or-dare",
+   "title": "Classic",
+   "groups": [
+    "friends",
+    "campus"
+   ],
+   "cards": [
+    {
+     "id": "tod-classic-39740c3d",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most embarrassing thing you've done in public?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-787b145b",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's a secret talent nobody here knows about?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-1b648177",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who in this room do you text the most?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-825014e9",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the last lie you told?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-898842ae",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most childish thing you still do?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-5c51c6ca",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's your worst habit?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-5e2e6035",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Which song do you secretly love but would never admit to?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-58bdfd25",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the weirdest food combination you enjoy?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-bb06ca24",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have you ever pretended to be sick to skip something?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-55b3a060",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most money you've wasted on something useless?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-97226bea",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's your biggest fear?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-5cb6913a",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who was your first celebrity crush?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-d8454cbe",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the worst gift you've ever received?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-2cbf6c88",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's one thing you'd change about yourself?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-cab6af80",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the longest you've gone without a shower?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-729df9ff",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have you ever stalked an ex on social media?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-0d465663",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's a rumour you once believed that turned out false?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-507fb728",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most trouble you've ever been in at school?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-8133469a",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who here would you most want to swap lives with for a day?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-749d5482",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most embarrassing message you've sent to the wrong person?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-12db4f0a",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who was your worst date ever, and why?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-8d72f88c",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have you ever had a crush on a friend's partner?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-6a5b1396",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the pettiest reason you've ended a relationship or friendship?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-b3edd00e",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's something you've done that you hope your parents never find out?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-a903e87e",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the wildest thing you've done at a party?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-3e77e365",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's your biggest turn-off?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-8ba23a6e",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the boldest move you've made on someone you liked?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-e3bbf4df",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most scandalous thing in your search history?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-a7c67310",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who in this room would you go on a date with?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-8e253fab",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Do your best impression of someone in the room until someone guesses who.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-be28ba69",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Speak in an accent for the next three rounds.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-95c50829",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Let the group pick a new profile picture for you for an hour.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-bd79de48",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Do 15 jumping jacks while singing the national anthem.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-3784c23d",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Talk without closing your mouth for one minute.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-ba38bbf2",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Let the person on your left draw on your hand with a pen.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-2b240e01",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Show the last photo in your camera roll.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-daf911f3",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Dance with no music for 30 seconds.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-bca743ba",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Call a friend and sing them happy birthday (even if it's not their birthday).",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-44271975",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Eat a spoonful of a condiment of the group's choice.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-d249fed3",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Do your best runway walk across the room.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-02358e20",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Hold a plank until your next turn, or 60 seconds.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-9f13ebd6",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Speak only in questions until your next turn.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-4cbc2bf4",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Let someone tickle you for 15 seconds without laughing.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-ff00b4c8",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Narrate everything you do like a nature documentary for one minute.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-b5da3f7b",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Read your last sent text out loud.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-c2948444",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Let the group send one emoji to anyone in your contacts.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-8d780fd8",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Post a silly selfie on your status for 10 minutes.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-c172144a",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Serenade the person on your right.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-694b9ee9",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Let the group read your last three search queries.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-6a3a0fc1",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Text your crush 'thinking of you' and show the group the reply.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-a462044f",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Give a 30-second flirty speech to an object in the room.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-75ffd811",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Let the group go through your camera roll for 30 seconds.",
+     "kind": "dare"
+    }
+   ]
+  },
+  {
+   "id": "tod-task",
+   "game": "truth-or-dare",
+   "title": "Truth or Task",
+   "groups": [
+    "office",
+    "church"
+   ],
+   "cards": [
+    {
+     "id": "tod-task-7a2a1da7",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What was your very first job?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-56672e05",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What's the most useful thing you learned from a mistake?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-ea46741e",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What's a skill you'd love to learn this year?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-5a496ce8",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Who has had the biggest influence on your life?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-ce3e27f5",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What's your go-to comfort food?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-1c38c0fe",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What's something you're proud of that most people don't know?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-a9edc1ac",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What was your favourite subject in school?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-f0ee5797",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What's the best advice you've ever received?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-1df209b0",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What's one thing on your bucket list?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-e9b15911",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What's your most-used app?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-96135ad4",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "If you could have dinner with anyone, who would it be?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-9e170626",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What's the funniest thing that's happened to you this year?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-1de0cbb5",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What did you want to be when you grew up?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-17e92c5f",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What's your hidden talent?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-b39f4071",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "What's the most memorable sermon or message you've heard?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-44110214",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Which Bible character do you relate to most, and why?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-641b579a",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "What's a prayer that was answered in a surprising way?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-2a367f20",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What's the best meeting you've ever been in?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-7e2f902f",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What's your most productive time of day?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-4dc12539",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What's the funniest email mishap you've seen at work?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-d3978e19",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Give a 30-second motivational speech about the snacks.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-3fdb1ec8",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Do your best robot dance for 20 seconds.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-77ac8385",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Compliment every person in the room in one sentence each.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-2d8b5406",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Act out your morning routine in 15 seconds.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-c6be9b2b",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Say the alphabet backwards as fast as you can.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-a254e96e",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Balance a book on your head until your next turn.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-9cc53d80",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Tell a joke. If nobody laughs, tell another.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-63735dcd",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Do an impression of a famous person until someone guesses.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-f1867717",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Speak in rhymes until your next turn.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-b2e9658f",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Name ten fruits in fifteen seconds.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-7c97389e",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Sell the person on your left an object in the room, like an infomercial.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-99b87a63",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Do ten squats while saying everyone's names.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-c683878f",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Lead the group in a chorus of a well-known hymn.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-233aaf6e",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Recite a Bible verse from memory.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-ef6ee71c",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Name the four Gospels in five seconds.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-86fbd926",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Pitch a ridiculous new company product in 30 seconds.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-aec383a2",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Present the weather forecast for the office.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-a3113e44",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Give the group a 20-second 'all hands' announcement in a news anchor voice.",
+     "kind": "dare"
+    }
+   ]
+  },
+  {
+   "id": "wyr-classic",
+   "game": "would-you-rather",
+   "title": "Classic",
+   "groups": [
+    "*"
+   ],
+   "cards": [
+    {
+     "id": "wyr-classic-41091b21",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Be able to fly / Be invisible",
+     "options": [
+      "Be able to fly",
+      "Be invisible"
+     ]
+    },
+    {
+     "id": "wyr-classic-25a40846",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never use social media again / Never watch another movie",
+     "options": [
+      "Never use social media again",
+      "Never watch another movie"
+     ]
+    },
+    {
+     "id": "wyr-classic-228b8b36",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Always be 10 minutes late / Always be 20 minutes early",
+     "options": [
+      "Always be 10 minutes late",
+      "Always be 20 minutes early"
+     ]
+    },
+    {
+     "id": "wyr-classic-239dea01",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Live without music / Live without TV",
+     "options": [
+      "Live without music",
+      "Live without TV"
+     ]
+    },
+    {
+     "id": "wyr-classic-f60f93e2",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Talk to animals / Speak every human language",
+     "options": [
+      "Talk to animals",
+      "Speak every human language"
+     ]
+    },
+    {
+     "id": "wyr-classic-494f02ca",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Have free food for life / Have free travel for life",
+     "options": [
+      "Have free food for life",
+      "Have free travel for life"
+     ]
+    },
+    {
+     "id": "wyr-classic-8ae3ee02",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Be famous / Be rich and unknown",
+     "options": [
+      "Be famous",
+      "Be rich and unknown"
+     ]
+    },
+    {
+     "id": "wyr-classic-787c3ba9",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Only eat spicy food / Only eat bland food",
+     "options": [
+      "Only eat spicy food",
+      "Only eat bland food"
+     ]
+    },
+    {
+     "id": "wyr-classic-4e5932a4",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Know when you'll die / Know how you'll die",
+     "options": [
+      "Know when you'll die",
+      "Know how you'll die"
+     ]
+    },
+    {
+     "id": "wyr-classic-97aa477e",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Live in the city / Live in the countryside",
+     "options": [
+      "Live in the city",
+      "Live in the countryside"
+     ]
+    },
+    {
+     "id": "wyr-classic-a3b02665",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Have a rewind button / Have a pause button",
+     "options": [
+      "Have a rewind button",
+      "Have a pause button"
+     ]
+    },
+    {
+     "id": "wyr-classic-02abc72b",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never feel cold / Never feel hot",
+     "options": [
+      "Never feel cold",
+      "Never feel hot"
+     ]
+    },
+    {
+     "id": "wyr-classic-1a8be69c",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Read minds / See the future",
+     "options": [
+      "Read minds",
+      "See the future"
+     ]
+    },
+    {
+     "id": "wyr-classic-2a75f9b4",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Give up your phone for a month / Give up sugar for a year",
+     "options": [
+      "Give up your phone for a month",
+      "Give up sugar for a year"
+     ]
+    },
+    {
+     "id": "wyr-classic-259b1205",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Be the funniest person in the room / Be the smartest person in the room",
+     "options": [
+      "Be the funniest person in the room",
+      "Be the smartest person in the room"
+     ]
+    },
+    {
+     "id": "wyr-classic-354ad063",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Sing everything you say / Dance everywhere you walk",
+     "options": [
+      "Sing everything you say",
+      "Dance everywhere you walk"
+     ]
+    },
+    {
+     "id": "wyr-classic-efd5bed7",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Have unlimited data / Have unlimited electricity",
+     "options": [
+      "Have unlimited data",
+      "Have unlimited electricity"
+     ]
+    },
+    {
+     "id": "wyr-classic-2f55bb26",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Relive the same day forever / Skip a year of your life",
+     "options": [
+      "Relive the same day forever",
+      "Skip a year of your life"
+     ]
+    },
+    {
+     "id": "wyr-classic-f32f0c14",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Have a personal chef / Have a personal driver",
+     "options": [
+      "Have a personal chef",
+      "Have a personal driver"
+     ]
+    },
+    {
+     "id": "wyr-classic-479af6c1",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Be a famous singer / Be a famous athlete",
+     "options": [
+      "Be a famous singer",
+      "Be a famous athlete"
+     ]
+    },
+    {
+     "id": "wyr-classic-00a5df7d",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Explore space / Explore the deep ocean",
+     "options": [
+      "Explore space",
+      "Explore the deep ocean"
+     ]
+    },
+    {
+     "id": "wyr-classic-19b6ca83",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have to sleep / Never have to eat",
+     "options": [
+      "Never have to sleep",
+      "Never have to eat"
+     ]
+    },
+    {
+     "id": "wyr-classic-b825e066",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Have a pet dragon / Have a pet dinosaur",
+     "options": [
+      "Have a pet dragon",
+      "Have a pet dinosaur"
+     ]
+    },
+    {
+     "id": "wyr-classic-781aef1f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Always have to whisper / Always have to shout",
+     "options": [
+      "Always have to whisper",
+      "Always have to shout"
+     ]
+    },
+    {
+     "id": "wyr-classic-8308460f",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Read your partner's messages / Have them read yours",
+     "options": [
+      "Read your partner's messages",
+      "Have them read yours"
+     ]
+    },
+    {
+     "id": "wyr-classic-441d460e",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Go on a blind date / Let your friends pick your date",
+     "options": [
+      "Go on a blind date",
+      "Let your friends pick your date"
+     ]
+    },
+    {
+     "id": "wyr-classic-4f3c8463",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Date someone with no sense of humour / Date someone who never stops joking",
+     "options": [
+      "Date someone with no sense of humour",
+      "Date someone who never stops joking"
+     ]
+    },
+    {
+     "id": "wyr-classic-9777ae5a",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have your browser history made public / Have your messages made public",
+     "options": [
+      "Have your browser history made public",
+      "Have your messages made public"
+     ]
+    },
+    {
+     "id": "wyr-classic-63e50897",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Kiss on the first date / Wait until the fifth date",
+     "options": [
+      "Kiss on the first date",
+      "Wait until the fifth date"
+     ]
+    },
+    {
+     "id": "wyr-classic-9f5298e3",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Date your best friend's ex / Have your ex date your best friend",
+     "options": [
+      "Date your best friend's ex",
+      "Have your ex date your best friend"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wyr-faith",
+   "game": "would-you-rather",
+   "title": "Faith",
+   "groups": [
+    "church"
+   ],
+   "cards": [
+    {
+     "id": "wyr-faith-0df34137",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Walk on water with Peter / See the Red Sea part with Moses",
+     "options": [
+      "Walk on water with Peter",
+      "See the Red Sea part with Moses"
+     ]
+    },
+    {
+     "id": "wyr-faith-87ef5656",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Be in the boat with Noah / Be in the lions' den with Daniel",
+     "options": [
+      "Be in the boat with Noah",
+      "Be in the lions' den with Daniel"
+     ]
+    },
+    {
+     "id": "wyr-faith-89a0d1c2",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Lead worship every Sunday / Preach once a month",
+     "options": [
+      "Lead worship every Sunday",
+      "Preach once a month"
+     ]
+    },
+    {
+     "id": "wyr-faith-683ec44d",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Memorise the whole book of Psalms / Memorise the whole book of Proverbs",
+     "options": [
+      "Memorise the whole book of Psalms",
+      "Memorise the whole book of Proverbs"
+     ]
+    },
+    {
+     "id": "wyr-faith-0ddfcf34",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Attend a 6am service / Attend a 3-hour evening service",
+     "options": [
+      "Attend a 6am service",
+      "Attend a 3-hour evening service"
+     ]
+    },
+    {
+     "id": "wyr-faith-ddb5211f",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Be at the feeding of the 5,000 / Be at the wedding in Cana",
+     "options": [
+      "Be at the feeding of the 5,000",
+      "Be at the wedding in Cana"
+     ]
+    },
+    {
+     "id": "wyr-faith-641bdb5a",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Have Solomon's wisdom / Have Samson's strength",
+     "options": [
+      "Have Solomon's wisdom",
+      "Have Samson's strength"
+     ]
+    },
+    {
+     "id": "wyr-faith-1aadc219",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Sing in the choir / Play in the band",
+     "options": [
+      "Sing in the choir",
+      "Play in the band"
+     ]
+    },
+    {
+     "id": "wyr-faith-26564434",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Go on a mission trip abroad / Serve in your local community for a year",
+     "options": [
+      "Go on a mission trip abroad",
+      "Serve in your local community for a year"
+     ]
+    },
+    {
+     "id": "wyr-faith-531d1112",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Only hymns at service / Only contemporary worship",
+     "options": [
+      "Only hymns at service",
+      "Only contemporary worship"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wyr-office",
+   "game": "would-you-rather",
+   "title": "Work Life",
+   "groups": [
+    "office"
+   ],
+   "cards": [
+    {
+     "id": "wyr-office-1264b57d",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Work from home forever / Have the best office in town",
+     "options": [
+      "Work from home forever",
+      "Have the best office in town"
+     ]
+    },
+    {
+     "id": "wyr-office-46c3b82f",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Four-day week with longer days / Five-day week with short days",
+     "options": [
+      "Four-day week with longer days",
+      "Five-day week with short days"
+     ]
+    },
+    {
+     "id": "wyr-office-509225c7",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Have no meetings ever / Have no emails ever",
+     "options": [
+      "Have no meetings ever",
+      "Have no emails ever"
+     ]
+    },
+    {
+     "id": "wyr-office-ba40f04b",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Double your salary / Double your holidays",
+     "options": [
+      "Double your salary",
+      "Double your holidays"
+     ]
+    },
+    {
+     "id": "wyr-office-df95d9c1",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Present to the CEO / Present to the whole company",
+     "options": [
+      "Present to the CEO",
+      "Present to the whole company"
+     ]
+    },
+    {
+     "id": "wyr-office-d3f14d4e",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Free lunch every day / Free coffee forever",
+     "options": [
+      "Free lunch every day",
+      "Free coffee forever"
+     ]
+    },
+    {
+     "id": "wyr-office-b1ef6344",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Have a 5am start / Have a 10pm finish",
+     "options": [
+      "Have a 5am start",
+      "Have a 10pm finish"
+     ]
+    },
+    {
+     "id": "wyr-office-01ad4213",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Work with your best friend / Work with your role model",
+     "options": [
+      "Work with your best friend",
+      "Work with your role model"
+     ]
+    },
+    {
+     "id": "wyr-office-7fed5545",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Be the boss / Be the favourite colleague",
+     "options": [
+      "Be the boss",
+      "Be the favourite colleague"
+     ]
+    },
+    {
+     "id": "wyr-office-c3085468",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "A desk by the window / A desk by the kitchen",
+     "options": [
+      "A desk by the window",
+      "A desk by the kitchen"
+     ]
+    }
+   ]
+  }
+ ]
+}

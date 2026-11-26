@@ -1,0 +1,29 @@
+[
+  { "id": "hotseat-classic", "game": "hot-seat", "title": "Classic", "groups": ["*"], "defaults": { "tier": "clean", "groups": ["*"] },
+    "cards": [
+      "Favourite food?", "Cats or dogs?", "Best movie of all time?", "Dream holiday destination?", "Morning person or night owl?",
+      "Last song you listened to?", "Favourite childhood cartoon?", "Tea or coffee?", "One thing you can't live without?",
+      "Best day of your life so far?", "If you won the lottery, first purchase?", "Celebrity you'd love to meet?",
+      "Your most-used emoji?", "Hidden talent?", "Worst food you've ever tasted?", "Superpower of choice?",
+      "Who in this room is the funniest?", "Who in this room would survive a zombie apocalypse?", "Describe yourself in three words.",
+      "Biggest pet peeve?", "Most embarrassing childhood memory?", "Favourite season?", "Sweet or savoury?",
+      "What would your autobiography be called?", "The app you'd delete last?", "Best compliment you've ever received?",
+      "Who here would you call in an emergency?", "Dream job?", "Beach or mountains?", "One word to describe tonight?",
+      { "text": "Last person you texted?", "tier": "regular", "groups": ["friends", "campus"] },
+      { "text": "Biggest red flag in a partner?", "tier": "regular", "groups": ["friends", "campus"] },
+      { "text": "Who here would make the worst roommate?", "tier": "regular", "groups": ["friends", "campus"] },
+      { "text": "Celebrity crush?", "tier": "regular", "groups": ["friends", "campus"] },
+      { "text": "Most awkward date story?", "tier": "regular", "groups": ["friends", "campus"] },
+      { "text": "Who here would you trust with your phone unlocked?", "tier": "regular", "groups": ["friends", "campus"] },
+      { "text": "Ideal first date?", "tier": "afterDark", "groups": ["friends", "campus"] },
+      { "text": "Biggest turn-on?", "tier": "afterDark", "groups": ["friends", "campus"] },
+      { "text": "Craziest thing you've done for love?", "tier": "afterDark", "groups": ["friends", "campus"] },
+      { "text": "Who in this room is the best kisser, in your guess?", "tier": "afterDark", "groups": ["friends", "campus"] },
+      { "text": "Favourite Bible story?", "groups": ["church"] },
+      { "text": "Favourite worship song?", "groups": ["church"] },
+      { "text": "Which disciple would you be?", "groups": ["church"] },
+      { "text": "Best part of your job?", "groups": ["office"] },
+      { "text": "Worst job you've ever had?", "groups": ["office", "friends"] },
+      { "text": "Who in the office makes the best coffee?", "groups": ["office"] }
+    ] }
+]

@@ -1,0 +1,90 @@
+{
+ "code": "VDQV",
+ "me": {
+  "id": "aa3d007f",
+  "name": "Ada",
+  "isHost": true
+ },
+ "group": "friends",
+ "tier": "regular",
+ "players": [
+  {
+   "id": "aa3d007f",
+   "name": "Ada",
+   "connected": true,
+   "isHost": true
+  },
+  {
+   "id": "511ae676",
+   "name": "Bayo",
+   "connected": true,
+   "isHost": false
+  },
+  {
+   "id": "31d9cdce",
+   "name": "Chi",
+   "connected": true,
+   "isHost": false
+  },
+  {
+   "id": "24d6d175",
+   "name": "Dayo",
+   "connected": true,
+   "isHost": false
+  }
+ ],
+ "mode": "game",
+ "gameId": "imposter",
+ "game": {
+  "phase": "clues",
+  "round": 1,
+  "players": [
+   "aa3d007f",
+   "511ae676",
+   "31d9cdce",
+   "24d6d175"
+  ],
+  "me": {
+   "inRound": true,
+   "role": "imposter",
+   "word": null,
+   "category": "Sports",
+   "ready": true,
+   "vote": null
+  },
+  "ready": [
+   "aa3d007f",
+   "511ae676",
+   "31d9cdce",
+   "24d6d175"
+  ],
+  "turnOrder": [
+   "aa3d007f",
+   "511ae676",
+   "24d6d175",
+   "31d9cdce"
+  ],
+  "turn": 0,
+  "clues": [],
+  "voted": [],
+  "votes": null,
+  "accused": null,
+  "caught": null,
+  "imposterId": null,
+  "word": null,
+  "imposterGuess": null,
+  "imposterLeft": false,
+  "scores": {
+   "aa3d007f": 0,
+   "511ae676": 0,
+   "31d9cdce": 0,
+   "24d6d175": 0
+  },
+  "options": {
+   "typedClues": false,
+   "imposterSeesCategory": true
+  }
+ },
+ "mirror": null,
+ "version": 13
+}

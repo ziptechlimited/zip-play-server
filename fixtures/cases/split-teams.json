@@ -1,0 +1,35 @@
+{
+ "name": "split-teams",
+ "engine": "splitTeams",
+ "init": {
+  "names": [
+   "Ada",
+   "Bayo",
+   "Chi",
+   "Dayo",
+   "Efe",
+   "Femi",
+   "Gbenga"
+  ],
+  "teamCount": 3,
+  "seed": 314
+ },
+ "expect": {
+  "teams": [
+   [
+    "Chi",
+    "Ada",
+    "Efe"
+   ],
+   [
+    "Dayo",
+    "Bayo"
+   ],
+   [
+    "Gbenga",
+    "Femi"
+   ]
+  ],
+  "rng": 2399460600
+ }
+}

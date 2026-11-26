@@ -1,0 +1,117 @@
+{
+ "code": "VDQV",
+ "me": {
+  "id": "aa3d007f",
+  "name": "Ada",
+  "isHost": true
+ },
+ "group": "friends",
+ "tier": "regular",
+ "players": [
+  {
+   "id": "aa3d007f",
+   "name": "Ada",
+   "connected": true,
+   "isHost": true
+  },
+  {
+   "id": "511ae676",
+   "name": "Bayo",
+   "connected": true,
+   "isHost": false
+  },
+  {
+   "id": "31d9cdce",
+   "name": "Chi",
+   "connected": true,
+   "isHost": false
+  },
+  {
+   "id": "24d6d175",
+   "name": "Dayo",
+   "connected": true,
+   "isHost": false
+  }
+ ],
+ "mode": "game",
+ "gameId": "imposter",
+ "game": {
+  "phase": "result",
+  "round": 1,
+  "players": [
+   "aa3d007f",
+   "511ae676",
+   "31d9cdce",
+   "24d6d175"
+  ],
+  "me": {
+   "inRound": true,
+   "role": "imposter",
+   "word": null,
+   "category": "Sports",
+   "ready": true,
+   "vote": "511ae676"
+  },
+  "ready": [
+   "aa3d007f",
+   "511ae676",
+   "31d9cdce",
+   "24d6d175"
+  ],
+  "turnOrder": [
+   "aa3d007f",
+   "511ae676",
+   "24d6d175",
+   "31d9cdce"
+  ],
+  "turn": 4,
+  "clues": [
+   {
+    "by": "aa3d007f",
+    "text": null
+   },
+   {
+    "by": "511ae676",
+    "text": null
+   },
+   {
+    "by": "24d6d175",
+    "text": null
+   },
+   {
+    "by": "31d9cdce",
+    "text": null
+   }
+  ],
+  "voted": [
+   "aa3d007f",
+   "511ae676",
+   "31d9cdce",
+   "24d6d175"
+  ],
+  "votes": {
+   "aa3d007f": "511ae676",
+   "511ae676": "aa3d007f",
+   "31d9cdce": "aa3d007f",
+   "24d6d175": "aa3d007f"
+  },
+  "accused": "aa3d007f",
+  "caught": true,
+  "imposterId": "aa3d007f",
+  "word": "Boxing",
+  "imposterGuess": "wrong",
+  "imposterLeft": false,
+  "scores": {
+   "aa3d007f": 0,
+   "511ae676": 1,
+   "31d9cdce": 1,
+   "24d6d175": 1
+  },
+  "options": {
+   "typedClues": false,
+   "imposterSeesCategory": true
+  }
+ },
+ "mirror": null,
+ "version": 22
+}

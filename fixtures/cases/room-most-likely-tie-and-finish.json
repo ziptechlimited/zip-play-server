@@ -1,0 +1,292 @@
+{
+ "name": "room-most-likely-tie-and-finish",
+ "engine": "room",
+ "init": {
+  "game": "most-likely-to",
+  "players": [
+   {
+    "id": "ada",
+    "name": "Ada"
+   },
+   {
+    "id": "bayo",
+    "name": "Bayo"
+   },
+   {
+    "id": "chi",
+    "name": "Chi"
+   },
+   {
+    "id": "dayo",
+    "name": "Dayo"
+   }
+  ],
+  "cards": [
+   {
+    "id": "Who is most likely to A?",
+    "text": "Who is most likely to A?",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   },
+   {
+    "id": "Who is most likely to B?",
+    "text": "Who is most likely to B?",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   },
+   {
+    "id": "Who is most likely to C?",
+    "text": "Who is most likely to C?",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   }
+  ],
+  "seed": 2,
+  "options": {
+   "rounds": 7.9
+  }
+ },
+ "actions": [
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "ada"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "bayo"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "ada"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "bayo"
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "finish"
+   }
+  }
+ ],
+ "expect": {
+  "state": {
+   "phase": "final",
+   "round": 1,
+   "rounds": 7,
+   "roster": [
+    "ada",
+    "bayo",
+    "chi",
+    "dayo"
+   ],
+   "players": [
+    "ada",
+    "bayo",
+    "chi",
+    "dayo"
+   ],
+   "prompt": "Who is most likely to B?",
+   "votes": {
+    "ada": "ada",
+    "bayo": "bayo",
+    "chi": "ada",
+    "dayo": "bayo"
+   },
+   "tally": [
+    {
+     "id": "ada",
+     "count": 2
+    },
+    {
+     "id": "bayo",
+     "count": 2
+    }
+   ],
+   "titles": {
+    "ada": 1,
+    "bayo": 1,
+    "chi": 0,
+    "dayo": 0
+   },
+   "prompts": [
+    "Who is most likely to A?",
+    "Who is most likely to B?",
+    "Who is most likely to C?"
+   ],
+   "order": [
+    1,
+    0,
+    2
+   ],
+   "cursor": 1,
+   "rng": 3663131628
+  },
+  "views": {
+   "ada": {
+    "phase": "final",
+    "round": 1,
+    "rounds": 7,
+    "players": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "prompt": "Who is most likely to B?",
+    "myVote": "ada",
+    "voted": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "tally": [
+     {
+      "id": "ada",
+      "count": 2
+     },
+     {
+      "id": "bayo",
+      "count": 2
+     }
+    ],
+    "titles": {
+     "ada": 1,
+     "bayo": 1,
+     "chi": 0,
+     "dayo": 0
+    }
+   },
+   "bayo": {
+    "phase": "final",
+    "round": 1,
+    "rounds": 7,
+    "players": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "prompt": "Who is most likely to B?",
+    "myVote": "bayo",
+    "voted": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "tally": [
+     {
+      "id": "ada",
+      "count": 2
+     },
+     {
+      "id": "bayo",
+      "count": 2
+     }
+    ],
+    "titles": {
+     "ada": 1,
+     "bayo": 1,
+     "chi": 0,
+     "dayo": 0
+    }
+   },
+   "chi": {
+    "phase": "final",
+    "round": 1,
+    "rounds": 7,
+    "players": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "prompt": "Who is most likely to B?",
+    "myVote": "ada",
+    "voted": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "tally": [
+     {
+      "id": "ada",
+      "count": 2
+     },
+     {
+      "id": "bayo",
+      "count": 2
+     }
+    ],
+    "titles": {
+     "ada": 1,
+     "bayo": 1,
+     "chi": 0,
+     "dayo": 0
+    }
+   },
+   "dayo": {
+    "phase": "final",
+    "round": 1,
+    "rounds": 7,
+    "players": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "prompt": "Who is most likely to B?",
+    "myVote": "bayo",
+    "voted": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "tally": [
+     {
+      "id": "ada",
+      "count": 2
+     },
+     {
+      "id": "bayo",
+      "count": 2
+     }
+    ],
+    "titles": {
+     "ada": 1,
+     "bayo": 1,
+     "chi": 0,
+     "dayo": 0
+    }
+   }
+  }
+ }
+}

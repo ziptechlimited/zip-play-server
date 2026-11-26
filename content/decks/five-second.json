@@ -1,0 +1,30 @@
+[
+  { "id": "five-classic", "game": "five-second", "title": "Classic", "groups": ["*"], "defaults": { "tier": "clean", "groups": ["*"] },
+    "cards": [
+      "Name 3 fruits", "Name 3 countries in Africa", "Name 3 things in a kitchen", "Name 3 football clubs", "Name 3 colours of the rainbow",
+      "Name 3 things that are cold", "Name 3 musical instruments", "Name 3 car brands", "Name 3 things you take on holiday",
+      "Name 3 animals that live in water", "Name 3 superheroes", "Name 3 types of shoes", "Name 3 things that fly",
+      "Name 3 board games", "Name 3 capital cities", "Name 3 breakfast foods", "Name 3 things in a bathroom", "Name 3 jobs that wear uniforms",
+      "Name 3 social media apps", "Name 3 vegetables", "Name 3 things that are round", "Name 3 famous singers", "Name 3 cartoon characters",
+      "Name 3 things you plug in", "Name 3 sports played with a ball", "Name 3 desserts", "Name 3 things you find at a wedding",
+      "Name 3 planets", "Name 3 things that are yellow", "Name 3 languages", "Name 3 birds", "Name 3 things in a classroom",
+      { "text": "Name 3 pickup lines", "tier": "regular", "groups": ["friends", "campus"] },
+      { "text": "Name 3 excuses for being late", "tier": "regular", "groups": ["*"] },
+      { "text": "Name 3 reasons to break up with someone", "tier": "regular", "groups": ["friends", "campus"] },
+      { "text": "Name 3 things you'd never say on a first date", "tier": "afterDark", "groups": ["friends", "campus"] },
+      { "text": "Name 3 things you'd never post on your status", "tier": "afterDark", "groups": ["friends", "campus"] }
+    ] },
+  { "id": "five-bible", "game": "five-second", "title": "Bible", "groups": ["church"], "defaults": { "tier": "clean", "groups": ["church"] },
+    "cards": [
+      "Name 3 books of the Bible", "Name 3 of the twelve disciples", "Name 3 animals in Noah's ark", "Name 3 kings in the Bible",
+      "Name 3 women in the Bible", "Name 3 miracles of Jesus", "Name 3 of the Ten Commandments", "Name 3 parables",
+      "Name 3 prophets", "Name 3 fruits of the Spirit", "Name 3 places in the Bible", "Name 3 hymns", "Name 3 plagues of Egypt",
+      "Name 3 sons of Jacob", "Name 3 books written by Paul"
+    ] },
+  { "id": "five-office", "game": "five-second", "title": "Office", "groups": ["office"], "defaults": { "tier": "clean", "groups": ["office"] },
+    "cards": [
+      "Name 3 things on your desk", "Name 3 job titles", "Name 3 apps used at work", "Name 3 excuses for missing a meeting",
+      "Name 3 office snacks", "Name 3 things you do on a call while muted", "Name 3 famous companies", "Name 3 things in a meeting room",
+      "Name 3 words that mean 'busy'", "Name 3 public holidays"
+    ] }
+]

@@ -1,0 +1,35 @@
+{
+ "code": "JRRF",
+ "me": {
+  "id": "c49f8e15",
+  "name": "Chi",
+  "isHost": false
+ },
+ "group": "friends",
+ "tier": "regular",
+ "players": [
+  {
+   "id": "c94a57da",
+   "name": "Ada",
+   "connected": true,
+   "isHost": true
+  },
+  {
+   "id": "2e1d6ea3",
+   "name": "Bayo",
+   "connected": true,
+   "isHost": false
+  },
+  {
+   "id": "c49f8e15",
+   "name": "Chi",
+   "connected": true,
+   "isHost": false
+  }
+ ],
+ "mode": "lobby",
+ "gameId": null,
+ "game": null,
+ "mirror": null,
+ "version": 6
+}

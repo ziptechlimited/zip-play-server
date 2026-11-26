@@ -1,0 +1,47 @@
+import type { Card } from '../types';
+
+export interface RoomPlayer {
+  id: string;
+  name: string;
+}
+
+export interface RoomCtx {
+  players: RoomPlayer[];
+  /** Already filtered for the room's group + tier. */
+  cards: Card[];
+  seed: number;
+  options: Record<string, unknown>;
+}
+
+/**
+ * A game played on everyone's device. The server holds the state and is the
+ * only thing that calls these; clients only ever see `view(state, me)`.
+ */
+export interface RoomGameDef<S = any, A extends { type: string } = any> {
+  id: string;
+  minPlayers: number;
+  init(ctx: RoomCtx): S;
+  /** Apply an action from player `by`. Return the same object to ignore it. */
+  reduce(s: S, a: A, by: string, isHost: boolean): S;
+  /** Roster changed (join / leave / kick). Removed players must be dropped from the round. */
+  syncPlayers(s: S, players: RoomPlayer[]): S;
+  /** Everything `playerId` is allowed to see. Never leak secrets here. */
+  view(s: S, playerId: string): unknown;
+}
+
+export const ids = (players: RoomPlayer[]) => players.map((p) => p.id);
+
+export function tallyVotes(votes: Record<string, string | number>): { key: string; count: number }[] {
+  const counts = new Map<string, number>();
+  for (const target of Object.values(votes)) counts.set(String(target), (counts.get(String(target)) ?? 0) + 1);
+  // Ties break by plain code-unit order (not localeCompare) so the Dart port matches exactly.
+  return [...counts.entries()]
+    .map(([key, count]) => ({ key, count }))
+    .sort((a, b) => b.count - a.count || (a.key < b.key ? -1 : a.key > b.key ? 1 : 0));
+}
+
+export function withoutKeys<T>(rec: Record<string, T>, drop: (key: string, value: T) => boolean): Record<string, T> {
+  const out: Record<string, T> = {};
+  for (const [k, v] of Object.entries(rec)) if (!drop(k, v)) out[k] = v;
+  return out;
+}

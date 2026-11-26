@@ -1,0 +1,118 @@
+{
+ "name": "truth-or-dare-piles",
+ "engine": "deck",
+ "init": {
+  "game": "truth-or-dare",
+  "players": [
+   "Ada",
+   "Bayo",
+   "Chi"
+  ],
+  "seed": 2024,
+  "cards": [
+   {
+    "id": "t1",
+    "kind": "truth"
+   },
+   {
+    "id": "t2",
+    "kind": "truth"
+   },
+   {
+    "id": "t3",
+    "kind": "truth"
+   },
+   {
+    "id": "t4",
+    "kind": "truth"
+   },
+   {
+    "id": "d1",
+    "kind": "dare"
+   },
+   {
+    "id": "d2",
+    "kind": "dare"
+   },
+   {
+    "id": "d3",
+    "kind": "dare"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "type": "draw",
+   "kind": "truth"
+  },
+  {
+   "type": "nextTurn"
+  },
+  {
+   "type": "draw",
+   "kind": "dare"
+  },
+  {
+   "type": "draw",
+   "kind": "dare"
+  },
+  {
+   "type": "nextTurn"
+  },
+  {
+   "type": "draw"
+  },
+  {
+   "type": "draw",
+   "kind": "dare"
+  },
+  {
+   "type": "draw",
+   "kind": "dare"
+  },
+  {
+   "type": "draw",
+   "kind": "missing"
+  },
+  {
+   "type": "setPlayers",
+   "players": [
+    "Ada"
+   ]
+  },
+  {
+   "type": "nextTurn"
+  }
+ ],
+ "expect": {
+  "game": "truth-or-dare",
+  "players": [
+   "Ada"
+  ],
+  "turn": 0,
+  "piles": {
+   "dare": {
+    "order": [
+     "d3",
+     "d2",
+     "d1"
+    ],
+    "cursor": 2
+   },
+   "truth": {
+    "order": [
+     "t3",
+     "t1",
+     "t4",
+     "t2"
+    ],
+    "cursor": 1
+   }
+  },
+  "currentCardId": null,
+  "currentKind": null,
+  "revealed": false,
+  "drawn": 6,
+  "rng": 1767626640
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "name": "mirror-truth-or-dare",
+ "engine": "mirrorDeck",
+ "init": {
+  "state": {
+   "game": "truth-or-dare",
+   "players": [
+    "Ada",
+    "Bayo"
+   ],
+   "seed": 3,
+   "cards": [
+    {
+     "id": "t1",
+     "kind": "truth"
+    },
+    {
+     "id": "d1",
+     "kind": "dare"
+    }
+   ]
+  },
+  "game": {
+   "id": "truth-or-dare",
+   "name": "Truth or Dare",
+   "groupNames": {
+    "office": "Truth or Task"
+   },
+   "config": {}
+  },
+  "group": "office",
+  "cards": {
+   "t1": {
+    "id": "t1",
+    "text": "First job?",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ],
+    "kind": "truth"
+   },
+   "d1": {
+    "id": "d1",
+    "text": "Robot dance",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ],
+    "kind": "dare"
+   }
+  },
+  "extra": {
+   "headline": "Ada's turn"
+  }
+ },
+ "actions": [
+  {
+   "type": "draw",
+   "kind": "truth"
+  }
+ ],
+ "expect": {
+  "gameId": "truth-or-dare",
+  "title": "Truth or Task",
+  "headline": "Ada's turn",
+  "card": {
+   "text": "First job?",
+   "label": "truth"
+  },
+  "cardHidden": false,
+  "remainingMs": null,
+  "scores": [],
+  "log": []
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "name": "mirror-charades",
+ "engine": "mirrorTimed",
+ "init": {
+  "state": {
+   "game": "charades",
+   "config": {
+    "roundSeconds": 60,
+    "maxCardsPerRound": null,
+    "judgeAfterTime": false,
+    "roundsPerTeam": 2,
+    "scoring": {
+     "correct": 1,
+     "pass": 0,
+     "foul": -1
+    }
+   },
+   "teams": [
+    "Lions",
+    "Eagles"
+   ],
+   "cardIds": [
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "seed": 8
+  },
+  "game": {
+   "id": "charades",
+   "name": "Charades",
+   "groupNames": {
+    "church": "Bible Charades"
+   },
+   "config": {}
+  },
+  "group": "church",
+  "cards": {
+   "c1": {
+    "id": "c1",
+    "text": "Lion",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   },
+   "c2": {
+    "id": "c2",
+    "text": "Pizza",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ],
+    "banned": [
+     "cheese",
+     "slice",
+     "Italian",
+     "delivery",
+     "pepperoni"
+    ]
+   },
+   "c3": {
+    "id": "c3",
+    "text": "Rain",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   }
+  },
+  "now": 31500
+ },
+ "actions": [
+  {
+   "type": "startRound",
+   "now": 1000
+  },
+  {
+   "type": "mark",
+   "result": "correct"
+  },
+  {
+   "type": "mark",
+   "result": "foul"
+  }
+ ],
+ "expect": {
+  "gameId": "charades",
+  "title": "Bible Charades",
+  "headline": "Lions is playing",
+  "card": {
+   "text": "Lion"
+  },
+  "cardHidden": false,
+  "remainingMs": 29500,
+  "scores": [
+   {
+    "name": "Lions",
+    "score": 0,
+    "active": true
+   },
+   {
+    "name": "Eagles",
+    "score": 0,
+    "active": false
+   }
+  ],
+  "log": [
+   {
+    "text": "Rain",
+    "result": "correct"
+   },
+   {
+    "text": "Pizza",
+    "result": "foul"
+   }
+  ]
+ }
+}

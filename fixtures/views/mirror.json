@@ -1,0 +1,49 @@
+{
+ "code": "RVMM",
+ "me": {
+  "id": "74983470",
+  "name": "Bayo",
+  "isHost": false
+ },
+ "group": "friends",
+ "tier": "regular",
+ "players": [
+  {
+   "id": "1e216887",
+   "name": "Ada",
+   "connected": true,
+   "isHost": true
+  },
+  {
+   "id": "74983470",
+   "name": "Bayo",
+   "connected": true,
+   "isHost": false
+  }
+ ],
+ "mode": "mirror",
+ "gameId": "charades",
+ "game": null,
+ "mirror": {
+  "gameId": "charades",
+  "title": "Charades",
+  "headline": "Team 1's turn",
+  "card": null,
+  "cardHidden": true,
+  "remainingMs": 42000,
+  "scores": [
+   {
+    "name": "Team 1",
+    "score": 2,
+    "active": true
+   }
+  ],
+  "log": [
+   {
+    "text": "Lion",
+    "result": "correct"
+   }
+  ]
+ },
+ "version": 5
+}

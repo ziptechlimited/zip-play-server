@@ -1,0 +1,113 @@
+{
+ "name": "five-second-judging",
+ "engine": "timedTeams",
+ "init": {
+  "game": "five-second",
+  "config": {
+   "roundSeconds": 5,
+   "maxCardsPerRound": 1,
+   "judgeAfterTime": true,
+   "roundsPerTeam": 1,
+   "scoring": {
+    "correct": 1,
+    "pass": 0,
+    "foul": 0
+   }
+  },
+  "teams": [
+   "Ada",
+   "Bayo",
+   "Chi"
+  ],
+  "cardIds": [
+   "f1",
+   "f2",
+   "f3",
+   "f4"
+  ],
+  "seed": 99
+ },
+ "actions": [
+  {
+   "type": "startRound",
+   "now": 0
+  },
+  {
+   "type": "timeUp"
+  },
+  {
+   "type": "mark",
+   "result": "correct"
+  },
+  {
+   "type": "nextTurn"
+  },
+  {
+   "type": "startRound",
+   "now": 10
+  },
+  {
+   "type": "mark",
+   "result": "correct"
+  },
+  {
+   "type": "nextTurn"
+  },
+  {
+   "type": "startRound",
+   "now": 20
+  },
+  {
+   "type": "timeUp"
+  },
+  {
+   "type": "mark",
+   "result": "pass"
+  },
+  {
+   "type": "nextTurn"
+  }
+ ],
+ "expect": {
+  "game": "five-second",
+  "config": {
+   "roundSeconds": 5,
+   "maxCardsPerRound": 1,
+   "judgeAfterTime": true,
+   "roundsPerTeam": 1,
+   "scoring": {
+    "correct": 1,
+    "pass": 0,
+    "foul": 0
+   }
+  },
+  "phase": "gameOver",
+  "teams": [
+   {
+    "name": "Ada",
+    "score": 1
+   },
+   {
+    "name": "Bayo",
+    "score": 1
+   },
+   {
+    "name": "Chi",
+    "score": 0
+   }
+  ],
+  "teamIndex": 2,
+  "round": 1,
+  "order": [
+   "f4",
+   "f1",
+   "f2",
+   "f3"
+  ],
+  "cursor": 3,
+  "currentCardId": null,
+  "roundEndsAt": null,
+  "roundLog": [],
+  "rng": 1199730242
+ }
+}

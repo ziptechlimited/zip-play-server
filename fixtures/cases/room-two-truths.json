@@ -1,0 +1,445 @@
+{
+ "name": "room-two-truths",
+ "engine": "room",
+ "init": {
+  "game": "two-truths",
+  "players": [
+   {
+    "id": "ada",
+    "name": "Ada"
+   },
+   {
+    "id": "bayo",
+    "name": "Bayo"
+   },
+   {
+    "id": "chi",
+    "name": "Chi"
+   },
+   {
+    "id": "dayo",
+    "name": "Dayo"
+   }
+  ],
+  "cards": [],
+  "seed": 31,
+  "options": {}
+ },
+ "actions": [
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "submit",
+    "statements": [
+     " one ",
+     "two",
+     "three"
+    ],
+    "lie": 2
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "submit",
+    "statements": [
+     "a",
+     "b"
+    ],
+    "lie": 0
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "submit",
+    "statements": [
+     "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+     "b",
+     "c"
+    ],
+    "lie": 0
+   }
+  },
+  {
+   "sync": [
+    {
+     "id": "ada",
+     "name": "Ada"
+    },
+    {
+     "id": "bayo",
+     "name": "Bayo"
+    },
+    {
+     "id": "chi",
+     "name": "Chi"
+    },
+    {
+     "id": "dayo",
+     "name": "Dayo"
+    },
+    {
+     "id": "efe",
+     "name": "Efe"
+    }
+   ]
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "submit",
+    "statements": [
+     "p",
+     "q",
+     "r"
+    ],
+    "lie": 1
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "startGuessing"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "guess",
+    "index": 0
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "guess",
+    "index": 1
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "guess",
+    "index": 2
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "guess",
+    "index": 0
+   }
+  },
+  {
+   "by": "efe",
+   "host": false,
+   "action": {
+    "type": "guess",
+    "index": 1
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "closeGuess"
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "next"
+   }
+  },
+  {
+   "sync": [
+    {
+     "id": "ada",
+     "name": "Ada"
+    },
+    {
+     "id": "bayo",
+     "name": "Bayo"
+    },
+    {
+     "id": "dayo",
+     "name": "Dayo"
+    },
+    {
+     "id": "efe",
+     "name": "Efe"
+    }
+   ]
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "guess",
+    "index": 0
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "guess",
+    "index": 0
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "guess",
+    "index": 0
+   }
+  },
+  {
+   "by": "efe",
+   "host": false,
+   "action": {
+    "type": "guess",
+    "index": 0
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "next"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "guess",
+    "index": 1
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "guess",
+    "index": 1
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "guess",
+    "index": 1
+   }
+  },
+  {
+   "by": "efe",
+   "host": false,
+   "action": {
+    "type": "guess",
+    "index": 1
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "next"
+   }
+  }
+ ],
+ "expect": {
+  "state": {
+   "phase": "final",
+   "roster": [
+    "ada",
+    "bayo",
+    "dayo",
+    "efe"
+   ],
+   "players": [
+    "ada",
+    "bayo",
+    "dayo",
+    "efe"
+   ],
+   "entries": {
+    "ada": {
+     "statements": [
+      "one",
+      "two",
+      "three"
+     ],
+     "lie": 2
+    },
+    "bayo": {
+     "statements": [
+      "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "b",
+      "c"
+     ],
+     "lie": 0
+    }
+   },
+   "spotlightOrder": [
+    "ada",
+    "bayo"
+   ],
+   "spot": 2,
+   "guesses": {},
+   "scores": {
+    "ada": 3,
+    "bayo": 4,
+    "chi": 2,
+    "dayo": 0,
+    "efe": 1
+   },
+   "rng": 3663131657
+  },
+  "views": {
+   "ada": {
+    "phase": "final",
+    "players": [
+     "ada",
+     "bayo",
+     "dayo",
+     "efe"
+    ],
+    "submitted": [
+     "ada",
+     "bayo"
+    ],
+    "mine": {
+     "statements": [
+      "one",
+      "two",
+      "three"
+     ],
+     "lie": 2
+    },
+    "spotlight": null,
+    "spot": 2,
+    "total": 2,
+    "statements": null,
+    "lie": null,
+    "myGuess": null,
+    "guessed": [],
+    "guesses": null,
+    "scores": {
+     "ada": 3,
+     "bayo": 4,
+     "chi": 2,
+     "dayo": 0,
+     "efe": 1
+    }
+   },
+   "bayo": {
+    "phase": "final",
+    "players": [
+     "ada",
+     "bayo",
+     "dayo",
+     "efe"
+    ],
+    "submitted": [
+     "ada",
+     "bayo"
+    ],
+    "mine": {
+     "statements": [
+      "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "b",
+      "c"
+     ],
+     "lie": 0
+    },
+    "spotlight": null,
+    "spot": 2,
+    "total": 2,
+    "statements": null,
+    "lie": null,
+    "myGuess": null,
+    "guessed": [],
+    "guesses": null,
+    "scores": {
+     "ada": 3,
+     "bayo": 4,
+     "chi": 2,
+     "dayo": 0,
+     "efe": 1
+    }
+   },
+   "dayo": {
+    "phase": "final",
+    "players": [
+     "ada",
+     "bayo",
+     "dayo",
+     "efe"
+    ],
+    "submitted": [
+     "ada",
+     "bayo"
+    ],
+    "mine": null,
+    "spotlight": null,
+    "spot": 2,
+    "total": 2,
+    "statements": null,
+    "lie": null,
+    "myGuess": null,
+    "guessed": [],
+    "guesses": null,
+    "scores": {
+     "ada": 3,
+     "bayo": 4,
+     "chi": 2,
+     "dayo": 0,
+     "efe": 1
+    }
+   },
+   "efe": {
+    "phase": "final",
+    "players": [
+     "ada",
+     "bayo",
+     "dayo",
+     "efe"
+    ],
+    "submitted": [
+     "ada",
+     "bayo"
+    ],
+    "mine": null,
+    "spotlight": null,
+    "spot": 2,
+    "total": 2,
+    "statements": null,
+    "lie": null,
+    "myGuess": null,
+    "guessed": [],
+    "guesses": null,
+    "scores": {
+     "ada": 3,
+     "bayo": 4,
+     "chi": 2,
+     "dayo": 0,
+     "efe": 1
+    }
+   }
+  }
+ }
+}

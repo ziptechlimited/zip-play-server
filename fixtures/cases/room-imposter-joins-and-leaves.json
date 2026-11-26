@@ -1,0 +1,572 @@
+{
+ "name": "room-imposter-joins-and-leaves",
+ "engine": "room",
+ "init": {
+  "game": "imposter",
+  "players": [
+   {
+    "id": "ada",
+    "name": "Ada"
+   },
+   {
+    "id": "bayo",
+    "name": "Bayo"
+   },
+   {
+    "id": "chi",
+    "name": "Chi"
+   },
+   {
+    "id": "dayo",
+    "name": "Dayo"
+   }
+  ],
+  "cards": [
+   {
+    "id": "Pizza",
+    "text": "Pizza",
+    "kind": "Food",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   },
+   {
+    "id": "Lion",
+    "text": "Lion",
+    "kind": "Animals",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   },
+   {
+    "id": "Beach",
+    "text": "Beach",
+    "kind": "Places",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   },
+   {
+    "id": "Doctor",
+    "text": "Doctor",
+    "kind": "Jobs",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   }
+  ],
+  "seed": 5,
+  "options": {}
+ },
+ "actions": [
+  {
+   "sync": [
+    {
+     "id": "ada",
+     "name": "Ada"
+    },
+    {
+     "id": "bayo",
+     "name": "Bayo"
+    },
+    {
+     "id": "chi",
+     "name": "Chi"
+    },
+    {
+     "id": "dayo",
+     "name": "Dayo"
+    },
+    {
+     "id": "efe",
+     "name": "Efe"
+    }
+   ]
+  },
+  {
+   "by": "efe",
+   "host": false,
+   "action": {
+    "type": "ready"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ready"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ready"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "ready"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "ready"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "sync": [
+    {
+     "id": "ada",
+     "name": "Ada"
+    },
+    {
+     "id": "chi",
+     "name": "Chi"
+    },
+    {
+     "id": "dayo",
+     "name": "Dayo"
+    },
+    {
+     "id": "efe",
+     "name": "Efe"
+    }
+   ]
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "sync": [
+    {
+     "id": "ada",
+     "name": "Ada"
+    },
+    {
+     "id": "bayo",
+     "name": "Bayo"
+    },
+    {
+     "id": "dayo",
+     "name": "Dayo"
+    },
+    {
+     "id": "efe",
+     "name": "Efe"
+    }
+   ]
+  }
+ ],
+ "expect": {
+  "state": {
+   "phase": "result",
+   "round": 1,
+   "roster": [
+    "ada",
+    "bayo",
+    "dayo",
+    "efe"
+   ],
+   "players": [
+    "ada",
+    "dayo"
+   ],
+   "imposterId": "bayo",
+   "word": "Beach",
+   "category": "Places",
+   "ready": [
+    "ada",
+    "bayo",
+    "dayo"
+   ],
+   "turnOrder": [
+    "ada",
+    "bayo",
+    "dayo"
+   ],
+   "turn": 2,
+   "clues": [
+    {
+     "by": "ada",
+     "text": null
+    },
+    {
+     "by": "bayo",
+     "text": null
+    }
+   ],
+   "votes": {},
+   "accused": null,
+   "caught": null,
+   "imposterGuess": null,
+   "imposterLeft": true,
+   "scores": {
+    "ada": 0,
+    "bayo": 0,
+    "chi": 0,
+    "dayo": 0,
+    "efe": 0
+   },
+   "deck": [
+    {
+     "word": "Pizza",
+     "category": "Food"
+    },
+    {
+     "word": "Lion",
+     "category": "Animals"
+    },
+    {
+     "word": "Beach",
+     "category": "Places"
+    },
+    {
+     "word": "Doctor",
+     "category": "Jobs"
+    }
+   ],
+   "order": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "cursor": 1,
+   "rng": 4231026104,
+   "options": {
+    "typedClues": false,
+    "imposterSeesCategory": true
+   }
+  },
+  "views": {
+   "ada": {
+    "phase": "result",
+    "round": 1,
+    "players": [
+     "ada",
+     "dayo"
+    ],
+    "me": {
+     "inRound": true,
+     "role": "crew",
+     "word": "Beach",
+     "category": "Places",
+     "ready": true,
+     "vote": null
+    },
+    "ready": [
+     "ada",
+     "bayo",
+     "dayo"
+    ],
+    "turnOrder": [
+     "ada",
+     "bayo",
+     "dayo"
+    ],
+    "turn": 2,
+    "clues": [
+     {
+      "by": "ada",
+      "text": null
+     },
+     {
+      "by": "bayo",
+      "text": null
+     }
+    ],
+    "voted": [],
+    "votes": {},
+    "accused": null,
+    "caught": null,
+    "imposterId": "bayo",
+    "word": "Beach",
+    "imposterGuess": null,
+    "imposterLeft": true,
+    "scores": {
+     "ada": 0,
+     "bayo": 0,
+     "chi": 0,
+     "dayo": 0,
+     "efe": 0
+    },
+    "options": {
+     "typedClues": false,
+     "imposterSeesCategory": true
+    }
+   },
+   "bayo": {
+    "phase": "result",
+    "round": 1,
+    "players": [
+     "ada",
+     "dayo"
+    ],
+    "me": {
+     "inRound": false,
+     "role": null,
+     "word": null,
+     "category": null,
+     "ready": true,
+     "vote": null
+    },
+    "ready": [
+     "ada",
+     "bayo",
+     "dayo"
+    ],
+    "turnOrder": [
+     "ada",
+     "bayo",
+     "dayo"
+    ],
+    "turn": 2,
+    "clues": [
+     {
+      "by": "ada",
+      "text": null
+     },
+     {
+      "by": "bayo",
+      "text": null
+     }
+    ],
+    "voted": [],
+    "votes": {},
+    "accused": null,
+    "caught": null,
+    "imposterId": "bayo",
+    "word": "Beach",
+    "imposterGuess": null,
+    "imposterLeft": true,
+    "scores": {
+     "ada": 0,
+     "bayo": 0,
+     "chi": 0,
+     "dayo": 0,
+     "efe": 0
+    },
+    "options": {
+     "typedClues": false,
+     "imposterSeesCategory": true
+    }
+   },
+   "dayo": {
+    "phase": "result",
+    "round": 1,
+    "players": [
+     "ada",
+     "dayo"
+    ],
+    "me": {
+     "inRound": true,
+     "role": "crew",
+     "word": "Beach",
+     "category": "Places",
+     "ready": true,
+     "vote": null
+    },
+    "ready": [
+     "ada",
+     "bayo",
+     "dayo"
+    ],
+    "turnOrder": [
+     "ada",
+     "bayo",
+     "dayo"
+    ],
+    "turn": 2,
+    "clues": [
+     {
+      "by": "ada",
+      "text": null
+     },
+     {
+      "by": "bayo",
+      "text": null
+     }
+    ],
+    "voted": [],
+    "votes": {},
+    "accused": null,
+    "caught": null,
+    "imposterId": "bayo",
+    "word": "Beach",
+    "imposterGuess": null,
+    "imposterLeft": true,
+    "scores": {
+     "ada": 0,
+     "bayo": 0,
+     "chi": 0,
+     "dayo": 0,
+     "efe": 0
+    },
+    "options": {
+     "typedClues": false,
+     "imposterSeesCategory": true
+    }
+   },
+   "efe": {
+    "phase": "result",
+    "round": 1,
+    "players": [
+     "ada",
+     "dayo"
+    ],
+    "me": {
+     "inRound": false,
+     "role": null,
+     "word": null,
+     "category": null,
+     "ready": false,
+     "vote": null
+    },
+    "ready": [
+     "ada",
+     "bayo",
+     "dayo"
+    ],
+    "turnOrder": [
+     "ada",
+     "bayo",
+     "dayo"
+    ],
+    "turn": 2,
+    "clues": [
+     {
+      "by": "ada",
+      "text": null
+     },
+     {
+      "by": "bayo",
+      "text": null
+     }
+    ],
+    "voted": [],
+    "votes": {},
+    "accused": null,
+    "caught": null,
+    "imposterId": "bayo",
+    "word": "Beach",
+    "imposterGuess": null,
+    "imposterLeft": true,
+    "scores": {
+     "ada": 0,
+     "bayo": 0,
+     "chi": 0,
+     "dayo": 0,
+     "efe": 0
+    },
+    "options": {
+     "typedClues": false,
+     "imposterSeesCategory": true
+    }
+   }
+  }
+ }
+}

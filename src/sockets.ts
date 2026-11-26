@@ -1,0 +1,145 @@
+import type { Server, Socket } from 'socket.io';
+import { MIN_PROTOCOL, SERVER_EVENTS, type RoomError } from './shared/engine';
+import type { Player, Result, Room, RoomManager } from './rooms';
+import type { RoomStore } from './store';
+
+type AckFn = (res: unknown) => void;
+interface SocketData {
+  code?: string;
+  playerId?: string;
+  bucket: { tokens: number; at: number };
+}
+
+const RATE = { perSecond: 15, burst: 40 };
+
+export function wireSockets(io: Server, rooms: RoomManager, store: RoomStore) {
+  const broadcast = (room: Room) => {
+    store.save(room);
+    for (const p of room.players) if (p.socketId) io.to(p.socketId).emit(SERVER_EVENTS.state, rooms.viewFor(room, p.id));
+  };
+
+  const closeSocket = (socketId: string, reason: RoomError | 'opened_elsewhere' | 'left') => {
+    const s = io.sockets.sockets.get(socketId);
+    if (!s) return;
+    s.emit(SERVER_EVENTS.closed, { reason });
+    (s.data as SocketData).code = undefined;
+    (s.data as SocketData).playerId = undefined;
+  };
+
+  io.on('connection', (socket: Socket) => {
+    const data = socket.data as SocketData;
+    data.bucket = { tokens: RATE.burst, at: Date.now() };
+
+    const allowed = () => {
+      const t = Date.now();
+      data.bucket.tokens = Math.min(RATE.burst, data.bucket.tokens + ((t - data.bucket.at) / 1000) * RATE.perSecond);
+      data.bucket.at = t;
+      if (data.bucket.tokens < 1) return false;
+      data.bucket.tokens -= 1;
+      return true;
+    };
+
+    const current = (): { room: Room; player: Player } | null => {
+      const room = data.code ? rooms.get(data.code) : undefined;
+      const player = room?.players.find((p) => p.id === data.playerId && p.socketId === socket.id);
+      return room && player ? { room, player } : null;
+    };
+
+    const seat = (room: Room, player: Player) => {
+      const prev = current();
+      if (prev && (prev.room !== room || prev.player !== player)) {
+        rooms.detach(prev.room, socket.id);
+        broadcast(prev.room);
+      }
+      const replaced = rooms.attach(room, player, socket.id);
+      if (replaced) closeSocket(replaced, 'opened_elsewhere');
+      data.code = room.code;
+      data.playerId = player.id;
+      broadcast(room);
+      return { code: room.code, playerId: player.id, token: player.token };
+    };
+
+    /** Register a handler with rate limiting, ack and error safety. */
+    const on = (event: string, handler: (payload: any) => Result<object> | object) => {
+      socket.on(event, (payload: unknown, ack?: AckFn) => {
+        const reply = typeof ack === 'function' ? ack : () => {};
+        if (!allowed()) return reply({ ok: false, error: 'rate_limited' });
+        try {
+          const res = handler(payload ?? {});
+          reply('ok' in res ? res : { ok: true, ...res });
+        } catch (e) {
+          console.error(`error in ${event}`, e);
+          reply({ ok: false, error: 'bad_request' });
+        }
+      });
+    };
+
+    /** Handler that needs the caller to be seated in a room. */
+    const inRoom = (event: string, handler: (ctx: { room: Room; player: Player }, payload: any) => Result<object>) =>
+      on(event, (payload) => {
+        const ctx = current();
+        if (!ctx) return { ok: false, error: 'not_found' };
+        const res = handler(ctx, payload);
+        if (res.ok && rooms.get(ctx.room.code)) broadcast(ctx.room);
+        return res;
+      });
+
+    const tooOld = (p: { v?: unknown }) => typeof p.v !== 'number' || p.v < MIN_PROTOCOL;
+
+    on('room:create', (p) => {
+      if (tooOld(p)) return { ok: false, error: 'update_required' };
+      const res = rooms.create({ name: p.name, group: p.group, tier: p.tier, gameId: p.gameId });
+      return res.ok ? { ok: true, ...seat(res.room, res.player) } : res;
+    });
+
+    on('room:join', (p) => {
+      if (tooOld(p)) return { ok: false, error: 'update_required' };
+      const res = rooms.join(p.code, p.name);
+      return res.ok ? { ok: true, ...seat(res.room, res.player) } : res;
+    });
+
+    on('room:resume', (p) => {
+      if (tooOld(p)) return { ok: false, error: 'update_required' };
+      const res = rooms.resume(p.code, p.token);
+      return res.ok ? { ok: true, ...seat(res.room, res.player) } : res;
+    });
+
+    on('room:leave', () => {
+      const ctx = current();
+      if (!ctx) return { ok: true };
+      rooms.leave(ctx.room, ctx.player.id);
+      data.code = data.playerId = undefined;
+      if (rooms.get(ctx.room.code)) broadcast(ctx.room);
+      else store.remove(ctx.room.code);
+      return { ok: true };
+    });
+
+    inRoom('room:kick', ({ room, player }, p) => {
+      const res = rooms.kick(room, player.id, p.playerId);
+      if (res.ok && res.player.socketId) closeSocket(res.player.socketId, 'kicked');
+      return res.ok ? { ok: true } : res;
+    });
+    inRoom('room:makeHost', ({ room, player }, p) => rooms.makeHost(room, player.id, p.playerId));
+    inRoom('room:select', ({ room, player }, p) => rooms.select(room, player.id, p.gameId ?? null));
+    inRoom('game:start', ({ room, player }, p) => rooms.start(room, player.id, p.gameId, p.options));
+    inRoom('game:end', ({ room, player }) => rooms.end(room, player.id));
+    inRoom('mirror:update', ({ room, player }, p) => rooms.mirrorUpdate(room, player.id, p.view));
+    inRoom('mirror:stop', ({ room, player }) => rooms.end(room, player.id));
+
+    // Actions don't go through inRoom: unchanged state shouldn't trigger a broadcast.
+    on('game:action', (p) => {
+      const ctx = current();
+      if (!ctx) return { ok: false, error: 'not_found' };
+      const res = rooms.action(ctx.room, ctx.player.id, p.action);
+      if (res.ok && res.changed) broadcast(ctx.room);
+      return res.ok ? { ok: true } : res;
+    });
+
+    socket.on('disconnect', () => {
+      const ctx = current();
+      if (ctx && rooms.detach(ctx.room, socket.id)) broadcast(ctx.room);
+    });
+  });
+
+  return { broadcast };
+}

@@ -1,0 +1,72 @@
+{
+ "code": "KFPD",
+ "me": {
+  "id": "86be05e0",
+  "name": "Ada",
+  "isHost": true
+ },
+ "group": "friends",
+ "tier": "regular",
+ "players": [
+  {
+   "id": "86be05e0",
+   "name": "Ada",
+   "connected": true,
+   "isHost": true
+  },
+  {
+   "id": "88a79268",
+   "name": "Bayo",
+   "connected": true,
+   "isHost": false
+  },
+  {
+   "id": "9e7921da",
+   "name": "Chi",
+   "connected": true,
+   "isHost": false
+  }
+ ],
+ "mode": "game",
+ "gameId": "two-truths",
+ "game": {
+  "phase": "guess",
+  "players": [
+   "86be05e0",
+   "88a79268",
+   "9e7921da"
+  ],
+  "submitted": [
+   "86be05e0",
+   "88a79268",
+   "9e7921da"
+  ],
+  "mine": {
+   "statements": [
+    "I can swim",
+    "I have a twin",
+    "I met a king"
+   ],
+   "lie": 1
+  },
+  "spotlight": "9e7921da",
+  "spot": 0,
+  "total": 3,
+  "statements": [
+   "I can swim",
+   "I have a twin",
+   "I met a king"
+  ],
+  "lie": null,
+  "myGuess": null,
+  "guessed": [],
+  "guesses": null,
+  "scores": {
+   "86be05e0": 0,
+   "88a79268": 0,
+   "9e7921da": 0
+  }
+ },
+ "mirror": null,
+ "version": 10
+}

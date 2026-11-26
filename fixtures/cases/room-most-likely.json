@@ -1,0 +1,262 @@
+{
+ "name": "room-most-likely",
+ "engine": "room",
+ "init": {
+  "game": "most-likely-to",
+  "players": [
+   {
+    "id": "ada",
+    "name": "Ada"
+   },
+   {
+    "id": "bayo",
+    "name": "Bayo"
+   },
+   {
+    "id": "chi",
+    "name": "Chi"
+   },
+   {
+    "id": "dayo",
+    "name": "Dayo"
+   }
+  ],
+  "cards": [
+   {
+    "id": "Who is most likely to A?",
+    "text": "Who is most likely to A?",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   },
+   {
+    "id": "Who is most likely to B?",
+    "text": "Who is most likely to B?",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   },
+   {
+    "id": "Who is most likely to C?",
+    "text": "Who is most likely to C?",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   }
+  ],
+  "seed": 9,
+  "options": {
+   "rounds": 2
+  }
+ },
+ "actions": [
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "chi"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "chi"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "ada"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "nobody"
+   }
+  },
+  {
+   "sync": [
+    {
+     "id": "ada",
+     "name": "Ada"
+    },
+    {
+     "id": "bayo",
+     "name": "Bayo"
+    },
+    {
+     "id": "chi",
+     "name": "Chi"
+    }
+   ]
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "next"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "bayo"
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "closeVote"
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "next"
+   }
+  }
+ ],
+ "expect": {
+  "state": {
+   "phase": "final",
+   "round": 2,
+   "rounds": 2,
+   "roster": [
+    "ada",
+    "bayo",
+    "chi"
+   ],
+   "players": [
+    "ada",
+    "bayo",
+    "chi"
+   ],
+   "prompt": "Who is most likely to A?",
+   "votes": {
+    "ada": "bayo"
+   },
+   "tally": [
+    {
+     "id": "bayo",
+     "count": 1
+    }
+   ],
+   "titles": {
+    "ada": 0,
+    "bayo": 1,
+    "chi": 1,
+    "dayo": 0
+   },
+   "prompts": [
+    "Who is most likely to A?",
+    "Who is most likely to B?",
+    "Who is most likely to C?"
+   ],
+   "order": [
+    2,
+    0,
+    1
+   ],
+   "cursor": 2,
+   "rng": 3663131635
+  },
+  "views": {
+   "ada": {
+    "phase": "final",
+    "round": 2,
+    "rounds": 2,
+    "players": [
+     "ada",
+     "bayo",
+     "chi"
+    ],
+    "prompt": "Who is most likely to A?",
+    "myVote": "bayo",
+    "voted": [
+     "ada"
+    ],
+    "tally": [
+     {
+      "id": "bayo",
+      "count": 1
+     }
+    ],
+    "titles": {
+     "ada": 0,
+     "bayo": 1,
+     "chi": 1,
+     "dayo": 0
+    }
+   },
+   "bayo": {
+    "phase": "final",
+    "round": 2,
+    "rounds": 2,
+    "players": [
+     "ada",
+     "bayo",
+     "chi"
+    ],
+    "prompt": "Who is most likely to A?",
+    "myVote": null,
+    "voted": [
+     "ada"
+    ],
+    "tally": [
+     {
+      "id": "bayo",
+      "count": 1
+     }
+    ],
+    "titles": {
+     "ada": 0,
+     "bayo": 1,
+     "chi": 1,
+     "dayo": 0
+    }
+   },
+   "chi": {
+    "phase": "final",
+    "round": 2,
+    "rounds": 2,
+    "players": [
+     "ada",
+     "bayo",
+     "chi"
+    ],
+    "prompt": "Who is most likely to A?",
+    "myVote": null,
+    "voted": [
+     "ada"
+    ],
+    "tally": [
+     {
+      "id": "bayo",
+      "count": 1
+     }
+    ],
+    "titles": {
+     "ada": 0,
+     "bayo": 1,
+     "chi": 1,
+     "dayo": 0
+    }
+   }
+  }
+ }
+}

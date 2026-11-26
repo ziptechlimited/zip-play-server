@@ -1,0 +1,507 @@
+{
+ "name": "room-imposter-round-11",
+ "engine": "room",
+ "init": {
+  "game": "imposter",
+  "players": [
+   {
+    "id": "ada",
+    "name": "Ada"
+   },
+   {
+    "id": "bayo",
+    "name": "Bayo"
+   },
+   {
+    "id": "chi",
+    "name": "Chi"
+   },
+   {
+    "id": "dayo",
+    "name": "Dayo"
+   }
+  ],
+  "cards": [
+   {
+    "id": "Pizza",
+    "text": "Pizza",
+    "kind": "Food",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   },
+   {
+    "id": "Lion",
+    "text": "Lion",
+    "kind": "Animals",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   },
+   {
+    "id": "Beach",
+    "text": "Beach",
+    "kind": "Places",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   },
+   {
+    "id": "Doctor",
+    "text": "Doctor",
+    "kind": "Jobs",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   }
+  ],
+  "seed": 11,
+  "options": {}
+ },
+ "actions": [
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ready"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ready"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "ready"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "ready"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "clue"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "bayo"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "chi"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "bayo"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "bayo"
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "imposterGuess",
+    "right": false
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "nextRound"
+   }
+  }
+ ],
+ "expect": {
+  "state": {
+   "phase": "reveal",
+   "round": 2,
+   "roster": [
+    "ada",
+    "bayo",
+    "chi",
+    "dayo"
+   ],
+   "players": [
+    "ada",
+    "bayo",
+    "chi",
+    "dayo"
+   ],
+   "imposterId": "dayo",
+   "word": "Lion",
+   "category": "Animals",
+   "ready": [],
+   "turnOrder": [
+    "chi",
+    "bayo",
+    "dayo",
+    "ada"
+   ],
+   "turn": 0,
+   "clues": [],
+   "votes": {},
+   "accused": null,
+   "caught": null,
+   "imposterGuess": null,
+   "imposterLeft": false,
+   "scores": {
+    "ada": 0,
+    "bayo": 0,
+    "chi": 2,
+    "dayo": 0
+   },
+   "deck": [
+    {
+     "word": "Pizza",
+     "category": "Food"
+    },
+    {
+     "word": "Lion",
+     "category": "Animals"
+    },
+    {
+     "word": "Beach",
+     "category": "Places"
+    },
+    {
+     "word": "Doctor",
+     "category": "Jobs"
+    }
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "cursor": 2,
+   "rng": 2967354770,
+   "options": {
+    "typedClues": false,
+    "imposterSeesCategory": true
+   }
+  },
+  "views": {
+   "ada": {
+    "phase": "reveal",
+    "round": 2,
+    "players": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "me": {
+     "inRound": true,
+     "role": "crew",
+     "word": "Lion",
+     "category": "Animals",
+     "ready": false,
+     "vote": null
+    },
+    "ready": [],
+    "turnOrder": [
+     "chi",
+     "bayo",
+     "dayo",
+     "ada"
+    ],
+    "turn": 0,
+    "clues": [],
+    "voted": [],
+    "votes": null,
+    "accused": null,
+    "caught": null,
+    "imposterId": null,
+    "word": null,
+    "imposterGuess": null,
+    "imposterLeft": false,
+    "scores": {
+     "ada": 0,
+     "bayo": 0,
+     "chi": 2,
+     "dayo": 0
+    },
+    "options": {
+     "typedClues": false,
+     "imposterSeesCategory": true
+    }
+   },
+   "bayo": {
+    "phase": "reveal",
+    "round": 2,
+    "players": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "me": {
+     "inRound": true,
+     "role": "crew",
+     "word": "Lion",
+     "category": "Animals",
+     "ready": false,
+     "vote": null
+    },
+    "ready": [],
+    "turnOrder": [
+     "chi",
+     "bayo",
+     "dayo",
+     "ada"
+    ],
+    "turn": 0,
+    "clues": [],
+    "voted": [],
+    "votes": null,
+    "accused": null,
+    "caught": null,
+    "imposterId": null,
+    "word": null,
+    "imposterGuess": null,
+    "imposterLeft": false,
+    "scores": {
+     "ada": 0,
+     "bayo": 0,
+     "chi": 2,
+     "dayo": 0
+    },
+    "options": {
+     "typedClues": false,
+     "imposterSeesCategory": true
+    }
+   },
+   "chi": {
+    "phase": "reveal",
+    "round": 2,
+    "players": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "me": {
+     "inRound": true,
+     "role": "crew",
+     "word": "Lion",
+     "category": "Animals",
+     "ready": false,
+     "vote": null
+    },
+    "ready": [],
+    "turnOrder": [
+     "chi",
+     "bayo",
+     "dayo",
+     "ada"
+    ],
+    "turn": 0,
+    "clues": [],
+    "voted": [],
+    "votes": null,
+    "accused": null,
+    "caught": null,
+    "imposterId": null,
+    "word": null,
+    "imposterGuess": null,
+    "imposterLeft": false,
+    "scores": {
+     "ada": 0,
+     "bayo": 0,
+     "chi": 2,
+     "dayo": 0
+    },
+    "options": {
+     "typedClues": false,
+     "imposterSeesCategory": true
+    }
+   },
+   "dayo": {
+    "phase": "reveal",
+    "round": 2,
+    "players": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "me": {
+     "inRound": true,
+     "role": "imposter",
+     "word": null,
+     "category": "Animals",
+     "ready": false,
+     "vote": null
+    },
+    "ready": [],
+    "turnOrder": [
+     "chi",
+     "bayo",
+     "dayo",
+     "ada"
+    ],
+    "turn": 0,
+    "clues": [],
+    "voted": [],
+    "votes": null,
+    "accused": null,
+    "caught": null,
+    "imposterId": null,
+    "word": null,
+    "imposterGuess": null,
+    "imposterLeft": false,
+    "scores": {
+     "ada": 0,
+     "bayo": 0,
+     "chi": 2,
+     "dayo": 0
+    },
+    "options": {
+     "typedClues": false,
+     "imposterSeesCategory": true
+    }
+   }
+  }
+ }
+}

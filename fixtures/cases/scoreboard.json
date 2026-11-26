@@ -1,0 +1,56 @@
+{
+ "name": "scoreboard",
+ "engine": "scoreboard",
+ "init": {
+  "names": [
+   "Red",
+   "Blue"
+  ]
+ },
+ "actions": [
+  {
+   "type": "add",
+   "team": 0,
+   "delta": 3
+  },
+  {
+   "type": "add",
+   "team": 1,
+   "delta": -1
+  },
+  {
+   "type": "add",
+   "team": 5,
+   "delta": 1
+  },
+  {
+   "type": "setTeams",
+   "names": [
+    "Blue",
+    "Red",
+    "Green"
+   ]
+  },
+  {
+   "type": "add",
+   "team": 2,
+   "delta": 2
+  }
+ ],
+ "expect": {
+  "teams": [
+   {
+    "name": "Blue",
+    "score": -1
+   },
+   {
+    "name": "Red",
+    "score": 3
+   },
+   {
+    "name": "Green",
+    "score": 2
+   }
+  ]
+ }
+}

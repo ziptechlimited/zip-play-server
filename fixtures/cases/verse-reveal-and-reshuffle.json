@@ -1,0 +1,66 @@
+{
+ "name": "verse-reveal-and-reshuffle",
+ "engine": "deck",
+ "init": {
+  "game": "finish-the-verse",
+  "players": [],
+  "seed": 5,
+  "cards": [
+   {
+    "id": "v1"
+   },
+   {
+    "id": "v2"
+   },
+   {
+    "id": "v3"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "type": "reveal"
+  },
+  {
+   "type": "draw"
+  },
+  {
+   "type": "reveal"
+  },
+  {
+   "type": "draw"
+  },
+  {
+   "type": "draw"
+  },
+  {
+   "type": "draw"
+  },
+  {
+   "type": "draw"
+  },
+  {
+   "type": "nextTurn"
+  }
+ ],
+ "expect": {
+  "game": "finish-the-verse",
+  "players": [],
+  "turn": 0,
+  "piles": {
+   "default": {
+    "order": [
+     "v3",
+     "v2",
+     "v1"
+    ],
+    "cursor": 2
+   }
+  },
+  "currentCardId": null,
+  "currentKind": null,
+  "revealed": false,
+  "drawn": 5,
+  "rng": 3031295961
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "name": "charades-ignores-invalid",
+ "engine": "timedTeams",
+ "init": {
+  "game": "charades",
+  "config": {
+   "roundSeconds": 60,
+   "maxCardsPerRound": null,
+   "judgeAfterTime": false,
+   "roundsPerTeam": 2,
+   "scoring": {
+    "correct": 1,
+    "pass": 0,
+    "foul": -1
+   }
+  },
+  "teams": [
+   "A",
+   "B",
+   "C"
+  ],
+  "cardIds": [
+   "x1",
+   "x2",
+   "x3"
+  ],
+  "seed": 7
+ },
+ "actions": [
+  {
+   "type": "mark",
+   "result": "correct"
+  },
+  {
+   "type": "nextTurn"
+  },
+  {
+   "type": "timeUp"
+  },
+  {
+   "type": "adjustScore",
+   "team": 9,
+   "delta": 5
+  },
+  {
+   "type": "startRound",
+   "now": 0
+  },
+  {
+   "type": "startRound",
+   "now": 5
+  },
+  {
+   "type": "mark",
+   "result": "correct"
+  }
+ ],
+ "expect": {
+  "game": "charades",
+  "config": {
+   "roundSeconds": 60,
+   "maxCardsPerRound": null,
+   "judgeAfterTime": false,
+   "roundsPerTeam": 2,
+   "scoring": {
+    "correct": 1,
+    "pass": 0,
+    "foul": -1
+   }
+  },
+  "phase": "playing",
+  "teams": [
+   {
+    "name": "A",
+    "score": 1
+   },
+   {
+    "name": "B",
+    "score": 0
+   },
+   {
+    "name": "C",
+    "score": 0
+   }
+  ],
+  "teamIndex": 0,
+  "round": 1,
+  "order": [
+   "x3",
+   "x1",
+   "x2"
+  ],
+  "cursor": 2,
+  "currentCardId": "x1",
+  "roundEndsAt": 60000,
+  "roundLog": [
+   {
+    "cardId": "x3",
+    "result": "correct"
+   }
+  ],
+  "rng": 3663131633
+ }
+}

@@ -1,0 +1,13 @@
+[
+  { "id": "draw-classic", "game": "draw-it", "title": "Classic", "groups": ["*"], "defaults": { "tier": "clean", "groups": ["*"] },
+    "cards": ["Bicycle", "Rainbow", "Snowman", "Lighthouse", "Spider web", "Volcano", "Pizza", "Birthday cake", "Umbrella", "Rocket",
+      "Castle", "Octopus", "Traffic light", "Sunglasses", "Tornado", "Mermaid", "Ladder", "Treasure map", "Hot air balloon",
+      "Scarecrow", "Waterfall", "Toothbrush", "Igloo", "Haunted house", "Football stadium", "Giraffe", "Butterfly", "Train",
+      "Island", "Fireworks", "Dragon", "Pyramid", "Ice cream", "Clock", "Anchor", "Cactus", "Camera", "Bridge", "Crown", "Robot"] },
+  { "id": "draw-bible", "game": "draw-it", "title": "Bible", "groups": ["church"], "defaults": { "tier": "clean", "groups": ["church"] },
+    "cards": ["Noah's ark", "Burning bush", "Ten Commandments", "Manger", "Star of Bethlehem", "Five loaves and two fish", "Slingshot",
+      "Big fish", "Rainbow promise", "Tower of Babel", "Crown of thorns", "Empty tomb", "Lost sheep", "Lamp", "Shepherd's staff", "Angel"] },
+  { "id": "draw-office", "game": "draw-it", "title": "Office", "groups": ["office"], "defaults": { "tier": "clean", "groups": ["office"] },
+    "cards": ["Laptop", "Coffee mug", "Org chart", "Paper clip", "Meeting room", "Pie chart", "Handshake", "Calendar", "Name badge",
+      "Desk plant", "Email", "Promotion", "Briefcase", "Sticky notes", "Rush hour"] }
+]

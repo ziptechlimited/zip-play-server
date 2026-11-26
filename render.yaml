@@ -1,0 +1,33 @@
+# Render Blueprint for the ZipPlay room server.
+# Render → New → Blueprint → pick this repo. Fill in the three `sync: false`
+# values when asked (see DEPLOY.md).
+services:
+  - type: web
+    name: zipplay-server
+    runtime: node
+    # Free instances sleep after 15 min without traffic (first visit then takes
+    # ~1 min, and MongoDB brings rooms back). Use "starter" for real events.
+    plan: free
+    # NODE_ENV=production is also set at build time, so dev deps (esbuild) must be included explicitly.
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /health
+    # Rooms live in this process's memory: keep exactly one instance.
+    numInstances: 1
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: MAX_PLAYERS
+        value: "50"
+      # The website's URL(s). Comma-separated; * allowed for preview URLs:
+      # https://zipplay.vercel.app,https://zipplay-*.vercel.app
+      - key: CORS_ORIGINS
+        sync: false
+      - key: PUBLIC_WEB_URL
+        sync: false
+      # MongoDB Atlas connection string (keeps rooms across restarts/deploys).
+      - key: MONGODB_URI
+        sync: false

@@ -1,0 +1,471 @@
+[
+  {
+    "id": "charades",
+    "name": "Charades",
+    "groupNames": {
+      "church": "Bible Charades"
+    },
+    "tagline": "Phone on your forehead. Your team acts it out.",
+    "howToPlay": [
+      "Hold the phone on your forehead, screen facing your team.",
+      "Your team acts out the word without speaking.",
+      "Tilt down (or tap Got it) when you guess it, tilt up to pass.",
+      "Most correct in 60 seconds wins the round."
+    ],
+    "kind": "host",
+    "engine": "timedTeams",
+    "groups": [
+      "*"
+    ],
+    "modes": [
+      "solo",
+      "mirror"
+    ],
+    "phase": 1,
+    "config": {
+      "roundSeconds": 60,
+      "maxCardsPerRound": null,
+      "judgeAfterTime": false,
+      "roundsPerTeam": 3,
+      "scoring": {
+        "correct": 1,
+        "pass": 0,
+        "foul": 0
+      },
+      "tilt": true
+    }
+  },
+  {
+    "id": "forbidden-words",
+    "name": "Forbidden Words",
+    "tagline": "Describe the word. Don't say the banned ones.",
+    "howToPlay": [
+      "The describer sees a word and five banned words.",
+      "Get your team to say the word without using any banned word.",
+      "Said a banned word? The other team taps Foul: minus one point.",
+      "Most correct in 60 seconds wins the round."
+    ],
+    "kind": "host",
+    "engine": "timedTeams",
+    "groups": [
+      "*"
+    ],
+    "modes": [
+      "solo",
+      "mirror"
+    ],
+    "phase": 1,
+    "config": {
+      "roundSeconds": 60,
+      "maxCardsPerRound": null,
+      "judgeAfterTime": false,
+      "roundsPerTeam": 3,
+      "scoring": {
+        "correct": 1,
+        "pass": 0,
+        "foul": -1
+      },
+      "mirrorHidesCard": true
+    }
+  },
+  {
+    "id": "truth-or-dare",
+    "name": "Truth or Dare",
+    "groupNames": {
+      "office": "Truth or Task",
+      "church": "Truth or Task"
+    },
+    "tagline": "Answer honestly or take on the challenge.",
+    "howToPlay": [
+      "On your turn, choose Truth or Dare.",
+      "Answer the truth honestly, or complete the dare.",
+      "Skip if a card isn't right for your group.",
+      "Pass the phone to the next player."
+    ],
+    "kind": "host",
+    "engine": "deck",
+    "groups": [
+      "*"
+    ],
+    "modes": [
+      "solo",
+      "mirror"
+    ],
+    "phase": 1,
+    "config": {
+      "turnBased": true,
+      "kinds": [
+        "truth",
+        "dare"
+      ],
+      "kindLabels": {
+        "office": {
+          "dare": "Task"
+        },
+        "church": {
+          "dare": "Task"
+        }
+      }
+    }
+  },
+  {
+    "id": "never-have-i-ever",
+    "name": "Never Have I Ever",
+    "tagline": "Hold up five fingers. Fold one if you've done it.",
+    "howToPlay": [
+      "Everyone holds up five fingers.",
+      "Read the statement out loud.",
+      "If you HAVE done it, fold a finger.",
+      "Last person with fingers up wins."
+    ],
+    "kind": "host",
+    "engine": "deck",
+    "groups": [
+      "*"
+    ],
+    "modes": [
+      "solo",
+      "mirror"
+    ],
+    "phase": 1,
+    "config": {
+      "turnBased": false
+    }
+  },
+  {
+    "id": "would-you-rather",
+    "name": "Would You Rather",
+    "tagline": "Two options. Pick a side. Defend it.",
+    "howToPlay": [
+      "Read both options out loud.",
+      "Everyone points left or right on the count of three.",
+      "The smaller side has to defend their choice."
+    ],
+    "kind": "host",
+    "engine": "deck",
+    "groups": [
+      "*"
+    ],
+    "modes": [
+      "solo",
+      "mirror"
+    ],
+    "phase": 1,
+    "config": {
+      "turnBased": false
+    }
+  },
+  {
+    "id": "hot-seat",
+    "name": "Hot Seat",
+    "tagline": "One person. Rapid-fire questions. No dodging.",
+    "howToPlay": [
+      "One player sits in the hot seat.",
+      "Fire questions from the deck for 60 seconds.",
+      "They must answer every one, fast.",
+      "Then the next person takes the seat."
+    ],
+    "kind": "host",
+    "engine": "deck",
+    "groups": [
+      "*"
+    ],
+    "modes": [
+      "solo",
+      "mirror"
+    ],
+    "phase": 1,
+    "config": {
+      "turnBased": true,
+      "timerSeconds": 60
+    }
+  },
+  {
+    "id": "five-second",
+    "name": "5-Second Challenge",
+    "tagline": "Name three things. You've got five seconds.",
+    "howToPlay": [
+      "The player reads the challenge and the clock starts.",
+      "Name three things before the buzzer.",
+      "The group judges: Got it or Missed.",
+      "Highest score after all rounds wins."
+    ],
+    "kind": "host",
+    "engine": "timedTeams",
+    "groups": [
+      "*"
+    ],
+    "modes": [
+      "solo",
+      "mirror"
+    ],
+    "phase": 1,
+    "config": {
+      "roundSeconds": 5,
+      "maxCardsPerRound": 1,
+      "judgeAfterTime": true,
+      "roundsPerTeam": 5,
+      "scoring": {
+        "correct": 1,
+        "pass": 0,
+        "foul": 0
+      },
+      "playersNotTeams": true
+    }
+  },
+  {
+    "id": "draw-it",
+    "name": "Draw It",
+    "tagline": "Draw on paper. No letters. No numbers.",
+    "howToPlay": [
+      "The artist peeks at the word, then hides the phone.",
+      "Draw it on paper for your team: no letters, numbers or talking.",
+      "Tap Got it when your team guesses within 60 seconds.",
+      "Take turns being the artist."
+    ],
+    "kind": "host",
+    "engine": "timedTeams",
+    "groups": [
+      "*"
+    ],
+    "modes": [
+      "solo",
+      "mirror"
+    ],
+    "phase": 1,
+    "config": {
+      "roundSeconds": 60,
+      "maxCardsPerRound": 1,
+      "judgeAfterTime": false,
+      "roundsPerTeam": 4,
+      "scoring": {
+        "correct": 1,
+        "pass": 0,
+        "foul": 0
+      },
+      "mirrorHidesCard": true
+    }
+  },
+  {
+    "id": "finish-the-verse",
+    "name": "Finish the Verse",
+    "tagline": "Read the start. Who can finish the scripture?",
+    "howToPlay": [
+      "Read the first part of the verse out loud.",
+      "First to finish it correctly gets the point.",
+      "Tap Reveal to check the answer (KJV)."
+    ],
+    "kind": "host",
+    "engine": "deck",
+    "groups": [
+      "church"
+    ],
+    "modes": [
+      "solo",
+      "mirror"
+    ],
+    "phase": 1,
+    "config": {
+      "turnBased": false,
+      "reveal": true
+    }
+  },
+  {
+    "id": "toolkit",
+    "name": "Host Toolkit",
+    "tagline": "Teams, scores, timer, buzzer and a spinner.",
+    "howToPlay": [
+      "Everything a host needs to run any game, even ones that aren't in the app."
+    ],
+    "kind": "host",
+    "engine": "toolkit",
+    "groups": [
+      "*"
+    ],
+    "modes": [
+      "solo",
+      "mirror"
+    ],
+    "phase": 1
+  },
+  {
+    "id": "imposter",
+    "name": "Imposter",
+    "tagline": "Everyone knows the word, except one of you.",
+    "howToPlay": [
+      "Everyone joins on their own phone.",
+      "Everyone sees the same secret word, except the imposter, who only sees the category.",
+      "Take turns giving a one-word clue. Not too obvious!",
+      "Vote for who you think the imposter is.",
+      "If caught, the imposter can still win by guessing the word."
+    ],
+    "kind": "room",
+    "engine": "room",
+    "groups": [
+      "*"
+    ],
+    "modes": [
+      "party",
+      "remote"
+    ],
+    "phase": 2,
+    "config": {
+      "minPlayers": 3,
+      "needsDeck": true
+    }
+  },
+  {
+    "id": "most-likely-to",
+    "name": "Most Likely To",
+    "tagline": "Vote anonymously. Reveal the truth.",
+    "howToPlay": [
+      "Everyone joins on their own phone.",
+      "Read the prompt and vote for the person who fits best.",
+      "Votes are anonymous: only the totals are shown.",
+      "Whoever gets the most votes earns the title."
+    ],
+    "kind": "room",
+    "engine": "room",
+    "groups": [
+      "*"
+    ],
+    "modes": [
+      "party",
+      "remote"
+    ],
+    "phase": 2,
+    "config": {
+      "minPlayers": 3,
+      "needsDeck": true
+    }
+  },
+  {
+    "id": "two-truths",
+    "name": "Two Truths and a Lie",
+    "tagline": "Spot the lie.",
+    "howToPlay": [
+      "Everyone joins on their own phone.",
+      "Write two true things about yourself and one lie.",
+      "Each player takes the spotlight while everyone guesses the lie.",
+      "Guess right: +1. Fool someone: +1 for you."
+    ],
+    "kind": "room",
+    "engine": "room",
+    "groups": [
+      "*"
+    ],
+    "modes": [
+      "party",
+      "remote"
+    ],
+    "phase": 2,
+    "config": {
+      "minPlayers": 3,
+      "needsDeck": false
+    }
+  },
+  {
+    "id": "twenty-questions",
+    "name": "20 Questions",
+    "tagline": "Yes, no or maybe: twenty chances.",
+    "howToPlay": [],
+    "kind": "room",
+    "engine": null,
+    "groups": [
+      "*"
+    ],
+    "modes": [
+      "party",
+      "remote"
+    ],
+    "phase": 4
+  },
+  {
+    "id": "trivia",
+    "name": "Group Trivia",
+    "groupNames": {
+      "church": "Bible Trivia"
+    },
+    "tagline": "Live quiz, live leaderboard.",
+    "howToPlay": [],
+    "kind": "room",
+    "engine": null,
+    "groups": [
+      "*"
+    ],
+    "modes": [
+      "party",
+      "remote"
+    ],
+    "phase": 4
+  },
+  {
+    "id": "guess-the-colleague",
+    "name": "Guess the Colleague",
+    "tagline": "Who wrote that answer?",
+    "howToPlay": [],
+    "kind": "room",
+    "engine": null,
+    "groups": [
+      "office"
+    ],
+    "modes": [
+      "party",
+      "remote"
+    ],
+    "phase": 4
+  },
+  {
+    "id": "hot-takes",
+    "name": "Hot Takes",
+    "tagline": "Agree or disagree? Then defend it.",
+    "howToPlay": [],
+    "kind": "room",
+    "engine": null,
+    "groups": [
+      "campus",
+      "friends"
+    ],
+    "modes": [
+      "party",
+      "remote"
+    ],
+    "phase": 4
+  },
+  {
+    "id": "funny-answers",
+    "name": "Funny Answers",
+    "tagline": "Funniest answer wins the vote.",
+    "howToPlay": [],
+    "kind": "room",
+    "engine": null,
+    "groups": [
+      "friends",
+      "campus"
+    ],
+    "modes": [
+      "party",
+      "remote"
+    ],
+    "phase": 5
+  },
+  {
+    "id": "mafia",
+    "name": "Mafia",
+    "groupNames": {
+      "church": "Village & Spies",
+      "office": "Village & Spies"
+    },
+    "tagline": "The app narrates. Trust no one.",
+    "howToPlay": [],
+    "kind": "room",
+    "engine": null,
+    "groups": [
+      "*"
+    ],
+    "modes": [
+      "party"
+    ],
+    "phase": 5
+  }
+]
