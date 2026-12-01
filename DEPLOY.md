@@ -108,6 +108,8 @@ Choose **Save, rebuild, and deploy**.
    ```
    - Local runs use `--dart-define-from-file=config/local.json`.
    - Code signing and store listings are separate steps on your Apple and Google developer accounts.
+   - For Google Play, see the mobile repo's README ("Releasing on Google Play") and `store/LISTING.md`.
+   - Play's review uses these live pages, so deploy the website and server first: `/privacy`, `/terms` and `/account/delete` (backed by `POST /auth/delete`).
 
 QR codes and invite links in the app point at `WEB_URL`. Local Play doesn't use the server at all.
 

@@ -81,6 +81,11 @@ export async function createApp(config: Config, stores: Partial<Stores> = {}, no
   const adminOnly = (_req: Request, res: Response, next: NextFunction) =>
     (res.locals.user as PublicUser).role === 'admin' ? next() : res.status(403).json({ ok: false, error: 'forbidden' });
   app.get('/auth/me', signedIn, (_req, res) => res.json({ ok: true, user: res.locals.user }));
+  // Account deletion, from the apps and from the website's /account page.
+  app.post('/auth/delete', limited(authLimit), signedIn, async (req, res) => {
+    const r = await auth.deleteAccount((res.locals.user as PublicUser).id, req.body?.password);
+    res.status(r.ok ? 200 : 401).json(r);
+  });
 
   // ── Plays, likes, recommendations ────────────────────────────────────────
   // Offline plays (one-phone games, Local Play) and every 👍/👎 arrive here in

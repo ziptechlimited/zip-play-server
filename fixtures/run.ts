@@ -8,6 +8,8 @@ import { mirrorDeck, mirrorTimed } from '../src/shared/engine/mirror';
 import type { Card, GameInfo } from '../src/shared/engine/types';
 import { ROOM_GAMES } from '../src/shared/engine/room';
 import { maskText } from '../src/shared/engine/moderation';
+import { decksFor } from '../src/shared/engine/content';
+import type { Deck, Session } from '../src/shared/engine/types';
 
 export interface Fixture {
   name: string;
@@ -62,6 +64,9 @@ export function runFixture(f: Fixture): unknown {
     }
     case 'mask':
       return (f.init.texts as string[]).map((t) => maskText(t));
+    case 'decksFor':
+      return (f.init.sessions as Session[]).map((session) =>
+        decksFor(f.init.decks as Deck[], f.init.gameId, session).map((d) => ({ id: d.id, cards: d.cards.map((c) => c.id) })));
     case 'mirrorDeck': {
       const state = (f.actions ?? []).reduce((s, a: DeckAction) => deckReducer(s, a), initDeck(f.init.state));
       return mirrorDeck(state, f.init.game as GameInfo, f.init.group, f.init.cards as Record<string, Card>, f.init.extra ?? {});

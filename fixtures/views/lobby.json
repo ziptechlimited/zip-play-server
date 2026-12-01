@@ -1,7 +1,7 @@
 {
- "code": "HVZW",
+ "code": "CPTP",
  "me": {
-  "id": "079c3a4a",
+  "id": "5f064fb3",
   "name": "Chi",
   "isHost": false
  },
@@ -9,19 +9,19 @@
  "tier": "regular",
  "players": [
   {
-   "id": "a9060a37",
+   "id": "ffe709e9",
    "name": "Ada",
    "connected": true,
    "isHost": true
   },
   {
-   "id": "fd62c512",
+   "id": "62c36920",
    "name": "Bayo",
    "connected": true,
    "isHost": false
   },
   {
-   "id": "079c3a4a",
+   "id": "5f064fb3",
    "name": "Chi",
    "connected": true,
    "isHost": false
@@ -34,5 +34,5 @@
  "version": 6,
  "isPublic": false,
  "playId": null,
- "serverNow": 1795702218873
+ "serverNow": 1796138128470
 }

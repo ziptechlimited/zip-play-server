@@ -1,60 +1,119 @@
 [
- {
-  "id": "hot-takes-classic",
-  "game": "hot-takes",
-  "title": "Classic",
-  "groups": [
-   "campus",
-   "friends"
-  ],
-  "defaults": {
-   "tier": "clean",
-   "groups": [
-    "campus",
-    "friends"
-   ]
-  },
-  "cards": [
-   "Pineapple belongs on pizza.",
-   "Breakfast is the best meal of the day.",
-   "Cats are better than dogs.",
-   "Group projects should be banned.",
-   "Morning people are happier than night owls.",
-   "Texting is better than calling.",
-   "Sequels are always worse than the original.",
-   "Weekends should be three days long.",
-   "Cold weather is better than hot weather.",
-   "The book is always better than the movie.",
-   "Rice beats chips every time.",
-   "Cereal is a soup.",
-   "A hot dog is a sandwich.",
-   "Online classes are better than in-person classes.",
-   "Social media does more harm than good.",
-   "You should always split the bill equally.",
-   "Going to bed early is underrated.",
-   "Board games are better than video games.",
-   "Long voice notes should come with a warning.",
-   "Every party needs one person in charge of the music.",
-   {
-    "text": "It's fine to check your crush's profile every day.",
-    "tier": "regular"
-   },
-   {
-    "text": "Exes can be friends.",
-    "tier": "regular"
-   },
-   {
-    "text": "Ghosting is sometimes the right move.",
-    "tier": "regular"
-   },
-   {
-    "text": "Couples shouldn't share passwords.",
-    "tier": "regular"
-   },
-   {
-    "text": "You should never date a friend's ex.",
-    "tier": "regular"
-   }
-  ]
- }
+  {
+    "id": "hot-takes-classic",
+    "game": "hot-takes",
+    "title": "Classic",
+    "groups": ["campus", "friends"],
+    "defaults": {"tier": "clean", "groups": ["campus", "friends"]},
+    "sections": [
+      {
+        "cards": [
+          "Pineapple belongs on pizza.",
+          "Breakfast is the best meal of the day.",
+          "Cats are better than dogs.",
+          "Group projects should be banned.",
+          "Morning people are happier than night owls.",
+          "Texting is better than calling.",
+          "Sequels are always worse than the original.",
+          "Weekends should be three days long.",
+          "Cold weather is better than hot weather.",
+          "The book is always better than the movie.",
+          "Rice beats chips every time.",
+          "Cereal is a soup.",
+          "A hot dog is a sandwich.",
+          "Online classes are better than in-person classes.",
+          "Social media does more harm than good.",
+          "You should always split the bill equally.",
+          "Going to bed early is underrated.",
+          "Board games are better than video games.",
+          "Long voice notes should come with a warning.",
+          "Every party needs one person in charge of the music.",
+          {"text": "It's fine to check your crush's profile every day.", "tier": "regular"},
+          {"text": "Exes can be friends.", "tier": "regular"},
+          {"text": "Ghosting is sometimes the right move.", "tier": "regular"},
+          {"text": "Couples shouldn't share passwords.", "tier": "regular"},
+          {"text": "You should never date a friend's ex.", "tier": "regular"}
+        ]
+      },
+      {
+        "cards": [
+          "Afrobeats is the best music genre in the world.",
+          "Voice notes are better than texts.",
+          "Owambe parties beat clubs.",
+          "Streaming at home beats going to the cinema.",
+          "Tea is better than coffee.",
+          "Big weddings are a waste of money.",
+          "Working from home is better than the office.",
+          "Football is more fun to watch than to play.",
+          "Breakfast for dinner is elite.",
+          "Socks with sandals should be illegal.",
+          "Taking a gap year is a good idea.",
+          "Being too early is worse than being late.",
+          "Spicy food beats sweet food.",
+          "Superhero movies are overrated.",
+          "Reading the last page of a book first is fine.",
+          "Studying at night beats studying in the morning.",
+          "Puff-puff is the best small chop.",
+          "iPhone is better than Android.",
+          "You should be friends with your parents on social media.",
+          "Everyone should learn to cook before 18.",
+          "Holidays at home beat holidays abroad.",
+          "Fried plantain beats boiled plantain.",
+          "Keeping your camera off on video calls is rude.",
+          "Rainy days are the best days.",
+          "Rice and stew beats any fast food.",
+          "Group chats need a mute-everyone button.",
+          "Celebrities shouldn't share political opinions.",
+          "Replying \"K\" is the rudest text.",
+          "Birthdays after 25 don't need parties.",
+          "The aux cord should go to whoever is driving."
+        ]
+      },
+      {
+        "defaults": {"tier": "regular"},
+        "cards": [
+          "It's okay to check your partner's phone if you suspect something.",
+          "Dating apps are the best way to meet someone.",
+          "Couples should post each other on social media.",
+          "Whoever asked should pay on the first date.",
+          "Long-distance relationships never work.",
+          "You should tell a friend if you see their partner cheating.",
+          "Close friends of the opposite sex are a red flag.",
+          "Love at first sight is real.",
+          "It's fine to date your best friend's sibling.",
+          "Everyone should have a type.",
+          "Your partner's friends should become your friends.",
+          "Talking stages are a waste of time.",
+          "Exes should delete each other's photos.",
+          "Age gaps in relationships don't matter.",
+          "Getting back with an ex is fine."
+        ]
+      },
+      {
+        "defaults": {"tier": "afterDark"},
+        "cards": [
+          "Sleeping together on the first date is fine.",
+          "Physical chemistry matters more than personality.",
+          "A kiss on the first date is a must.",
+          "A one-night stand can turn into a real relationship.",
+          "Sexting is part of a healthy relationship.",
+          "Friends with benefits always ends badly.",
+          "You should know someone's body count before dating them.",
+          "Body count doesn't matter.",
+          "Cheating in a dream still counts.",
+          "Flirting with others while you're taken is harmless.",
+          "Couples should share their fantasies.",
+          "Morning romance beats night romance.",
+          "Make-up sex is the best part of an argument.",
+          "Open relationships can work.",
+          "PDA should be banned.",
+          "Long kisses beat quick kisses.",
+          "Bedroom compatibility is a deal-breaker.",
+          "Lingerie is for the wearer, not the partner.",
+          "Sending a spicy photo is a sign of trust.",
+          "It's okay to kiss a friend just to see what it's like."
+        ]
+      }
+    ]
+  }
 ]

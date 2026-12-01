@@ -25,6 +25,7 @@ export interface UserStore {
   byEmail(email: string): Promise<User | null>;
   byId(id: string): Promise<User | null>;
   create(u: User): Promise<void>;
+  remove(id: string): Promise<void>;
 }
 
 export function memoryUsers(): UserStore {
@@ -38,6 +39,9 @@ export function memoryUsers(): UserStore {
     },
     async create(u) {
       users.set(u.id, u);
+    },
+    async remove(id) {
+      users.delete(id);
     },
   };
 }
@@ -65,6 +69,9 @@ export function mongoUsers(): UserStore {
     },
     async create(u) {
       await UserModel.create({ _id: u.id, email: u.email, name: u.name, passwordHash: u.passwordHash, createdAt: new Date(u.createdAt) });
+    },
+    async remove(id) {
+      await UserModel.deleteOne({ _id: id });
     },
   };
 }
@@ -112,6 +119,19 @@ export class Auth {
     const ok = await bcrypt.compare(typeof input.password === 'string' ? input.password : '', user?.passwordHash ?? DUMMY_HASH);
     if (!user || !ok) return { ok: false as const, error: 'bad_credentials' as AuthError };
     return { ok: true as const, token: this.token(user), user: this.present(user) };
+  }
+
+  /**
+   * Deletes the signed-in user's account (Google Play requires this). The
+   * password is asked again so a borrowed, unlocked phone can't do it.
+   * Existing tokens stop working at once because verify() looks the user up.
+   */
+  async deleteAccount(userId: string, password: unknown) {
+    const user = await this.users.byId(userId);
+    const ok = await bcrypt.compare(typeof password === 'string' ? password : '', user?.passwordHash ?? DUMMY_HASH);
+    if (!user || !ok) return { ok: false as const, error: 'bad_credentials' as AuthError };
+    await this.users.remove(user.id);
+    return { ok: true as const };
   }
 
   /** The signed-in user for a bearer token, or null. */

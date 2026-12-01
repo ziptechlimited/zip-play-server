@@ -4909,6 +4909,747 @@
       "office"
      ],
      "text": "Who in the office makes the best coffee?"
+    },
+    {
+     "id": "hotseat-classic-0a55051a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "First thing you do in the morning?"
+    },
+    {
+     "id": "hotseat-classic-108ad469",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Jollof: Nigerian or Ghanaian?"
+    },
+    {
+     "id": "hotseat-classic-41b1d89d",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Biggest fear?"
+    },
+    {
+     "id": "hotseat-classic-b2a7e762",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Best advice you've ever received?"
+    },
+    {
+     "id": "hotseat-classic-36c14396",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Favourite way to spend a Sunday?"
+    },
+    {
+     "id": "hotseat-classic-12525da4",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Last thing that made you laugh out loud?"
+    },
+    {
+     "id": "hotseat-classic-edfb473f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Most overrated food?"
+    },
+    {
+     "id": "hotseat-classic-609ddc39",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "If you were a fruit, which one?"
+    },
+    {
+     "id": "hotseat-classic-fd1fa84f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Dream car?"
+    },
+    {
+     "id": "hotseat-classic-8ee9a221",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "What are you most proud of?"
+    },
+    {
+     "id": "hotseat-classic-2f9ffdcb",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who taught you the most in life?"
+    },
+    {
+     "id": "hotseat-classic-f129890c",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Best gift you've ever received?"
+    },
+    {
+     "id": "hotseat-classic-08607180",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Favourite smell?"
+    },
+    {
+     "id": "hotseat-classic-30ace8c7",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Worst habit?"
+    },
+    {
+     "id": "hotseat-classic-0e4de7ef",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "A skill you'd love to master?"
+    },
+    {
+     "id": "hotseat-classic-37caa9fe",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "The word or phrase you say most?"
+    },
+    {
+     "id": "hotseat-classic-79864fb9",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Best concert or event you've been to?"
+    },
+    {
+     "id": "hotseat-classic-79fe05a6",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Heels, sneakers or slippers?"
+    },
+    {
+     "id": "hotseat-classic-8d0a42fc",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Favourite holiday or festival?"
+    },
+    {
+     "id": "hotseat-classic-0c5f1c68",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "A book or film everyone here should see?"
+    },
+    {
+     "id": "hotseat-classic-6fd05571",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Weirdest thing you believed as a child?"
+    },
+    {
+     "id": "hotseat-classic-6dab01ce",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Favourite subject in school?"
+    },
+    {
+     "id": "hotseat-classic-2fd1bc3b",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who in this room would win a dance-off?"
+    },
+    {
+     "id": "hotseat-classic-c918af3b",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Rice or swallow?"
+    },
+    {
+     "id": "hotseat-classic-2a85de0a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "What would you name a pet goat?"
+    },
+    {
+     "id": "hotseat-classic-39799ead",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "One law you'd make if you were president for a day?"
+    },
+    {
+     "id": "hotseat-classic-65d4c66a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Which decade would you live in?"
+    },
+    {
+     "id": "hotseat-classic-7e7a6f5f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Most useless talent?"
+    },
+    {
+     "id": "hotseat-classic-ed8c36ff",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Best thing about being you?"
+    },
+    {
+     "id": "hotseat-classic-6c5262c0",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "What do people always get wrong about you?"
+    },
+    {
+     "id": "hotseat-classic-b1789a18",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Favourite Bible verse?"
+    },
+    {
+     "id": "hotseat-classic-212b49bf",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Which Bible character would you want as a best friend?"
+    },
+    {
+     "id": "hotseat-classic-f1882797",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Best church event you've ever attended?"
+    },
+    {
+     "id": "hotseat-classic-c5b5704d",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Hymns or contemporary worship?"
+    },
+    {
+     "id": "hotseat-classic-2be84407",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "The most memorable testimony you've heard?"
+    },
+    {
+     "id": "hotseat-classic-05f95ee4",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "What does faith mean to you, in one sentence?"
+    },
+    {
+     "id": "hotseat-classic-66a99380",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Your very first job?"
+    },
+    {
+     "id": "hotseat-classic-82497c7b",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Any celebrity as a colleague: who?"
+    },
+    {
+     "id": "hotseat-classic-c4cebd27",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Best work snack?"
+    },
+    {
+     "id": "hotseat-classic-9ab310a8",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Worst meeting habit?"
+    },
+    {
+     "id": "hotseat-classic-11c102e9",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Email or call?"
+    },
+    {
+     "id": "hotseat-classic-f9e2de9a",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Most productive day of the week?"
+    },
+    {
+     "id": "hotseat-classic-33106c68",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Worst pickup line you've heard?"
+    },
+    {
+     "id": "hotseat-classic-b48727e8",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who here gives the worst relationship advice?"
+    },
+    {
+     "id": "hotseat-classic-8989b25e",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Longest relationship?"
+    },
+    {
+     "id": "hotseat-classic-794bf057",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Most embarrassing thing on your phone?"
+    },
+    {
+     "id": "hotseat-classic-a5aad519",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who was your first crush?"
+    },
+    {
+     "id": "hotseat-classic-f29c0aea",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Your biggest dating red flag?"
+    },
+    {
+     "id": "hotseat-classic-87a687ca",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Last thing you lied about?"
+    },
+    {
+     "id": "hotseat-classic-f9bd2313",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who here would you trust to plan your date?"
+    },
+    {
+     "id": "hotseat-classic-35ea82f2",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Most romantic thing you've done for someone?"
+    },
+    {
+     "id": "hotseat-classic-bbb5beb7",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Whose phone here would you swap with for a day?"
+    },
+    {
+     "id": "hotseat-classic-d4a254b3",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Best excuse to leave a bad date?"
+    },
+    {
+     "id": "hotseat-classic-d620fc7a",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Would you date someone in this room?"
+    },
+    {
+     "id": "hotseat-classic-277f1fe6",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Most awkward family moment?"
+    },
+    {
+     "id": "hotseat-classic-960356a6",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Love at first sight: real or fake?"
+    },
+    {
+     "id": "hotseat-classic-088b8eda",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Your toxic trait?"
+    },
+    {
+     "id": "hotseat-classic-9399b05f",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Most attractive feature on a person?"
+    },
+    {
+     "id": "hotseat-classic-74a82c51",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Favourite place to be kissed?"
+    },
+    {
+     "id": "hotseat-classic-c10e0d78",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Wildest fantasy, in one sentence?"
+    },
+    {
+     "id": "hotseat-classic-12b680ee",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Best kiss you've ever had?"
+    },
+    {
+     "id": "hotseat-classic-a63bf865",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Sexiest accent?"
+    },
+    {
+     "id": "hotseat-classic-fb077b9b",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Most daring place you've made out?"
+    },
+    {
+     "id": "hotseat-classic-997f43aa",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "The turn-off that ends it instantly?"
+    },
+    {
+     "id": "hotseat-classic-809dbc4f",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who in this room is the biggest flirt?"
+    },
+    {
+     "id": "hotseat-classic-a07c6da8",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Last time you had butterflies?"
+    },
+    {
+     "id": "hotseat-classic-341d155c",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Biggest secret from your love life?"
+    },
+    {
+     "id": "hotseat-classic-50d3c474",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Body part you're most confident about?"
+    },
+    {
+     "id": "hotseat-classic-826cd083",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Ideal steamy night in?"
+    },
+    {
+     "id": "hotseat-classic-788679c6",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Something you'd try once in the bedroom?"
+    },
+    {
+     "id": "hotseat-classic-d0b0d810",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who here would you share a bed with on a trip?"
+    },
+    {
+     "id": "hotseat-classic-025f04de",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Most seductive song you know?"
+    },
+    {
+     "id": "hotseat-classic-c2971687",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Best physical feature in this room?"
+    },
+    {
+     "id": "hotseat-classic-9742ca90",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Morning or night romance?"
+    },
+    {
+     "id": "hotseat-classic-c554ce0d",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Craziest place someone's flirted with you?"
+    },
+    {
+     "id": "hotseat-classic-ec03dd19",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Kissed more or fewer than 10 people?"
+    },
+    {
+     "id": "hotseat-classic-04376f49",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Your love language in the bedroom?"
+    },
+    {
+     "id": "hotseat-classic-26f53f9e",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "First thing you notice about someone you fancy?"
+    },
+    {
+     "id": "hotseat-classic-ab0e4707",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "One-night stands: yes or no?"
+    },
+    {
+     "id": "hotseat-classic-bd79e2b0",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "The crush you've never told?"
+    },
+    {
+     "id": "hotseat-classic-199279b1",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Spiciest text you've ever received?"
+    },
+    {
+     "id": "hotseat-classic-0e66fc82",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who would you kiss if nobody would ever find out?"
+    },
+    {
+     "id": "hotseat-classic-a1b88ff8",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What makes someone instantly attractive?"
+    },
+    {
+     "id": "hotseat-classic-6edb6a37",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Take charge or be taken charge of?"
+    },
+    {
+     "id": "hotseat-classic-f4505e08",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Sexiest outfit on a partner?"
+    },
+    {
+     "id": "hotseat-classic-b788d93c",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Your most scandalous memory?"
+    },
+    {
+     "id": "hotseat-classic-1135eda6",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Rate your kissing skills out of 10."
     }
    ]
   },
@@ -5145,6 +5886,591 @@
       "friends"
      ],
      "text": "You should never date a friend's ex."
+    },
+    {
+     "id": "hot-takes-classic-f407961f",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Afrobeats is the best music genre in the world."
+    },
+    {
+     "id": "hot-takes-classic-fbe03277",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Voice notes are better than texts."
+    },
+    {
+     "id": "hot-takes-classic-90d49d69",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Owambe parties beat clubs."
+    },
+    {
+     "id": "hot-takes-classic-b8671719",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Streaming at home beats going to the cinema."
+    },
+    {
+     "id": "hot-takes-classic-e3c2ba24",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Tea is better than coffee."
+    },
+    {
+     "id": "hot-takes-classic-ad12edc4",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Big weddings are a waste of money."
+    },
+    {
+     "id": "hot-takes-classic-6c511d4d",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Working from home is better than the office."
+    },
+    {
+     "id": "hot-takes-classic-13f1bf4a",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Football is more fun to watch than to play."
+    },
+    {
+     "id": "hot-takes-classic-c5832a6c",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Breakfast for dinner is elite."
+    },
+    {
+     "id": "hot-takes-classic-85f91dea",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Socks with sandals should be illegal."
+    },
+    {
+     "id": "hot-takes-classic-2e4a8f0c",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Taking a gap year is a good idea."
+    },
+    {
+     "id": "hot-takes-classic-5b9d276b",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Being too early is worse than being late."
+    },
+    {
+     "id": "hot-takes-classic-c9475608",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Spicy food beats sweet food."
+    },
+    {
+     "id": "hot-takes-classic-c42a1f4b",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Superhero movies are overrated."
+    },
+    {
+     "id": "hot-takes-classic-82a754f4",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Reading the last page of a book first is fine."
+    },
+    {
+     "id": "hot-takes-classic-56961655",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Studying at night beats studying in the morning."
+    },
+    {
+     "id": "hot-takes-classic-6339ff94",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Puff-puff is the best small chop."
+    },
+    {
+     "id": "hot-takes-classic-9245aa60",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "iPhone is better than Android."
+    },
+    {
+     "id": "hot-takes-classic-15e1186f",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "You should be friends with your parents on social media."
+    },
+    {
+     "id": "hot-takes-classic-ab3fc768",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Everyone should learn to cook before 18."
+    },
+    {
+     "id": "hot-takes-classic-53d8f080",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Holidays at home beat holidays abroad."
+    },
+    {
+     "id": "hot-takes-classic-82fe9a83",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Fried plantain beats boiled plantain."
+    },
+    {
+     "id": "hot-takes-classic-0142c046",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Keeping your camera off on video calls is rude."
+    },
+    {
+     "id": "hot-takes-classic-d9e19f4d",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Rainy days are the best days."
+    },
+    {
+     "id": "hot-takes-classic-25e3bf79",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Rice and stew beats any fast food."
+    },
+    {
+     "id": "hot-takes-classic-6919ecd9",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Group chats need a mute-everyone button."
+    },
+    {
+     "id": "hot-takes-classic-112d2299",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Celebrities shouldn't share political opinions."
+    },
+    {
+     "id": "hot-takes-classic-f32954d9",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Replying \"K\" is the rudest text."
+    },
+    {
+     "id": "hot-takes-classic-61a1d0dc",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Birthdays after 25 don't need parties."
+    },
+    {
+     "id": "hot-takes-classic-a710dd01",
+     "tier": "clean",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "The aux cord should go to whoever is driving."
+    },
+    {
+     "id": "hot-takes-classic-6ba647db",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "It's okay to check your partner's phone if you suspect something."
+    },
+    {
+     "id": "hot-takes-classic-b12c4b4a",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Dating apps are the best way to meet someone."
+    },
+    {
+     "id": "hot-takes-classic-c9d10e8a",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Couples should post each other on social media."
+    },
+    {
+     "id": "hot-takes-classic-f150fdea",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Whoever asked should pay on the first date."
+    },
+    {
+     "id": "hot-takes-classic-4fecb1f5",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Long-distance relationships never work."
+    },
+    {
+     "id": "hot-takes-classic-f992e9e1",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "You should tell a friend if you see their partner cheating."
+    },
+    {
+     "id": "hot-takes-classic-b63eaddb",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Close friends of the opposite sex are a red flag."
+    },
+    {
+     "id": "hot-takes-classic-c48596e9",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Love at first sight is real."
+    },
+    {
+     "id": "hot-takes-classic-218265a4",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "It's fine to date your best friend's sibling."
+    },
+    {
+     "id": "hot-takes-classic-8941838e",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Everyone should have a type."
+    },
+    {
+     "id": "hot-takes-classic-2e876043",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Your partner's friends should become your friends."
+    },
+    {
+     "id": "hot-takes-classic-db185a35",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Talking stages are a waste of time."
+    },
+    {
+     "id": "hot-takes-classic-ddac26d6",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Exes should delete each other's photos."
+    },
+    {
+     "id": "hot-takes-classic-ce2041c0",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Age gaps in relationships don't matter."
+    },
+    {
+     "id": "hot-takes-classic-581ab27c",
+     "tier": "regular",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Getting back with an ex is fine."
+    },
+    {
+     "id": "hot-takes-classic-bcfe0e78",
+     "tier": "afterDark",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Sleeping together on the first date is fine."
+    },
+    {
+     "id": "hot-takes-classic-0fdf5dca",
+     "tier": "afterDark",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Physical chemistry matters more than personality."
+    },
+    {
+     "id": "hot-takes-classic-73a58c90",
+     "tier": "afterDark",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "A kiss on the first date is a must."
+    },
+    {
+     "id": "hot-takes-classic-96fb46bb",
+     "tier": "afterDark",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "A one-night stand can turn into a real relationship."
+    },
+    {
+     "id": "hot-takes-classic-dddb36dd",
+     "tier": "afterDark",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Sexting is part of a healthy relationship."
+    },
+    {
+     "id": "hot-takes-classic-294eb8eb",
+     "tier": "afterDark",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Friends with benefits always ends badly."
+    },
+    {
+     "id": "hot-takes-classic-76fc3951",
+     "tier": "afterDark",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "You should know someone's body count before dating them."
+    },
+    {
+     "id": "hot-takes-classic-f026f459",
+     "tier": "afterDark",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Body count doesn't matter."
+    },
+    {
+     "id": "hot-takes-classic-8dd38c0b",
+     "tier": "afterDark",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Cheating in a dream still counts."
+    },
+    {
+     "id": "hot-takes-classic-89889c5b",
+     "tier": "afterDark",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Flirting with others while you're taken is harmless."
+    },
+    {
+     "id": "hot-takes-classic-e9deed76",
+     "tier": "afterDark",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Couples should share their fantasies."
+    },
+    {
+     "id": "hot-takes-classic-b4e8a2a6",
+     "tier": "afterDark",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Morning romance beats night romance."
+    },
+    {
+     "id": "hot-takes-classic-b5c07a82",
+     "tier": "afterDark",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Make-up sex is the best part of an argument."
+    },
+    {
+     "id": "hot-takes-classic-88f70009",
+     "tier": "afterDark",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Open relationships can work."
+    },
+    {
+     "id": "hot-takes-classic-623ab16a",
+     "tier": "afterDark",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "PDA should be banned."
+    },
+    {
+     "id": "hot-takes-classic-a903d92a",
+     "tier": "afterDark",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Long kisses beat quick kisses."
+    },
+    {
+     "id": "hot-takes-classic-ed04bac9",
+     "tier": "afterDark",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Bedroom compatibility is a deal-breaker."
+    },
+    {
+     "id": "hot-takes-classic-33e9da16",
+     "tier": "afterDark",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Lingerie is for the wearer, not the partner."
+    },
+    {
+     "id": "hot-takes-classic-70960a07",
+     "tier": "afterDark",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "Sending a spicy photo is a sign of trust."
+    },
+    {
+     "id": "hot-takes-classic-aaa9c702",
+     "tier": "afterDark",
+     "groups": [
+      "campus",
+      "friends"
+     ],
+     "text": "It's okay to kiss a friend just to see what it's like."
     }
    ]
   },
@@ -7181,6 +8507,763 @@
       "campus"
      ],
      "text": "Who is most likely to send a risky text tonight?"
+    },
+    {
+     "id": "mlt-classic-37e6074b",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to become president?"
+    },
+    {
+     "id": "mlt-classic-c709cffc",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to forget their own birthday?"
+    },
+    {
+     "id": "mlt-classic-e31c6f66",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to start a dance battle?"
+    },
+    {
+     "id": "mlt-classic-5bd94eca",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to cry at a wedding?"
+    },
+    {
+     "id": "mlt-classic-471bd061",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to trip on a red carpet?"
+    },
+    {
+     "id": "mlt-classic-0e60e912",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to become a famous influencer?"
+    },
+    {
+     "id": "mlt-classic-b5aa32d9",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to have a secret talent?"
+    },
+    {
+     "id": "mlt-classic-193c1457",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to argue with a referee?"
+    },
+    {
+     "id": "mlt-classic-e2d24c9f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to buy something useless just because it's on sale?"
+    },
+    {
+     "id": "mlt-classic-7818ef52",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to fall asleep at the cinema?"
+    },
+    {
+     "id": "mlt-classic-22887414",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to win a cooking competition?"
+    },
+    {
+     "id": "mlt-classic-72c2972b",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to become an astronaut?"
+    },
+    {
+     "id": "mlt-classic-2fb45db7",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to sing at the top of their voice in traffic?"
+    },
+    {
+     "id": "mlt-classic-cadb5f63",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to forget where they parked?"
+    },
+    {
+     "id": "mlt-classic-cfe0bb6c",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to make a best friend in a queue?"
+    },
+    {
+     "id": "mlt-classic-68b70d39",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to write a bestselling book?"
+    },
+    {
+     "id": "mlt-classic-0c48ba9b",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to finish the whole pot of jollof?"
+    },
+    {
+     "id": "mlt-classic-c117f485",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to arrive first at a party?"
+    },
+    {
+     "id": "mlt-classic-68cfd32f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to give everyone nicknames?"
+    },
+    {
+     "id": "mlt-classic-64349582",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to fall for an online scam?"
+    },
+    {
+     "id": "mlt-classic-421300bd",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to win a staring contest?"
+    },
+    {
+     "id": "mlt-classic-21b89a40",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to become a professional dancer?"
+    },
+    {
+     "id": "mlt-classic-3a5d43ca",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to keep every receipt?"
+    },
+    {
+     "id": "mlt-classic-bf352c2a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to laugh at their own jokes?"
+    },
+    {
+     "id": "mlt-classic-072cff14",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to say \"I'm five minutes away\" while still at home?"
+    },
+    {
+     "id": "mlt-classic-1c241f3b",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to become a famous comedian?"
+    },
+    {
+     "id": "mlt-classic-f6756015",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to star in a Nollywood film?"
+    },
+    {
+     "id": "mlt-classic-47d21818",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to take 100 selfies to post one?"
+    },
+    {
+     "id": "mlt-classic-9e980b2a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to have the tidiest room?"
+    },
+    {
+     "id": "mlt-classic-7d13553a",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Who is most likely to mute this group chat?"
+    },
+    {
+     "id": "mlt-classic-d36784d9",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Who is most likely to start a prayer out of nowhere?"
+    },
+    {
+     "id": "mlt-classic-05241747",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Who is most likely to join every church committee?"
+    },
+    {
+     "id": "mlt-classic-851401d1",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Who is most likely to cry during worship?"
+    },
+    {
+     "id": "mlt-classic-a399f130",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Who is most likely to fill a notebook with sermon notes?"
+    },
+    {
+     "id": "mlt-classic-906b12fc",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Who is most likely to become a missionary?"
+    },
+    {
+     "id": "mlt-classic-a87ef184",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Who is most likely to book a meeting that could have been an email?"
+    },
+    {
+     "id": "mlt-classic-e464482b",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Who is most likely to have 100 browser tabs open?"
+    },
+    {
+     "id": "mlt-classic-51c1abe0",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Who is most likely to be the office DJ?"
+    },
+    {
+     "id": "mlt-classic-6e0ea071",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Who is most likely to remember everyone's birthday?"
+    },
+    {
+     "id": "mlt-classic-1c82115e",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Who is most likely to answer emails at midnight?"
+    },
+    {
+     "id": "mlt-classic-43fb9d30",
+     "tier": "clean",
+     "groups": [
+      "campus"
+     ],
+     "text": "Who is most likely to become a lecturer?"
+    },
+    {
+     "id": "mlt-classic-adaeb3af",
+     "tier": "clean",
+     "groups": [
+      "campus"
+     ],
+     "text": "Who is most likely to start a business from their hostel room?"
+    },
+    {
+     "id": "mlt-classic-c0553a1c",
+     "tier": "clean",
+     "groups": [
+      "campus"
+     ],
+     "text": "Who is most likely to miss an exam because of the wrong timetable?"
+    },
+    {
+     "id": "mlt-classic-dba05a5f",
+     "tier": "clean",
+     "groups": [
+      "campus"
+     ],
+     "text": "Who is most likely to become student union president?"
+    },
+    {
+     "id": "mlt-classic-70a273e9",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to fall in love on holiday?"
+    },
+    {
+     "id": "mlt-classic-9bc71f14",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to get married first?"
+    },
+    {
+     "id": "mlt-classic-9792f01e",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to cry over an ex at a party?"
+    },
+    {
+     "id": "mlt-classic-e1e0146e",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to date a celebrity?"
+    },
+    {
+     "id": "mlt-classic-31cf5147",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to have a secret social media account?"
+    },
+    {
+     "id": "mlt-classic-9d612cb2",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to stalk a crush's profile?"
+    },
+    {
+     "id": "mlt-classic-d3097db0",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to give terrible relationship advice?"
+    },
+    {
+     "id": "mlt-classic-b9976947",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to get caught lying?"
+    },
+    {
+     "id": "mlt-classic-032669ce",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to fall for a cheesy pickup line?"
+    },
+    {
+     "id": "mlt-classic-ca58ea54",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to break up by text?"
+    },
+    {
+     "id": "mlt-classic-66400d17",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to have the most exes?"
+    },
+    {
+     "id": "mlt-classic-64c5f818",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to be a hopeless romantic?"
+    },
+    {
+     "id": "mlt-classic-05710ab4",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to forget an anniversary?"
+    },
+    {
+     "id": "mlt-classic-a1eb688e",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to flirt with the waiter?"
+    },
+    {
+     "id": "mlt-classic-bd644139",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to have had a crush on a teacher?"
+    },
+    {
+     "id": "mlt-classic-838e5fca",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to have a one-night stand?"
+    },
+    {
+     "id": "mlt-classic-f863c11f",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to be the best kisser?"
+    },
+    {
+     "id": "mlt-classic-2ecd7485",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to have a secret fling?"
+    },
+    {
+     "id": "mlt-classic-838a142d",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to send a spicy photo?"
+    },
+    {
+     "id": "mlt-classic-3c12ebe3",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to hook up with an ex tonight?"
+    },
+    {
+     "id": "mlt-classic-7c99b11d",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to have the wildest fantasies?"
+    },
+    {
+     "id": "mlt-classic-552b41b4",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to make out in a public place?"
+    },
+    {
+     "id": "mlt-classic-0dc0568a",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to have a friends-with-benefits?"
+    },
+    {
+     "id": "mlt-classic-4a31fdd8",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to be the biggest flirt?"
+    },
+    {
+     "id": "mlt-classic-11bd548c",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to do the walk of shame?"
+    },
+    {
+     "id": "mlt-classic-ea845893",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to fall for a stranger at a party?"
+    },
+    {
+     "id": "mlt-classic-fc68310b",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to give the best massage?"
+    },
+    {
+     "id": "mlt-classic-9a128642",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to have the steamiest love life?"
+    },
+    {
+     "id": "mlt-classic-d93921cb",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to be caught in a compromising position?"
+    },
+    {
+     "id": "mlt-classic-bdb1d92e",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to make the first move?"
+    },
+    {
+     "id": "mlt-classic-e2f831a8",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to have a holiday romance?"
+    },
+    {
+     "id": "mlt-classic-5f6ec1e7",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to sext during a meeting?"
+    },
+    {
+     "id": "mlt-classic-54d4d9ec",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to be someone's secret crush?"
+    },
+    {
+     "id": "mlt-classic-16af5740",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to skinny-dip?"
+    },
+    {
+     "id": "mlt-classic-e38aef51",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to have dated two people at once?"
+    },
+    {
+     "id": "mlt-classic-db9ab6b7",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to own the sexiest underwear?"
+    },
+    {
+     "id": "mlt-classic-4b0361a1",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to seduce someone with just a look?"
+    },
+    {
+     "id": "mlt-classic-0f4886eb",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to kiss someone in this room tonight?"
+    },
+    {
+     "id": "mlt-classic-f96ce803",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to have a sugar daddy or sugar mummy?"
+    },
+    {
+     "id": "mlt-classic-09b06c42",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to be great in bed?"
+    },
+    {
+     "id": "mlt-classic-e4522d98",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to write a steamy romance novel?"
+    },
+    {
+     "id": "mlt-classic-ccd7fd59",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to lose the most clothes in a strip game?"
+    },
+    {
+     "id": "mlt-classic-50938c18",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to be the loudest in the bedroom?"
+    },
+    {
+     "id": "mlt-classic-489ea197",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to have a crush on someone's partner?"
+    },
+    {
+     "id": "mlt-classic-8e1bfa68",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who is most likely to slide into DMs at 2am?"
     }
    ]
   },
@@ -7541,6 +9624,922 @@
       "office"
      ],
      "text": "Never have I ever eaten someone else's lunch from the office fridge."
+    },
+    {
+     "id": "nhie-classic-afad34d3",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever pretended to be on the phone to avoid someone."
+    },
+    {
+     "id": "nhie-classic-2d59ee10",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever eaten a whole pizza by myself."
+    },
+    {
+     "id": "nhie-classic-3ef070ff",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever gone a whole day without my phone."
+    },
+    {
+     "id": "nhie-classic-afa860e7",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever tripped on flat ground in front of people."
+    },
+    {
+     "id": "nhie-classic-f3bfbc4f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever laughed so hard I cried."
+    },
+    {
+     "id": "nhie-classic-f8785521",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever been stuck in a lift."
+    },
+    {
+     "id": "nhie-classic-5aa23e06",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever pretended not to see someone I knew."
+    },
+    {
+     "id": "nhie-classic-378d1e67",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever slept through an important alarm."
+    },
+    {
+     "id": "nhie-classic-b2f6c7aa",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever sent a voice note longer than five minutes."
+    },
+    {
+     "id": "nhie-classic-4189d038",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever won a competition."
+    },
+    {
+     "id": "nhie-classic-e1a8f388",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever had a power cut in the middle of a movie."
+    },
+    {
+     "id": "nhie-classic-d9695750",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever ridden a horse."
+    },
+    {
+     "id": "nhie-classic-dc8e3835",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever travelled to another country."
+    },
+    {
+     "id": "nhie-classic-fc9bf187",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever cooked jollof rice for more than ten people."
+    },
+    {
+     "id": "nhie-classic-55414831",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever screenshotted a chat to send to someone else."
+    },
+    {
+     "id": "nhie-classic-d01f7bd0",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever stood in the wrong queue for ages."
+    },
+    {
+     "id": "nhie-classic-35255f0b",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever forgotten why I walked into a room."
+    },
+    {
+     "id": "nhie-classic-0b9fe7f5",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever spent more than an hour choosing what to watch."
+    },
+    {
+     "id": "nhie-classic-1cf5f87b",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever lost a game and blamed the rules."
+    },
+    {
+     "id": "nhie-classic-55f77c91",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever got into the wrong car or taxi."
+    },
+    {
+     "id": "nhie-classic-0b6fcce3",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever signed something without reading it."
+    },
+    {
+     "id": "nhie-classic-6682e09e",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever accidentally liked a very old post while scrolling."
+    },
+    {
+     "id": "nhie-classic-273801c4",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever been chased by a dog."
+    },
+    {
+     "id": "nhie-classic-b3f0551f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever fallen off a bike."
+    },
+    {
+     "id": "nhie-classic-359ba3da",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever talked my way out of a fine."
+    },
+    {
+     "id": "nhie-classic-eb24219c",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever hidden in the bathroom at a party to take a break."
+    },
+    {
+     "id": "nhie-classic-e8865b60",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever practised a conversation in the mirror."
+    },
+    {
+     "id": "nhie-classic-6e5760c2",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever pretended to be busy to get out of plans."
+    },
+    {
+     "id": "nhie-classic-7dd694df",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever eaten breakfast for dinner."
+    },
+    {
+     "id": "nhie-classic-4290b305",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never have I ever had to be rescued from something silly."
+    },
+    {
+     "id": "nhie-classic-8677630b",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Never have I ever sung the wrong words to a hymn with full confidence."
+    },
+    {
+     "id": "nhie-classic-4f00c48a",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Never have I ever counted how many times the pastor said \"in conclusion\"."
+    },
+    {
+     "id": "nhie-classic-a8a9df5e",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Never have I ever volunteered at church just for the food afterwards."
+    },
+    {
+     "id": "nhie-classic-3d9b7abf",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Never have I ever forgotten the memory verse I was supposed to learn."
+    },
+    {
+     "id": "nhie-classic-d3fdd42f",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Never have I ever clapped off-beat during praise and worship."
+    },
+    {
+     "id": "nhie-classic-526710c7",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Never have I ever sat in the back row so I could leave early."
+    },
+    {
+     "id": "nhie-classic-034e6e3c",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Never have I ever blamed bad internet to leave a call."
+    },
+    {
+     "id": "nhie-classic-cb5251b1",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Never have I ever scheduled an email so it looked like I was working late."
+    },
+    {
+     "id": "nhie-classic-d55c0089",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Never have I ever called a colleague by the wrong name for months."
+    },
+    {
+     "id": "nhie-classic-f5dc2c59",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Never have I ever hidden from my boss in the office."
+    },
+    {
+     "id": "nhie-classic-4a453b9f",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Never have I ever napped during work hours."
+    },
+    {
+     "id": "nhie-classic-6ec5ceec",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Never have I ever forgotten the attachment and had to send a second email."
+    },
+    {
+     "id": "nhie-classic-ef9ca789",
+     "tier": "clean",
+     "groups": [
+      "campus"
+     ],
+     "text": "Never have I ever written an exam I didn't read for."
+    },
+    {
+     "id": "nhie-classic-de648e1b",
+     "tier": "clean",
+     "groups": [
+      "campus"
+     ],
+     "text": "Never have I ever signed attendance for a friend."
+    },
+    {
+     "id": "nhie-classic-17b1487d",
+     "tier": "clean",
+     "groups": [
+      "campus"
+     ],
+     "text": "Never have I ever fallen asleep in the library."
+    },
+    {
+     "id": "nhie-classic-d83d90b8",
+     "tier": "clean",
+     "groups": [
+      "campus"
+     ],
+     "text": "Never have I ever survived a week on noodles."
+    },
+    {
+     "id": "nhie-classic-6c602722",
+     "tier": "clean",
+     "groups": [
+      "campus"
+     ],
+     "text": "Never have I ever borrowed notes and never given them back."
+    },
+    {
+     "id": "nhie-classic-924d70cf",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever pretended to be single."
+    },
+    {
+     "id": "nhie-classic-3e6c0baf",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever been on a blind date."
+    },
+    {
+     "id": "nhie-classic-de0d3efe",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever used a dating app."
+    },
+    {
+     "id": "nhie-classic-c453360c",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever cried over someone who didn't deserve it."
+    },
+    {
+     "id": "nhie-classic-85b616c1",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever had a crush on a friend's sibling."
+    },
+    {
+     "id": "nhie-classic-c6b3f7ac",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever deleted a message before the other person saw it."
+    },
+    {
+     "id": "nhie-classic-182b81f6",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever lied during a game of Never Have I Ever."
+    },
+    {
+     "id": "nhie-classic-62ec7ebe",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever pretended to be sick to get out of a date."
+    },
+    {
+     "id": "nhie-classic-9a9fac03",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever had two crushes at the same time."
+    },
+    {
+     "id": "nhie-classic-c257bc34",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever accidentally liked an ex's photo."
+    },
+    {
+     "id": "nhie-classic-0b7ddcfc",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever written a love letter."
+    },
+    {
+     "id": "nhie-classic-66e04201",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever broken up with someone over text."
+    },
+    {
+     "id": "nhie-classic-ad6d14af",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever been friend-zoned."
+    },
+    {
+     "id": "nhie-classic-589d8e2c",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever flirted to get a discount or a favour."
+    },
+    {
+     "id": "nhie-classic-d905bcfc",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever fallen for someone online before meeting them."
+    },
+    {
+     "id": "nhie-classic-fb0998e7",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever checked my partner's phone."
+    },
+    {
+     "id": "nhie-classic-eeb5ef2f",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever made a fake social media account."
+    },
+    {
+     "id": "nhie-classic-e363e401",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever said \"I love you\" first."
+    },
+    {
+     "id": "nhie-classic-148663b1",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever been jealous of a friend's relationship."
+    },
+    {
+     "id": "nhie-classic-246d84b4",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever been caught in a lie by my parents."
+    },
+    {
+     "id": "nhie-classic-c2a6fd8b",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever kissed someone in this room."
+    },
+    {
+     "id": "nhie-classic-a300e74b",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever had a one-night stand."
+    },
+    {
+     "id": "nhie-classic-66c0f80f",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever sent a nude."
+    },
+    {
+     "id": "nhie-classic-4fe416d5",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever received a spicy photo I didn't ask for."
+    },
+    {
+     "id": "nhie-classic-39ee3207",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever made out in a car."
+    },
+    {
+     "id": "nhie-classic-76f1b3f0",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever kissed a stranger at a party."
+    },
+    {
+     "id": "nhie-classic-32185fc5",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever been caught in a steamy moment."
+    },
+    {
+     "id": "nhie-classic-c798f313",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever had a friends-with-benefits arrangement."
+    },
+    {
+     "id": "nhie-classic-717b16df",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever hooked up with an ex."
+    },
+    {
+     "id": "nhie-classic-d1dac3bf",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever fantasised about someone in this room."
+    },
+    {
+     "id": "nhie-classic-158a5e87",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever skinny-dipped."
+    },
+    {
+     "id": "nhie-classic-5c10aa8e",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever slept with someone on the first date."
+    },
+    {
+     "id": "nhie-classic-d9113380",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever role-played in the bedroom."
+    },
+    {
+     "id": "nhie-classic-6139afa1",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever had a crush on a friend's partner."
+    },
+    {
+     "id": "nhie-classic-706eeac5",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever flirted with someone while I was in a relationship."
+    },
+    {
+     "id": "nhie-classic-0063a5ac",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever been somebody's secret."
+    },
+    {
+     "id": "nhie-classic-fb5e063b",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever had a steamy dream about a celebrity."
+    },
+    {
+     "id": "nhie-classic-125edb03",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever sexted."
+    },
+    {
+     "id": "nhie-classic-2cd5a72b",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever done the walk of shame."
+    },
+    {
+     "id": "nhie-classic-55d29a7a",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever been in a love triangle."
+    },
+    {
+     "id": "nhie-classic-f6d12e1b",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever hooked up in a public place."
+    },
+    {
+     "id": "nhie-classic-0783f08c",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever bought lingerie to impress someone."
+    },
+    {
+     "id": "nhie-classic-7093c486",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever had a crush on my boss or lecturer."
+    },
+    {
+     "id": "nhie-classic-9aea48ee",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever kissed two people on the same night."
+    },
+    {
+     "id": "nhie-classic-423ab05e",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever stayed with someone just for the physical side."
+    },
+    {
+     "id": "nhie-classic-e3a72f1a",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever been walked in on."
+    },
+    {
+     "id": "nhie-classic-4e98f76a",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever lied about how many people I've been with."
+    },
+    {
+     "id": "nhie-classic-aaa968ac",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever had a holiday fling."
+    },
+    {
+     "id": "nhie-classic-6cf4185c",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever given someone a lap dance."
+    },
+    {
+     "id": "nhie-classic-32da61b2",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever kissed someone to make someone else jealous."
+    },
+    {
+     "id": "nhie-classic-fe267844",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever played a strip game."
+    },
+    {
+     "id": "nhie-classic-41d9e125",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever forgotten the name of someone I woke up next to."
+    },
+    {
+     "id": "nhie-classic-b73f4f6c",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever had a secret relationship."
+    },
+    {
+     "id": "nhie-classic-1b23fc94",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever sent a flirty text to the wrong person."
+    },
+    {
+     "id": "nhie-classic-df4d1124",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever hooked up with someone I met online the same day."
+    },
+    {
+     "id": "nhie-classic-5aa3e28a",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever had a crush on someone much older than me."
+    },
+    {
+     "id": "nhie-classic-1bbd51b9",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever been told I'm a great kisser."
+    },
+    {
+     "id": "nhie-classic-eca6373e",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever gone home with someone I met that night."
+    },
+    {
+     "id": "nhie-classic-283767b5",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever had a dream that made it awkward to see someone the next day."
+    },
+    {
+     "id": "nhie-classic-8a126d89",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Never have I ever kissed someone and instantly regretted it."
     }
    ]
   },
@@ -9380,6 +12379,1766 @@
      ],
      "text": "Let the group go through your camera roll for 30 seconds.",
      "kind": "dare"
+    },
+    {
+     "id": "tod-classic-63bb22b0",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most embarrassing nickname you've ever had?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-fac859af",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the worst thing you've eaten just to be polite?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-3426f03d",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's a habit of yours that would drive a roommate mad?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-03af9a8e",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most ridiculous thing you've cried about?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-5454b27f",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Which app on your phone would be most embarrassing for us to scroll through?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-5f64b085",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the silliest thing you've bought late at night?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-e9daffa6",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's something you pretend to understand but really don't?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-b335960e",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who in this room would survive longest in a zombie movie, and who goes first?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-719a8404",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the worst haircut you've ever had?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-1143b199",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's a food you refuse to eat, no matter what?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-0ba79630",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's a lie you told as a kid that you never confessed?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-bb779afc",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most awkward thing that's happened to you on public transport?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-39d3263f",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's your most irrational fear?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-8d282a09",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "If you could delete one memory, which would it be?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-aae322db",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the strangest dream you can remember?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-0643f718",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who in this room would you call if you needed to be bailed out?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-3d733006",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the longest you've stayed in bed doing absolutely nothing?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-2470db51",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most embarrassing song on your playlist right now?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-dc6c4eb2",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's a trend you followed that you now regret?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-97b0cbf3",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the worst excuse you've given for being late?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-fc81fd5a",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's one thing you'd never do, even for a million naira?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-c2f41246",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most embarrassing thing your parents have caught you doing?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-e0f723d8",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have you ever laughed at completely the wrong moment?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-860c0560",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's your most-used emoji, and what does it say about you?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-f049e577",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the biggest exaggeration on your social media?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-cc1b3319",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most childish argument you've had recently?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-d1caaa7f",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who was your first kiss, and how did it go?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-9e06fe5d",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most embarrassing thing you've done to impress a crush?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-65c6f912",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have you ever ghosted someone? Why?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-26387047",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's a red flag you ignored because the person was attractive?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-0d0cfb09",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have you ever lied about your age? Why?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-514dfe59",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have you ever read someone else's messages without them knowing?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-2de889b9",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the longest you've left someone on read on purpose?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-93f57fdd",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have you ever had a crush on a teacher or lecturer?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-8f440759",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the worst pickup line someone has used on you, and did it work?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-76c91017",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have you ever been caught checking someone out?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-8f30fdfc",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most embarrassing thing in your DMs right now?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-d20e93cf",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who's the last person you stalked on social media?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-97f7de7c",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most toxic thing you've done in a relationship?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-4d82dfee",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have you ever kept talking to an ex while seeing someone new?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-9f8ee3db",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Which celebrity would you drop everything for, no questions asked?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-0314f0a0",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the worst date you've been on, and how did you escape?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-aee844cf",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Rate your own flirting skills from 1 to 10, then let the group rate you.",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-17370555",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the meanest thing you've said about someone in this room, even as a joke?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-baf95db7",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have you ever had a crush on someone in this room?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-2de6bf65",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's a secret you've kept from your best friend?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-26b9f0e5",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most dramatic breakup you've been through?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-75624e47",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the cheesiest thing you've ever said to someone you liked?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-e5559d62",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have you ever been dumped by text?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-950e84b2",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who in this room do you think has the best style?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-61949591",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have you ever pretended to love a gift from someone you were dating?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-6e766d4b",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's your biggest turn-on?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-1139663c",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most unusual place you've been kissed?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-53d7a54f",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's a fantasy you've never told anyone?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-b538f113",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most daring thing you've done with a partner?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-4d218bc6",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the riskiest place you've ever made out?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-69a8dfb2",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most attractive thing about someone in this room?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-20dad039",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have you ever sent a spicy photo? Did you regret it?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-334e23da",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Where's the one spot that drives you wild when someone kisses it?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-a8d69106",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most embarrassing thing that's happened to you in the bedroom?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-6c240947",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have you ever had a one-night stand? How did it start?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-9bab8339",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the naughtiest text you've ever sent?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-595e24b3",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's something you want to try in the bedroom but haven't yet?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-53010fe2",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's your favourite way to be kissed?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-fdc032e8",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who in this room would you most want to kiss right now?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-1486e72e",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have you ever had a steamy dream about someone in this room?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-b7ebbac0",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most seductive thing someone has done to win you over?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-05f124ec",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Lights on or lights off? Defend your answer.",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-99014979",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the sexiest outfit you own, and when did you last wear it?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-d5e58eff",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have you ever been caught in a compromising position?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-71556e9a",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's your type, and who here comes closest to it?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-ff09848a",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have you ever hooked up with someone and agreed to pretend it never happened?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-de124eb9",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have you ever kissed more than one person in the same night?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-659cc371",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the best kiss you've ever had, and what made it so good?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-db665aaa",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Do you prefer to take the lead or be led?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-2892a9e1",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What song instantly puts you in the mood?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-a105fc8b",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's your go-to move when you want someone to notice you?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-1145cd54",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have you ever had a friends-with-benefits situation? How did it end?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-0748601d",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the boldest thing you've ever said to someone you wanted?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-bb7147d2",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most embarrassing thing you've done while trying to be sexy?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-6f70952d",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Which ex would you secretly still kiss?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-863888e1",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have you ever flirted your way out of trouble?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-9f1c0ad4",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's sexier to you: confidence or mystery?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-dbcf97ce",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most attractive thing someone could whisper to you?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-e9b186d5",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have you ever wanted someone you absolutely shouldn't have?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-5aec1d22",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the furthest you've gone on a first date?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-0edd2fc2",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's one thing that instantly kills the mood for you?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-d42aeb15",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Describe your most memorable make-out session.",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-a17b2125",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Who here do you think is the best kisser, and why?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-3f4875bb",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Describe your ideal steamy night in three words.",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-b066ca74",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's a compliment about your body you've never forgotten?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-77c2fe6b",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have you ever slid into someone's DMs with a risky message? Did it work?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-e1fba6a9",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the cheekiest photo on your phone right now? (You don't have to show it.)",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-8568b275",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the most romantic place you'd want to be seduced?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-6f113d62",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's the longest you've ever gone without being touched, and how did it end?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-5f32002e",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What's a secret about your love life that would shock this room?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-classic-5ba4cdd2",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Do your best impression of a famous Nollywood actor until someone guesses who.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-db728c8d",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Let the group choose a word you must use in every sentence until your next turn.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-16fb7d82",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Sing the chorus of a song the group chooses.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-42ba3430",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Do a dramatic reading of the last message in your group chat.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-b6d37e34",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Strut to the door and back while the person on your left gives runway commentary.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-4d724895",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Try to lick your elbow for 10 seconds.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-861903c1",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Balance a spoon on your nose for 10 seconds.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-0d904168",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Talk like a breaking-news reporter until your next turn.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-60695d2c",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Let the person on your right style your hair however they want.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-37d39e5f",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Show us your best dance move from secondary school.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-05126763",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Pretend to be a waiter and take everyone's order.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-cbe533e4",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Say a tongue twister chosen by the group three times fast.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-a605c829",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Imitate a crying baby until someone laughs.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-8dd20dcb",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Hop on one foot until your next turn starts.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-dfd77a7a",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Give a one-minute TED talk on where missing socks go.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-e601d9b7",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Answer only to a new name the group gives you for three rounds.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-4cbf8812",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Make up a rap about the person on your left.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-12346698",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Act out a famous movie scene without words until someone guesses it.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-f62defe0",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Do your best evil laugh.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-b09ed815",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Wear your shirt inside out for the next three rounds.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-f4599824",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Pretend you're a cat until your next turn.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-b3c79b3f",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Do an infomercial for any pen in the room.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-aad583e8",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Speak in slow motion for the next minute.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-30dcc9ac",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Make the person opposite you laugh in 30 seconds without touching them.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-4463bd99",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Let the group pick a funny pose for a photo with you, and take it.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-1d0c2799",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Send a voice note singing \"I miss you\" to the last person you texted.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-4e5bc4f5",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Let the group write your next status update (you approve it before it's posted).",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-acf38863",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Do your best impression of how you flirt.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-f2a09356",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Show the last five photos in your gallery.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-73fab75e",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Use your best pickup line on the person on your right.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-c6cdcc4f",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Read out your latest chat with someone you fancy.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-cf4ba539",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Send a heart emoji to the fifth person in your contacts.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-06610177",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Text an old friend \"I've been thinking about what you said...\" and show us the reply.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-3ed8447b",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Describe your ideal date while holding eye contact with someone.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-10fb5e64",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Do a slow-motion hair flip like you're in a music video.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-72c08337",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Let the group choose a contact for you to send \"Hey stranger 👀\" to.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-26a2ccd6",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Give the person on your left a dramatic compliment like a soap opera actor.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-b5ca9dc1",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Let the group set your phone wallpaper for the rest of the night.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-84a50c2c",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Act out how you'd react if your crush walked in right now.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-9c05c4c2",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Do your most seductive walk across the room.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-a1a479a0",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Show the group the most embarrassing selfie on your phone.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-bb626aef",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Let someone scroll through your WhatsApp chat list for 15 seconds.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-02f4db8a",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Call someone and tell them a terrible joke, then hang up.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-cdf2f9c8",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Recreate your most flirty selfie face for the group.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-689b5758",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Let the group read your most recent DM out loud.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-4ccfd711",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Give someone who agrees a 10-second shoulder massage.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-6b5c3ff5",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Whisper something flirty in the ear of someone who's up for it.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-2f6426e9",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Do your sexiest dance for 20 seconds.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-8eb3f29e",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Kiss the hand of someone who agrees, like royalty.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-f50f5181",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Describe your last kiss in detail.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-e545e17e",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Send a flirty text to someone the group chooses. You can veto one choice.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-ad6fe717",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Remove one item of clothing (accessories count).",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-aebb1438",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Let the person on your right write a flirty message to someone in your contacts. You can veto it once.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-d5ef96b0",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Give your best \"come here\" look to someone in the room.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-4e1baf27",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Sit on the lap of someone who agrees until your next turn.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-21c53b98",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Give a chair a 20-second lap dance.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-ad31aa3b",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Close your eyes while someone who's willing holds your hand. Guess who it is.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-e9313723",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Eat a piece of fruit or a snack as seductively as you can.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-15869669",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Read the last flirty message you received out loud.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-05a8d4c8",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Hold eye contact with someone who agrees for 30 seconds without laughing.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-0f814e86",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Kiss someone who agrees on the cheek.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-6721b5ef",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Slow dance with someone who agrees for one minute.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-834ba17d",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Describe in detail your perfect night with your celebrity crush.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-6b79f6a0",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Strike your sexiest pose for a photo (you keep the photo).",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-154adc73",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Swap one item of clothing with someone who agrees.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-813ac64c",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "With their OK, trace a word on someone's back with your finger. They have to guess it.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-7352d27e",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Send \"Can't stop thinking about last night 😏\" to the last person you texted, then explain it was a dare.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-d66127ab",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Tell someone in the room the most attractive thing about them.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-9b84d9bc",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Whisper your biggest turn-on to the person on your left.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-ebc090b0",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Show us how you'd seduce someone, using a pillow as your date.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-4504dd30",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Let someone you pick draw a small heart on your neck or arm with a pen.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-0b0ed6e4",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Rate everyone in the room's kissing potential from 1 to 10.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-c3d074a9",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Do a body roll. Then do it again, slower.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-7272b8a3",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Hold hands with someone who agrees and tell them what you find attractive about them.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-11272d35",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Call your crush and tell them they have a very nice voice.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-5f7eebba",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Flirt with someone who's up for it for 30 seconds as if you're on a first date.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-b763f0ea",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Show us how you kiss, using the back of your hand.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-ead957bd",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Bite your lip and wink at every person in the room.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-a03d7cd1",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Feed someone who agrees a snack, slowly.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-classic-6e2d30cd",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Let someone who agrees blow gently on your neck for 5 seconds without you flinching.",
+     "kind": "dare"
     }
    ]
   },
@@ -9758,6 +14517,504 @@
       "office"
      ],
      "text": "Give the group a 20-second 'all hands' announcement in a news anchor voice.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-0568f1d7",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What's the best holiday you've ever had?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-fa715416",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What's a small thing that always makes your day better?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-fe2a6b9b",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What's the most interesting place you've lived or visited?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-5b467b3e",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What would your perfect Saturday look like?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-f1513494",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What book, film or show changed the way you think?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-db3a0e4d",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What's a habit you're trying to build this year?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-d7bc6ff8",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What was your first phone?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-ec619a9e",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What's the best meal you've ever eaten?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-6361ed26",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What's something you believed for years that turned out to be wrong?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-28258190",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "If you won a big prize tomorrow, what's the first thing you'd do?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-7ebbef83",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Which three words would your friends use to describe you?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-cb2ff3ed",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What's a talent you wish you had?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-a355cc5b",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What's your favourite childhood memory?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-7749371c",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Who's a teacher who made a difference in your life?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-612b17a1",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "What's the most adventurous thing you've ever done?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-fb6672b3",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Which worship song do you never get tired of?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-8ead729c",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "What's a Bible verse that carried you through a hard time?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-3ab5b4fd",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Who first introduced you to faith?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-f17fd6ff",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "If you could ask one Bible character a question, who would it be and what would you ask?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-24d7f51f",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "What's one way this church family has blessed you?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-646b5939",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "What's something you're trusting God for this year?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-a067fdb1",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What's the best career advice you've ever been given?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-b1d61dfe",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What's a work habit you'd recommend to everyone here?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-210ed603",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What's the strangest job interview question you've been asked?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-4f3185d5",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "If you could swap jobs with anyone here for a day, who would it be?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-787746df",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What would your dream job be if money didn't matter?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-89838492",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What's the most useful app or tool you use at work?",
+     "kind": "truth"
+    },
+    {
+     "id": "tod-task-79ccfd58",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Mime your job (or your dream job) until someone guesses it.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-c837bba6",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Introduce the next player like a TV game show host.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-8d59dbb5",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Name five African countries in ten seconds.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-c8dd2a4f",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Hum a song until someone guesses it.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-f0c9867c",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Give the person on your right a sincere compliment.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-74769491",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Do a 15-second dramatic slow-motion run across the room.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-3d8ec041",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Tell a two-sentence story that ends with a twist.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-5f786034",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Act out brushing your teeth as an opera singer.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-ce14f9eb",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Make the group laugh using only facial expressions.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-96691d81",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Stand on one leg with your eyes closed for 20 seconds.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-28eade2d",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Say \"red lorry, yellow lorry\" five times fast.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-1055e24c",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Spell your full name backwards out loud.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-07e7229b",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Be a tour guide showing visitors around this room.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-fc4fd261",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Draw a portrait of the person on your left in 30 seconds and show it.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-b5a2b529",
+     "tier": "clean",
+     "groups": [
+      "office",
+      "church"
+     ],
+     "text": "Teach the group a secret handshake in 30 seconds.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-a278a39e",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Act out a Bible story without words until someone guesses it.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-b26834e6",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Name as many of the twelve disciples as you can in 30 seconds.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-1c69c8fa",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Pray a one-sentence blessing over the person on your left.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-32ba6696",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Sing one line of a hymn in an Afrobeats style.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-d4248102",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Recite the books of the Bible from Genesis as far as you can in 20 seconds.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-c0397658",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Give a 20-second pitch for why the team deserves a day off.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-9c4e5d4e",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Act out a video call where someone forgot to unmute.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-507850b7",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Sum up your job in exactly five words.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-d6a67217",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Write a three-word mission statement for this team and read it out.",
+     "kind": "dare"
+    },
+    {
+     "id": "tod-task-187bcd25",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Do your best impression of the office printer on a bad day.",
      "kind": "dare"
     }
    ]
@@ -10678,6 +15935,951 @@
       "Date your best friend's ex",
       "Have your ex date your best friend"
      ]
+    },
+    {
+     "id": "wyr-classic-d585714b",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Lose your phone for a week / Lose your wallet for a day",
+     "options": [
+      "Lose your phone for a week",
+      "Lose your wallet for a day"
+     ]
+    },
+    {
+     "id": "wyr-classic-e9ab992f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Say everything you're thinking / Never speak again",
+     "options": [
+      "Say everything you're thinking",
+      "Never speak again"
+     ]
+    },
+    {
+     "id": "wyr-classic-2c40a966",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Be stuck in traffic for 2 hours / Be stuck in a lift for 30 minutes",
+     "options": [
+      "Be stuck in traffic for 2 hours",
+      "Be stuck in a lift for 30 minutes"
+     ]
+    },
+    {
+     "id": "wyr-classic-12d2b69d",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Eat jollof rice every day / Never eat jollof rice again",
+     "options": [
+      "Eat jollof rice every day",
+      "Never eat jollof rice again"
+     ]
+    },
+    {
+     "id": "wyr-classic-5e717e57",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Be the best dancer at every party / Be the best singer at every party",
+     "options": [
+      "Be the best dancer at every party",
+      "Be the best singer at every party"
+     ]
+    },
+    {
+     "id": "wyr-classic-2e33fc3f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Have a house by the beach / Have a house in the mountains",
+     "options": [
+      "Have a house by the beach",
+      "Have a house in the mountains"
+     ]
+    },
+    {
+     "id": "wyr-classic-9376d312",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never get tired / Never get bored",
+     "options": [
+      "Never get tired",
+      "Never get bored"
+     ]
+    },
+    {
+     "id": "wyr-classic-38724b84",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Be able to teleport / Be able to time travel",
+     "options": [
+      "Be able to teleport",
+      "Be able to time travel"
+     ]
+    },
+    {
+     "id": "wyr-classic-b2911d84",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Have no internet for a month / Have no electricity for a week",
+     "options": [
+      "Have no internet for a month",
+      "Have no electricity for a week"
+     ]
+    },
+    {
+     "id": "wyr-classic-5bd37a74",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Win an Olympic gold / Win a Grammy",
+     "options": [
+      "Win an Olympic gold",
+      "Win a Grammy"
+     ]
+    },
+    {
+     "id": "wyr-classic-fb0d852d",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Live 100 years in the past / Live 100 years in the future",
+     "options": [
+      "Live 100 years in the past",
+      "Live 100 years in the future"
+     ]
+    },
+    {
+     "id": "wyr-classic-fa8eceb7",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Have a photographic memory / Learn any skill in a day",
+     "options": [
+      "Have a photographic memory",
+      "Learn any skill in a day"
+     ]
+    },
+    {
+     "id": "wyr-classic-44f35386",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Have every traffic light turn green for you / Always find parking straight away",
+     "options": [
+      "Have every traffic light turn green for you",
+      "Always find parking straight away"
+     ]
+    },
+    {
+     "id": "wyr-classic-28e622ff",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Be a kid again for a year / Skip straight to retirement for a year",
+     "options": [
+      "Be a kid again for a year",
+      "Skip straight to retirement for a year"
+     ]
+    },
+    {
+     "id": "wyr-classic-4c35579b",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Only wear one colour forever / Never wear the same outfit twice",
+     "options": [
+      "Only wear one colour forever",
+      "Never wear the same outfit twice"
+     ]
+    },
+    {
+     "id": "wyr-classic-2280d2af",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Have a talking dog / Have a cat that does your chores",
+     "options": [
+      "Have a talking dog",
+      "Have a cat that does your chores"
+     ]
+    },
+    {
+     "id": "wyr-classic-b403ee7f",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Be stranded on an island alone / Be stranded with someone annoying",
+     "options": [
+      "Be stranded on an island alone",
+      "Be stranded with someone annoying"
+     ]
+    },
+    {
+     "id": "wyr-classic-5f75d1af",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Speak every language / Play every instrument",
+     "options": [
+      "Speak every language",
+      "Play every instrument"
+     ]
+    },
+    {
+     "id": "wyr-classic-c19c9e76",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Star in a horror movie / Star in a romantic comedy",
+     "options": [
+      "Star in a horror movie",
+      "Star in a romantic comedy"
+     ]
+    },
+    {
+     "id": "wyr-classic-06c5d1ce",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Always win arguments / Always know when someone is lying",
+     "options": [
+      "Always win arguments",
+      "Always know when someone is lying"
+     ]
+    },
+    {
+     "id": "wyr-classic-608e5613",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Have a personal assistant / Have a personal trainer",
+     "options": [
+      "Have a personal assistant",
+      "Have a personal trainer"
+     ]
+    },
+    {
+     "id": "wyr-classic-814234d9",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Breathe underwater / See in the dark",
+     "options": [
+      "Breathe underwater",
+      "See in the dark"
+     ]
+    },
+    {
+     "id": "wyr-classic-ebb40bc4",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Never use your phone after 9pm / Never use your phone before 9am",
+     "options": [
+      "Never use your phone after 9pm",
+      "Never use your phone before 9am"
+     ]
+    },
+    {
+     "id": "wyr-classic-a45afe6b",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Eat only rice for a month / Eat only bread for a month",
+     "options": [
+      "Eat only rice for a month",
+      "Eat only bread for a month"
+     ]
+    },
+    {
+     "id": "wyr-classic-606b3c06",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Be famous on TikTok / Be famous for a book you wrote",
+     "options": [
+      "Be famous on TikTok",
+      "Be famous for a book you wrote"
+     ]
+    },
+    {
+     "id": "wyr-classic-520c1bfc",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Lose your sense of taste / Lose your sense of smell",
+     "options": [
+      "Lose your sense of taste",
+      "Lose your sense of smell"
+     ]
+    },
+    {
+     "id": "wyr-classic-0636f202",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Live in a treehouse / Live on a houseboat",
+     "options": [
+      "Live in a treehouse",
+      "Live on a houseboat"
+     ]
+    },
+    {
+     "id": "wyr-classic-ddd3ef35",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Give a speech to 1,000 people / Sing alone in front of 50",
+     "options": [
+      "Give a speech to 1,000 people",
+      "Sing alone in front of 50"
+     ]
+    },
+    {
+     "id": "wyr-classic-271b4a2e",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Pause time whenever you want / Rewind 10 seconds whenever you want",
+     "options": [
+      "Pause time whenever you want",
+      "Rewind 10 seconds whenever you want"
+     ]
+    },
+    {
+     "id": "wyr-classic-732308e4",
+     "tier": "clean",
+     "groups": [
+      "*"
+     ],
+     "text": "Have subtitles showing what people really think / Have everyone hear your thoughts once a day",
+     "options": [
+      "Have subtitles showing what people really think",
+      "Have everyone hear your thoughts once a day"
+     ]
+    },
+    {
+     "id": "wyr-classic-bb1c92b8",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have your crush read your diary / Have your parents read your chats",
+     "options": [
+      "Have your crush read your diary",
+      "Have your parents read your chats"
+     ]
+    },
+    {
+     "id": "wyr-classic-ade289e7",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Date someone who's always late / Date someone who's always on their phone",
+     "options": [
+      "Date someone who's always late",
+      "Date someone who's always on their phone"
+     ]
+    },
+    {
+     "id": "wyr-classic-4c1c9323",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Be single for five years / Be in a boring relationship for five years",
+     "options": [
+      "Be single for five years",
+      "Be in a boring relationship for five years"
+     ]
+    },
+    {
+     "id": "wyr-classic-100631c7",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Date someone much funnier than you / Date someone much smarter than you",
+     "options": [
+      "Date someone much funnier than you",
+      "Date someone much smarter than you"
+     ]
+    },
+    {
+     "id": "wyr-classic-cabd172f",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Know everything your ex says about you / Never know",
+     "options": [
+      "Know everything your ex says about you",
+      "Never know"
+     ]
+    },
+    {
+     "id": "wyr-classic-8bf244d7",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Get a handwritten love letter / Get a surprise weekend trip",
+     "options": [
+      "Get a handwritten love letter",
+      "Get a surprise weekend trip"
+     ]
+    },
+    {
+     "id": "wyr-classic-5ba93d51",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have a first date at a fancy restaurant / Have a first date at a street food spot",
+     "options": [
+      "Have a first date at a fancy restaurant",
+      "Have a first date at a street food spot"
+     ]
+    },
+    {
+     "id": "wyr-classic-91809bb4",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have your first date filmed for TV / Have your friends watching from the next table",
+     "options": [
+      "Have your first date filmed for TV",
+      "Have your friends watching from the next table"
+     ]
+    },
+    {
+     "id": "wyr-classic-38fce6d0",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Date someone your parents love / Date someone your friends love",
+     "options": [
+      "Date someone your parents love",
+      "Date someone your friends love"
+     ]
+    },
+    {
+     "id": "wyr-classic-271916ee",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Forget your partner's birthday / Have them forget yours",
+     "options": [
+      "Forget your partner's birthday",
+      "Have them forget yours"
+     ]
+    },
+    {
+     "id": "wyr-classic-dccbe087",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have a partner who posts you all the time / Have a partner who never posts you",
+     "options": [
+      "Have a partner who posts you all the time",
+      "Have a partner who never posts you"
+     ]
+    },
+    {
+     "id": "wyr-classic-0ee8cbad",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Fall in love at first sight / Slowly fall for your best friend",
+     "options": [
+      "Fall in love at first sight",
+      "Slowly fall for your best friend"
+     ]
+    },
+    {
+     "id": "wyr-classic-76407d23",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have your crush see your old photos / Have your crush hear your old voice notes",
+     "options": [
+      "Have your crush see your old photos",
+      "Have your crush hear your old voice notes"
+     ]
+    },
+    {
+     "id": "wyr-classic-6db28beb",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Be ghosted / Be dumped in public",
+     "options": [
+      "Be ghosted",
+      "Be dumped in public"
+     ]
+    },
+    {
+     "id": "wyr-classic-5c3eb4f3",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Always pay on dates / Never be allowed to pay on dates",
+     "options": [
+      "Always pay on dates",
+      "Never be allowed to pay on dates"
+     ]
+    },
+    {
+     "id": "wyr-classic-5167c3f0",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Kiss your crush in front of everyone / Never kiss them at all",
+     "options": [
+      "Kiss your crush in front of everyone",
+      "Never kiss them at all"
+     ]
+    },
+    {
+     "id": "wyr-classic-5cd80412",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "A partner who's amazing in bed but boring / A partner who's exciting but awkward in bed",
+     "options": [
+      "A partner who's amazing in bed but boring",
+      "A partner who's exciting but awkward in bed"
+     ]
+    },
+    {
+     "id": "wyr-classic-1d229eb9",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have your partner read your fantasies / Read theirs",
+     "options": [
+      "Have your partner read your fantasies",
+      "Read theirs"
+     ]
+    },
+    {
+     "id": "wyr-classic-3a658697",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Make out in the rain / Make out in a lift",
+     "options": [
+      "Make out in the rain",
+      "Make out in a lift"
+     ]
+    },
+    {
+     "id": "wyr-classic-95a02bdd",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Only kiss with your eyes open / Never kiss on the lips again",
+     "options": [
+      "Only kiss with your eyes open",
+      "Never kiss on the lips again"
+     ]
+    },
+    {
+     "id": "wyr-classic-c7494661",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "One night with your celebrity crush / A year-long relationship with someone average",
+     "options": [
+      "One night with your celebrity crush",
+      "A year-long relationship with someone average"
+     ]
+    },
+    {
+     "id": "wyr-classic-293793c9",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Get a sensual massage / Give a sensual massage",
+     "options": [
+      "Get a sensual massage",
+      "Give a sensual massage"
+     ]
+    },
+    {
+     "id": "wyr-classic-301346a1",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Spend a weekend locked in with your crush / Spend a week on holiday with your ex",
+     "options": [
+      "Spend a weekend locked in with your crush",
+      "Spend a week on holiday with your ex"
+     ]
+    },
+    {
+     "id": "wyr-classic-e309bb82",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Be caught sexting by your boss / Be caught sexting by your parents",
+     "options": [
+      "Be caught sexting by your boss",
+      "Be caught sexting by your parents"
+     ]
+    },
+    {
+     "id": "wyr-classic-bdb7b53c",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have your search history shown to this room / Have your last 10 photos shown to this room",
+     "options": [
+      "Have your search history shown to this room",
+      "Have your last 10 photos shown to this room"
+     ]
+    },
+    {
+     "id": "wyr-classic-d6ab864d",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Date a great kisser who can't cook / Date a great cook who can't kiss",
+     "options": [
+      "Date a great kisser who can't cook",
+      "Date a great cook who can't kiss"
+     ]
+    },
+    {
+     "id": "wyr-classic-baac5c3c",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Lights on / Lights off",
+     "options": [
+      "Lights on",
+      "Lights off"
+     ]
+    },
+    {
+     "id": "wyr-classic-685f8c4b",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Always make the first move / Never make the first move",
+     "options": [
+      "Always make the first move",
+      "Never make the first move"
+     ]
+    },
+    {
+     "id": "wyr-classic-5a71ba81",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have a secret relationship / Have a very public relationship",
+     "options": [
+      "Have a secret relationship",
+      "Have a very public relationship"
+     ]
+    },
+    {
+     "id": "wyr-classic-cde6ea5d",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Be with someone much more experienced / Be with someone less experienced",
+     "options": [
+      "Be with someone much more experienced",
+      "Be with someone less experienced"
+     ]
+    },
+    {
+     "id": "wyr-classic-767c047a",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have your partner whisper sweet things / Have your partner talk a little dirty",
+     "options": [
+      "Have your partner whisper sweet things",
+      "Have your partner talk a little dirty"
+     ]
+    },
+    {
+     "id": "wyr-classic-5d57fbf5",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Kiss someone in this room / Tell everyone your crush's name",
+     "options": [
+      "Kiss someone in this room",
+      "Tell everyone your crush's name"
+     ]
+    },
+    {
+     "id": "wyr-classic-215751d3",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Have a holiday fling / Have a long-distance love affair",
+     "options": [
+      "Have a holiday fling",
+      "Have a long-distance love affair"
+     ]
+    },
+    {
+     "id": "wyr-classic-5bd8b35a",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Skinny-dip at midnight / Make out on a rooftop",
+     "options": [
+      "Skinny-dip at midnight",
+      "Make out on a rooftop"
+     ]
+    },
+    {
+     "id": "wyr-classic-54ab08de",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Wear the blindfold / Hold the blindfold",
+     "options": [
+      "Wear the blindfold",
+      "Hold the blindfold"
+     ]
+    },
+    {
+     "id": "wyr-classic-583d44aa",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Relive your best kiss / Erase your worst one",
+     "options": [
+      "Relive your best kiss",
+      "Erase your worst one"
+     ]
+    },
+    {
+     "id": "wyr-classic-d7c3c0a0",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Date someone with a great body / Date someone with a great mind",
+     "options": [
+      "Date someone with a great body",
+      "Date someone with a great mind"
+     ]
+    },
+    {
+     "id": "wyr-classic-8ee7471b",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "A partner who gets jealous / A partner who's never jealous",
+     "options": [
+      "A partner who gets jealous",
+      "A partner who's never jealous"
+     ]
+    },
+    {
+     "id": "wyr-classic-e9d00a40",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "One spicy text from your crush right now / A sweet good-morning text every day for a month",
+     "options": [
+      "One spicy text from your crush right now",
+      "A sweet good-morning text every day for a month"
+     ]
+    },
+    {
+     "id": "wyr-classic-f82596f4",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Wake up next to your celebrity crush / Wake up next to your first love",
+     "options": [
+      "Wake up next to your celebrity crush",
+      "Wake up next to your first love"
+     ]
+    },
+    {
+     "id": "wyr-classic-66b84be8",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Slow dance with someone you fancy / Have them sing you a love song",
+     "options": [
+      "Slow dance with someone you fancy",
+      "Have them sing you a love song"
+     ]
+    },
+    {
+     "id": "wyr-classic-ad7ec69e",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "One night together and never speak again / Talk every day but never get physical",
+     "options": [
+      "One night together and never speak again",
+      "Talk every day but never get physical"
+     ]
+    },
+    {
+     "id": "wyr-classic-15dc4d8c",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "A partner who's always in the mood / A partner who's rarely in the mood",
+     "options": [
+      "A partner who's always in the mood",
+      "A partner who's rarely in the mood"
+     ]
+    },
+    {
+     "id": "wyr-classic-53831074",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "One steamy night you'll never forget / A lifetime of nice but ordinary nights",
+     "options": [
+      "One steamy night you'll never forget",
+      "A lifetime of nice but ordinary nights"
+     ]
+    },
+    {
+     "id": "wyr-classic-e7acb8e0",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Date someone who loves PDA / Date someone who hates PDA",
+     "options": [
+      "Date someone who loves PDA",
+      "Date someone who hates PDA"
+     ]
     }
    ]
   },
@@ -10808,6 +17010,126 @@
       "Only hymns at service",
       "Only contemporary worship"
      ]
+    },
+    {
+     "id": "wyr-faith-2a1ff6d9",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Hear the Sermon on the Mount live / Be there at Pentecost",
+     "options": [
+      "Hear the Sermon on the Mount live",
+      "Be there at Pentecost"
+     ]
+    },
+    {
+     "id": "wyr-faith-029c45ec",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Interpret dreams like Joseph / Play the harp like David",
+     "options": [
+      "Interpret dreams like Joseph",
+      "Play the harp like David"
+     ]
+    },
+    {
+     "id": "wyr-faith-60b6f29c",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "March around Jericho / Help build the ark",
+     "options": [
+      "March around Jericho",
+      "Help build the ark"
+     ]
+    },
+    {
+     "id": "wyr-faith-d99fffa6",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Sing like Miriam / Pray like Hannah",
+     "options": [
+      "Sing like Miriam",
+      "Pray like Hannah"
+     ]
+    },
+    {
+     "id": "wyr-faith-6281e5ee",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Share a meal with Mary and Martha / Go fishing with Peter and Andrew",
+     "options": [
+      "Share a meal with Mary and Martha",
+      "Go fishing with Peter and Andrew"
+     ]
+    },
+    {
+     "id": "wyr-faith-2770b298",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Read the whole Bible in a year / Memorise the whole book of James",
+     "options": [
+      "Read the whole Bible in a year",
+      "Memorise the whole book of James"
+     ]
+    },
+    {
+     "id": "wyr-faith-943b7056",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Go to church camp / Go to a crusade",
+     "options": [
+      "Go to church camp",
+      "Go to a crusade"
+     ]
+    },
+    {
+     "id": "wyr-faith-48b917e6",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Be the church announcer / Be a church usher",
+     "options": [
+      "Be the church announcer",
+      "Be a church usher"
+     ]
+    },
+    {
+     "id": "wyr-faith-8d9e9a4e",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Have Esther's courage / Have Ruth's loyalty",
+     "options": [
+      "Have Esther's courage",
+      "Have Ruth's loyalty"
+     ]
+    },
+    {
+     "id": "wyr-faith-d784f29f",
+     "tier": "clean",
+     "groups": [
+      "church"
+     ],
+     "text": "Lead the Bible study / Lead the prayer meeting",
+     "options": [
+      "Lead the Bible study",
+      "Lead the prayer meeting"
+     ]
     }
    ]
   },
@@ -10937,6 +17259,126 @@
      "options": [
       "A desk by the window",
       "A desk by the kitchen"
+     ]
+    },
+    {
+     "id": "wyr-office-e24a2ce4",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "A great boss and average pay / An average boss and great pay",
+     "options": [
+      "A great boss and average pay",
+      "An average boss and great pay"
+     ]
+    },
+    {
+     "id": "wyr-office-202c82aa",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Unlimited leave / Finish at 2pm every day",
+     "options": [
+      "Unlimited leave",
+      "Finish at 2pm every day"
+     ]
+    },
+    {
+     "id": "wyr-office-02e2e60b",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Have your emails read out at the end-of-year party / Have your search history shown at the next meeting",
+     "options": [
+      "Have your emails read out at the end-of-year party",
+      "Have your search history shown at the next meeting"
+     ]
+    },
+    {
+     "id": "wyr-office-05cc8242",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Present with no slides / Present with 100 slides",
+     "options": [
+      "Present with no slides",
+      "Present with 100 slides"
+     ]
+    },
+    {
+     "id": "wyr-office-fc41c1d1",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "A standing desk / A massage chair",
+     "options": [
+      "A standing desk",
+      "A massage chair"
+     ]
+    },
+    {
+     "id": "wyr-office-64570b42",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Never commute again / Get a free car and driver",
+     "options": [
+      "Never commute again",
+      "Get a free car and driver"
+     ]
+    },
+    {
+     "id": "wyr-office-7f60f97a",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Work at a startup / Work at a big company",
+     "options": [
+      "Work at a startup",
+      "Work at a big company"
+     ]
+    },
+    {
+     "id": "wyr-office-4e7f7b09",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Camera on for every call / Never be allowed to mute",
+     "options": [
+      "Camera on for every call",
+      "Never be allowed to mute"
+     ]
+    },
+    {
+     "id": "wyr-office-86f0954d",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "Share a desk with the CEO / Share a desk with the intern",
+     "options": [
+      "Share a desk with the CEO",
+      "Share a desk with the intern"
+     ]
+    },
+    {
+     "id": "wyr-office-674262ba",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "A promotion with no raise / A raise with no promotion",
+     "options": [
+      "A promotion with no raise",
+      "A raise with no promotion"
      ]
     }
    ]

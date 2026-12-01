@@ -1,61 +1,208 @@
 [
-  { "id": "wyr-classic", "game": "would-you-rather", "title": "Classic", "groups": ["*"], "defaults": { "tier": "clean", "groups": ["*"] },
-    "cards": [
-      { "options": ["Be able to fly", "Be invisible"] },
-      { "options": ["Never use social media again", "Never watch another movie"] },
-      { "options": ["Always be 10 minutes late", "Always be 20 minutes early"] },
-      { "options": ["Live without music", "Live without TV"] },
-      { "options": ["Talk to animals", "Speak every human language"] },
-      { "options": ["Have free food for life", "Have free travel for life"] },
-      { "options": ["Be famous", "Be rich and unknown"] },
-      { "options": ["Only eat spicy food", "Only eat bland food"] },
-      { "options": ["Know when you'll die", "Know how you'll die"] },
-      { "options": ["Live in the city", "Live in the countryside"] },
-      { "options": ["Have a rewind button", "Have a pause button"] },
-      { "options": ["Never feel cold", "Never feel hot"] },
-      { "options": ["Read minds", "See the future"] },
-      { "options": ["Give up your phone for a month", "Give up sugar for a year"] },
-      { "options": ["Be the funniest person in the room", "Be the smartest person in the room"] },
-      { "options": ["Sing everything you say", "Dance everywhere you walk"] },
-      { "options": ["Have unlimited data", "Have unlimited electricity"] },
-      { "options": ["Relive the same day forever", "Skip a year of your life"] },
-      { "options": ["Have a personal chef", "Have a personal driver"] },
-      { "options": ["Be a famous singer", "Be a famous athlete"] },
-      { "options": ["Explore space", "Explore the deep ocean"] },
-      { "options": ["Never have to sleep", "Never have to eat"] },
-      { "options": ["Have a pet dragon", "Have a pet dinosaur"] },
-      { "options": ["Always have to whisper", "Always have to shout"] },
-      { "text": "", "options": ["Read your partner's messages", "Have them read yours"], "tier": "regular", "groups": ["friends", "campus"] },
-      { "options": ["Go on a blind date", "Let your friends pick your date"], "tier": "regular", "groups": ["friends", "campus"] },
-      { "options": ["Date someone with no sense of humour", "Date someone who never stops joking"], "tier": "regular", "groups": ["friends", "campus"] },
-      { "options": ["Have your browser history made public", "Have your messages made public"], "tier": "afterDark", "groups": ["friends", "campus"] },
-      { "options": ["Kiss on the first date", "Wait until the fifth date"], "tier": "afterDark", "groups": ["friends", "campus"] },
-      { "options": ["Date your best friend's ex", "Have your ex date your best friend"], "tier": "afterDark", "groups": ["friends", "campus"] }
-    ] },
-  { "id": "wyr-faith", "game": "would-you-rather", "title": "Faith", "groups": ["church"], "defaults": { "tier": "clean", "groups": ["church"] },
-    "cards": [
-      { "options": ["Walk on water with Peter", "See the Red Sea part with Moses"] },
-      { "options": ["Be in the boat with Noah", "Be in the lions' den with Daniel"] },
-      { "options": ["Lead worship every Sunday", "Preach once a month"] },
-      { "options": ["Memorise the whole book of Psalms", "Memorise the whole book of Proverbs"] },
-      { "options": ["Attend a 6am service", "Attend a 3-hour evening service"] },
-      { "options": ["Be at the feeding of the 5,000", "Be at the wedding in Cana"] },
-      { "options": ["Have Solomon's wisdom", "Have Samson's strength"] },
-      { "options": ["Sing in the choir", "Play in the band"] },
-      { "options": ["Go on a mission trip abroad", "Serve in your local community for a year"] },
-      { "options": ["Only hymns at service", "Only contemporary worship"] }
-    ] },
-  { "id": "wyr-office", "game": "would-you-rather", "title": "Work Life", "groups": ["office"], "defaults": { "tier": "clean", "groups": ["office"] },
-    "cards": [
-      { "options": ["Work from home forever", "Have the best office in town"] },
-      { "options": ["Four-day week with longer days", "Five-day week with short days"] },
-      { "options": ["Have no meetings ever", "Have no emails ever"] },
-      { "options": ["Double your salary", "Double your holidays"] },
-      { "options": ["Present to the CEO", "Present to the whole company"] },
-      { "options": ["Free lunch every day", "Free coffee forever"] },
-      { "options": ["Have a 5am start", "Have a 10pm finish"] },
-      { "options": ["Work with your best friend", "Work with your role model"] },
-      { "options": ["Be the boss", "Be the favourite colleague"] },
-      { "options": ["A desk by the window", "A desk by the kitchen"] }
-    ] }
+  {
+    "id": "wyr-classic",
+    "game": "would-you-rather",
+    "title": "Classic",
+    "groups": ["*"],
+    "defaults": {"tier": "clean", "groups": ["*"]},
+    "sections": [
+      {
+        "cards": [
+          {"options": ["Be able to fly", "Be invisible"]},
+          {"options": ["Never use social media again", "Never watch another movie"]},
+          {"options": ["Always be 10 minutes late", "Always be 20 minutes early"]},
+          {"options": ["Live without music", "Live without TV"]},
+          {"options": ["Talk to animals", "Speak every human language"]},
+          {"options": ["Have free food for life", "Have free travel for life"]},
+          {"options": ["Be famous", "Be rich and unknown"]},
+          {"options": ["Only eat spicy food", "Only eat bland food"]},
+          {"options": ["Know when you'll die", "Know how you'll die"]},
+          {"options": ["Live in the city", "Live in the countryside"]},
+          {"options": ["Have a rewind button", "Have a pause button"]},
+          {"options": ["Never feel cold", "Never feel hot"]},
+          {"options": ["Read minds", "See the future"]},
+          {"options": ["Give up your phone for a month", "Give up sugar for a year"]},
+          {"options": ["Be the funniest person in the room", "Be the smartest person in the room"]},
+          {"options": ["Sing everything you say", "Dance everywhere you walk"]},
+          {"options": ["Have unlimited data", "Have unlimited electricity"]},
+          {"options": ["Relive the same day forever", "Skip a year of your life"]},
+          {"options": ["Have a personal chef", "Have a personal driver"]},
+          {"options": ["Be a famous singer", "Be a famous athlete"]},
+          {"options": ["Explore space", "Explore the deep ocean"]},
+          {"options": ["Never have to sleep", "Never have to eat"]},
+          {"options": ["Have a pet dragon", "Have a pet dinosaur"]},
+          {"options": ["Always have to whisper", "Always have to shout"]},
+          {"text": "", "options": ["Read your partner's messages", "Have them read yours"], "tier": "regular", "groups": ["friends", "campus"]},
+          {"options": ["Go on a blind date", "Let your friends pick your date"], "tier": "regular", "groups": ["friends", "campus"]},
+          {"options": ["Date someone with no sense of humour", "Date someone who never stops joking"], "tier": "regular", "groups": ["friends", "campus"]},
+          {"options": ["Have your browser history made public", "Have your messages made public"], "tier": "afterDark", "groups": ["friends", "campus"]},
+          {"options": ["Kiss on the first date", "Wait until the fifth date"], "tier": "afterDark", "groups": ["friends", "campus"]},
+          {"options": ["Date your best friend's ex", "Have your ex date your best friend"], "tier": "afterDark", "groups": ["friends", "campus"]}
+        ]
+      },
+      {
+        "cards": [
+          {"options": ["Lose your phone for a week", "Lose your wallet for a day"]},
+          {"options": ["Say everything you're thinking", "Never speak again"]},
+          {"options": ["Be stuck in traffic for 2 hours", "Be stuck in a lift for 30 minutes"]},
+          {"options": ["Eat jollof rice every day", "Never eat jollof rice again"]},
+          {"options": ["Be the best dancer at every party", "Be the best singer at every party"]},
+          {"options": ["Have a house by the beach", "Have a house in the mountains"]},
+          {"options": ["Never get tired", "Never get bored"]},
+          {"options": ["Be able to teleport", "Be able to time travel"]},
+          {"options": ["Have no internet for a month", "Have no electricity for a week"]},
+          {"options": ["Win an Olympic gold", "Win a Grammy"]},
+          {"options": ["Live 100 years in the past", "Live 100 years in the future"]},
+          {"options": ["Have a photographic memory", "Learn any skill in a day"]},
+          {"options": ["Have every traffic light turn green for you", "Always find parking straight away"]},
+          {"options": ["Be a kid again for a year", "Skip straight to retirement for a year"]},
+          {"options": ["Only wear one colour forever", "Never wear the same outfit twice"]},
+          {"options": ["Have a talking dog", "Have a cat that does your chores"]},
+          {"options": ["Be stranded on an island alone", "Be stranded with someone annoying"]},
+          {"options": ["Speak every language", "Play every instrument"]},
+          {"options": ["Star in a horror movie", "Star in a romantic comedy"]},
+          {"options": ["Always win arguments", "Always know when someone is lying"]},
+          {"options": ["Have a personal assistant", "Have a personal trainer"]},
+          {"options": ["Breathe underwater", "See in the dark"]},
+          {"options": ["Never use your phone after 9pm", "Never use your phone before 9am"]},
+          {"options": ["Eat only rice for a month", "Eat only bread for a month"]},
+          {"options": ["Be famous on TikTok", "Be famous for a book you wrote"]},
+          {"options": ["Lose your sense of taste", "Lose your sense of smell"]},
+          {"options": ["Live in a treehouse", "Live on a houseboat"]},
+          {"options": ["Give a speech to 1,000 people", "Sing alone in front of 50"]},
+          {"options": ["Pause time whenever you want", "Rewind 10 seconds whenever you want"]},
+          {"options": ["Have subtitles showing what people really think", "Have everyone hear your thoughts once a day"]}
+        ]
+      },
+      {
+        "defaults": {"tier": "regular", "groups": ["friends", "campus"]},
+        "cards": [
+          {"options": ["Have your crush read your diary", "Have your parents read your chats"]},
+          {"options": ["Date someone who's always late", "Date someone who's always on their phone"]},
+          {"options": ["Be single for five years", "Be in a boring relationship for five years"]},
+          {"options": ["Date someone much funnier than you", "Date someone much smarter than you"]},
+          {"options": ["Know everything your ex says about you", "Never know"]},
+          {"options": ["Get a handwritten love letter", "Get a surprise weekend trip"]},
+          {"options": ["Have a first date at a fancy restaurant", "Have a first date at a street food spot"]},
+          {"options": ["Have your first date filmed for TV", "Have your friends watching from the next table"]},
+          {"options": ["Date someone your parents love", "Date someone your friends love"]},
+          {"options": ["Forget your partner's birthday", "Have them forget yours"]},
+          {"options": ["Have a partner who posts you all the time", "Have a partner who never posts you"]},
+          {"options": ["Fall in love at first sight", "Slowly fall for your best friend"]},
+          {"options": ["Have your crush see your old photos", "Have your crush hear your old voice notes"]},
+          {"options": ["Be ghosted", "Be dumped in public"]},
+          {"options": ["Always pay on dates", "Never be allowed to pay on dates"]}
+        ]
+      },
+      {
+        "defaults": {"tier": "afterDark", "groups": ["friends", "campus"]},
+        "cards": [
+          {"options": ["Kiss your crush in front of everyone", "Never kiss them at all"]},
+          {"options": ["A partner who's amazing in bed but boring", "A partner who's exciting but awkward in bed"]},
+          {"options": ["Have your partner read your fantasies", "Read theirs"]},
+          {"options": ["Make out in the rain", "Make out in a lift"]},
+          {"options": ["Only kiss with your eyes open", "Never kiss on the lips again"]},
+          {"options": ["One night with your celebrity crush", "A year-long relationship with someone average"]},
+          {"options": ["Get a sensual massage", "Give a sensual massage"]},
+          {"options": ["Spend a weekend locked in with your crush", "Spend a week on holiday with your ex"]},
+          {"options": ["Be caught sexting by your boss", "Be caught sexting by your parents"]},
+          {"options": ["Have your search history shown to this room", "Have your last 10 photos shown to this room"]},
+          {"options": ["Date a great kisser who can't cook", "Date a great cook who can't kiss"]},
+          {"options": ["Lights on", "Lights off"]},
+          {"options": ["Always make the first move", "Never make the first move"]},
+          {"options": ["Have a secret relationship", "Have a very public relationship"]},
+          {"options": ["Be with someone much more experienced", "Be with someone less experienced"]},
+          {"options": ["Have your partner whisper sweet things", "Have your partner talk a little dirty"]},
+          {"options": ["Kiss someone in this room", "Tell everyone your crush's name"]},
+          {"options": ["Have a holiday fling", "Have a long-distance love affair"]},
+          {"options": ["Skinny-dip at midnight", "Make out on a rooftop"]},
+          {"options": ["Wear the blindfold", "Hold the blindfold"]},
+          {"options": ["Relive your best kiss", "Erase your worst one"]},
+          {"options": ["Date someone with a great body", "Date someone with a great mind"]},
+          {"options": ["A partner who gets jealous", "A partner who's never jealous"]},
+          {"options": ["One spicy text from your crush right now", "A sweet good-morning text every day for a month"]},
+          {"options": ["Wake up next to your celebrity crush", "Wake up next to your first love"]},
+          {"options": ["Slow dance with someone you fancy", "Have them sing you a love song"]},
+          {"options": ["One night together and never speak again", "Talk every day but never get physical"]},
+          {"options": ["A partner who's always in the mood", "A partner who's rarely in the mood"]},
+          {"options": ["One steamy night you'll never forget", "A lifetime of nice but ordinary nights"]},
+          {"options": ["Date someone who loves PDA", "Date someone who hates PDA"]}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wyr-faith",
+    "game": "would-you-rather",
+    "title": "Faith",
+    "groups": ["church"],
+    "defaults": {"tier": "clean", "groups": ["church"]},
+    "sections": [
+      {
+        "cards": [
+          {"options": ["Walk on water with Peter", "See the Red Sea part with Moses"]},
+          {"options": ["Be in the boat with Noah", "Be in the lions' den with Daniel"]},
+          {"options": ["Lead worship every Sunday", "Preach once a month"]},
+          {"options": ["Memorise the whole book of Psalms", "Memorise the whole book of Proverbs"]},
+          {"options": ["Attend a 6am service", "Attend a 3-hour evening service"]},
+          {"options": ["Be at the feeding of the 5,000", "Be at the wedding in Cana"]},
+          {"options": ["Have Solomon's wisdom", "Have Samson's strength"]},
+          {"options": ["Sing in the choir", "Play in the band"]},
+          {"options": ["Go on a mission trip abroad", "Serve in your local community for a year"]},
+          {"options": ["Only hymns at service", "Only contemporary worship"]}
+        ]
+      },
+      {
+        "cards": [
+          {"options": ["Hear the Sermon on the Mount live", "Be there at Pentecost"]},
+          {"options": ["Interpret dreams like Joseph", "Play the harp like David"]},
+          {"options": ["March around Jericho", "Help build the ark"]},
+          {"options": ["Sing like Miriam", "Pray like Hannah"]},
+          {"options": ["Share a meal with Mary and Martha", "Go fishing with Peter and Andrew"]},
+          {"options": ["Read the whole Bible in a year", "Memorise the whole book of James"]},
+          {"options": ["Go to church camp", "Go to a crusade"]},
+          {"options": ["Be the church announcer", "Be a church usher"]},
+          {"options": ["Have Esther's courage", "Have Ruth's loyalty"]},
+          {"options": ["Lead the Bible study", "Lead the prayer meeting"]}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wyr-office",
+    "game": "would-you-rather",
+    "title": "Work Life",
+    "groups": ["office"],
+    "defaults": {"tier": "clean", "groups": ["office"]},
+    "sections": [
+      {
+        "cards": [
+          {"options": ["Work from home forever", "Have the best office in town"]},
+          {"options": ["Four-day week with longer days", "Five-day week with short days"]},
+          {"options": ["Have no meetings ever", "Have no emails ever"]},
+          {"options": ["Double your salary", "Double your holidays"]},
+          {"options": ["Present to the CEO", "Present to the whole company"]},
+          {"options": ["Free lunch every day", "Free coffee forever"]},
+          {"options": ["Have a 5am start", "Have a 10pm finish"]},
+          {"options": ["Work with your best friend", "Work with your role model"]},
+          {"options": ["Be the boss", "Be the favourite colleague"]},
+          {"options": ["A desk by the window", "A desk by the kitchen"]}
+        ]
+      },
+      {
+        "cards": [
+          {"options": ["A great boss and average pay", "An average boss and great pay"]},
+          {"options": ["Unlimited leave", "Finish at 2pm every day"]},
+          {"options": ["Have your emails read out at the end-of-year party", "Have your search history shown at the next meeting"]},
+          {"options": ["Present with no slides", "Present with 100 slides"]},
+          {"options": ["A standing desk", "A massage chair"]},
+          {"options": ["Never commute again", "Get a free car and driver"]},
+          {"options": ["Work at a startup", "Work at a big company"]},
+          {"options": ["Camera on for every call", "Never be allowed to mute"]},
+          {"options": ["Share a desk with the CEO", "Share a desk with the intern"]},
+          {"options": ["A promotion with no raise", "A raise with no promotion"]}
+        ]
+      }
+    ]
+  }
 ]

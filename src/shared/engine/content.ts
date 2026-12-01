@@ -61,10 +61,26 @@ export function gameName(game: GameInfo, group: GroupType): string {
   return game.groupNames?.[group] ?? game.name;
 }
 
+/** A pile needs at least this many Regular/After Dark cards before After Dark drops its Clean ones. */
+export const SPICY_MIN = 15;
+
+/**
+ * After Dark groups want spicy cards, not Clean ones diluting them. In an
+ * After Dark session, each pile (cards of one `kind` in one deck) drops its
+ * Clean cards when it has at least SPICY_MIN spicier ones. Smaller piles, and
+ * Clean-only decks like Charades, keep everything. Order is preserved.
+ */
+export function focusTier(cards: readonly Card[], session: Session): Card[] {
+  if (effectiveTier(session) !== 'afterDark') return [...cards];
+  const spicy = new Map<string, number>();
+  for (const c of cards) if (c.tier !== 'clean') spicy.set(c.kind ?? '', (spicy.get(c.kind ?? '') ?? 0) + 1);
+  return cards.filter((c) => c.tier !== 'clean' || (spicy.get(c.kind ?? '') ?? 0) < SPICY_MIN);
+}
+
 /** Decks for a game that this session may use, with cards already filtered. Empty decks are dropped. */
 export function decksFor(decks: readonly Deck[], gameId: string, session: Session): Deck[] {
   return decks
     .filter((d) => d.game === gameId && deckAllowed(d, session))
-    .map((d) => ({ ...d, cards: filterCards(d.cards, session) }))
+    .map((d) => ({ ...d, cards: focusTier(filterCards(d.cards, session), session) }))
     .filter((d) => d.cards.length > 0);
 }

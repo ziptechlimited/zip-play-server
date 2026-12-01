@@ -1,0 +1,499 @@
+{
+ "name": "content-after-dark-focus",
+ "engine": "decksFor",
+ "init": {
+  "gameId": "truth-or-dare",
+  "decks": [
+   {
+    "id": "spicy",
+    "game": "truth-or-dare",
+    "title": "Spicy",
+    "groups": [
+     "friends",
+     "campus"
+    ],
+    "cards": [
+     {
+      "id": "ct1",
+      "text": "ct1",
+      "kind": "truth",
+      "tier": "clean",
+      "groups": [
+       "*"
+      ]
+     },
+     {
+      "id": "ct2",
+      "text": "ct2",
+      "kind": "truth",
+      "tier": "clean",
+      "groups": [
+       "*"
+      ]
+     },
+     {
+      "id": "ct3",
+      "text": "ct3",
+      "kind": "truth",
+      "tier": "clean",
+      "groups": [
+       "*"
+      ]
+     },
+     {
+      "id": "ct4",
+      "text": "ct4",
+      "kind": "truth",
+      "tier": "clean",
+      "groups": [
+       "*"
+      ]
+     },
+     {
+      "id": "rt1",
+      "text": "rt1",
+      "kind": "truth",
+      "tier": "regular",
+      "groups": [
+       "*"
+      ]
+     },
+     {
+      "id": "rt2",
+      "text": "rt2",
+      "kind": "truth",
+      "tier": "regular",
+      "groups": [
+       "*"
+      ]
+     },
+     {
+      "id": "rt3",
+      "text": "rt3",
+      "kind": "truth",
+      "tier": "regular",
+      "groups": [
+       "*"
+      ]
+     },
+     {
+      "id": "rt4",
+      "text": "rt4",
+      "kind": "truth",
+      "tier": "regular",
+      "groups": [
+       "*"
+      ]
+     },
+     {
+      "id": "rt5",
+      "text": "rt5",
+      "kind": "truth",
+      "tier": "regular",
+      "groups": [
+       "*"
+      ]
+     },
+     {
+      "id": "rt6",
+      "text": "rt6",
+      "kind": "truth",
+      "tier": "regular",
+      "groups": [
+       "*"
+      ]
+     },
+     {
+      "id": "at1",
+      "text": "at1",
+      "kind": "truth",
+      "tier": "afterDark",
+      "groups": [
+       "friends"
+      ]
+     },
+     {
+      "id": "at2",
+      "text": "at2",
+      "kind": "truth",
+      "tier": "afterDark",
+      "groups": [
+       "friends"
+      ]
+     },
+     {
+      "id": "at3",
+      "text": "at3",
+      "kind": "truth",
+      "tier": "afterDark",
+      "groups": [
+       "friends"
+      ]
+     },
+     {
+      "id": "at4",
+      "text": "at4",
+      "kind": "truth",
+      "tier": "afterDark",
+      "groups": [
+       "friends"
+      ]
+     },
+     {
+      "id": "at5",
+      "text": "at5",
+      "kind": "truth",
+      "tier": "afterDark",
+      "groups": [
+       "friends"
+      ]
+     },
+     {
+      "id": "at6",
+      "text": "at6",
+      "kind": "truth",
+      "tier": "afterDark",
+      "groups": [
+       "friends"
+      ]
+     },
+     {
+      "id": "at7",
+      "text": "at7",
+      "kind": "truth",
+      "tier": "afterDark",
+      "groups": [
+       "friends"
+      ]
+     },
+     {
+      "id": "at8",
+      "text": "at8",
+      "kind": "truth",
+      "tier": "afterDark",
+      "groups": [
+       "friends"
+      ]
+     },
+     {
+      "id": "at9",
+      "text": "at9",
+      "kind": "truth",
+      "tier": "afterDark",
+      "groups": [
+       "friends"
+      ]
+     },
+     {
+      "id": "cd1",
+      "text": "cd1",
+      "kind": "dare",
+      "tier": "clean",
+      "groups": [
+       "*"
+      ]
+     },
+     {
+      "id": "cd2",
+      "text": "cd2",
+      "kind": "dare",
+      "tier": "clean",
+      "groups": [
+       "*"
+      ]
+     },
+     {
+      "id": "cd3",
+      "text": "cd3",
+      "kind": "dare",
+      "tier": "clean",
+      "groups": [
+       "*"
+      ]
+     },
+     {
+      "id": "ad1",
+      "text": "ad1",
+      "kind": "dare",
+      "tier": "afterDark",
+      "groups": [
+       "*"
+      ]
+     },
+     {
+      "id": "ad2",
+      "text": "ad2",
+      "kind": "dare",
+      "tier": "afterDark",
+      "groups": [
+       "*"
+      ]
+     },
+     {
+      "id": "ad3",
+      "text": "ad3",
+      "kind": "dare",
+      "tier": "afterDark",
+      "groups": [
+       "*"
+      ]
+     },
+     {
+      "id": "ad4",
+      "text": "ad4",
+      "kind": "dare",
+      "tier": "afterDark",
+      "groups": [
+       "*"
+      ]
+     },
+     {
+      "id": "ad5",
+      "text": "ad5",
+      "kind": "dare",
+      "tier": "afterDark",
+      "groups": [
+       "*"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "clean-only",
+    "game": "truth-or-dare",
+    "title": "Clean",
+    "groups": [
+     "*"
+    ],
+    "cards": [
+     {
+      "id": "c1",
+      "text": "c1",
+      "tier": "clean",
+      "groups": [
+       "*"
+      ]
+     },
+     {
+      "id": "c2",
+      "text": "c2",
+      "tier": "clean",
+      "groups": [
+       "*"
+      ]
+     },
+     {
+      "id": "c3",
+      "text": "c3",
+      "tier": "clean",
+      "groups": [
+       "*"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "office",
+    "game": "truth-or-dare",
+    "title": "Office",
+    "groups": [
+     "office"
+    ],
+    "cards": [
+     {
+      "id": "o1",
+      "text": "o1",
+      "tier": "clean",
+      "groups": [
+       "office"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "other-game",
+    "game": "hot-seat",
+    "title": "Other",
+    "groups": [
+     "*"
+    ],
+    "cards": [
+     {
+      "id": "h1",
+      "text": "h1",
+      "tier": "clean",
+      "groups": [
+       "*"
+      ]
+     }
+    ]
+   }
+  ],
+  "sessions": [
+   {
+    "group": "friends",
+    "tier": "afterDark",
+    "isPublic": false
+   },
+   {
+    "group": "campus",
+    "tier": "afterDark",
+    "isPublic": false
+   },
+   {
+    "group": "friends",
+    "tier": "afterDark",
+    "isPublic": true
+   },
+   {
+    "group": "friends",
+    "tier": "regular",
+    "isPublic": false
+   },
+   {
+    "group": "office",
+    "tier": "afterDark",
+    "isPublic": false
+   }
+  ]
+ },
+ "expect": [
+  [
+   {
+    "id": "spicy",
+    "cards": [
+     "rt1",
+     "rt2",
+     "rt3",
+     "rt4",
+     "rt5",
+     "rt6",
+     "at1",
+     "at2",
+     "at3",
+     "at4",
+     "at5",
+     "at6",
+     "at7",
+     "at8",
+     "at9",
+     "cd1",
+     "cd2",
+     "cd3",
+     "ad1",
+     "ad2",
+     "ad3",
+     "ad4",
+     "ad5"
+    ]
+   },
+   {
+    "id": "clean-only",
+    "cards": [
+     "c1",
+     "c2",
+     "c3"
+    ]
+   }
+  ],
+  [
+   {
+    "id": "spicy",
+    "cards": [
+     "ct1",
+     "ct2",
+     "ct3",
+     "ct4",
+     "rt1",
+     "rt2",
+     "rt3",
+     "rt4",
+     "rt5",
+     "rt6",
+     "cd1",
+     "cd2",
+     "cd3",
+     "ad1",
+     "ad2",
+     "ad3",
+     "ad4",
+     "ad5"
+    ]
+   },
+   {
+    "id": "clean-only",
+    "cards": [
+     "c1",
+     "c2",
+     "c3"
+    ]
+   }
+  ],
+  [
+   {
+    "id": "spicy",
+    "cards": [
+     "ct1",
+     "ct2",
+     "ct3",
+     "ct4",
+     "cd1",
+     "cd2",
+     "cd3"
+    ]
+   },
+   {
+    "id": "clean-only",
+    "cards": [
+     "c1",
+     "c2",
+     "c3"
+    ]
+   }
+  ],
+  [
+   {
+    "id": "spicy",
+    "cards": [
+     "ct1",
+     "ct2",
+     "ct3",
+     "ct4",
+     "rt1",
+     "rt2",
+     "rt3",
+     "rt4",
+     "rt5",
+     "rt6",
+     "cd1",
+     "cd2",
+     "cd3"
+    ]
+   },
+   {
+    "id": "clean-only",
+    "cards": [
+     "c1",
+     "c2",
+     "c3"
+    ]
+   }
+  ],
+  [
+   {
+    "id": "clean-only",
+    "cards": [
+     "c1",
+     "c2",
+     "c3"
+    ]
+   },
+   {
+    "id": "office",
+    "cards": [
+     "o1"
+    ]
+   }
+  ]
+ ]
+}

@@ -250,6 +250,32 @@ const scenarios: Fixture[] = [
     ],
   },
   {
+    // After Dark drops Clean cards only from piles with SPICY_MIN (15)+ spicier cards.
+    name: 'content-after-dark-focus', engine: 'decksFor',
+    init: {
+      gameId: 'truth-or-dare',
+      decks: [
+        { id: 'spicy', game: 'truth-or-dare', title: 'Spicy', groups: ['friends', 'campus'], cards: [
+          ...ids('ct', 4).map((id) => ({ id, text: id, kind: 'truth', tier: 'clean', groups: ['*'] })),
+          ...ids('rt', 6).map((id) => ({ id, text: id, kind: 'truth', tier: 'regular', groups: ['*'] })),
+          ...ids('at', 9).map((id) => ({ id, text: id, kind: 'truth', tier: 'afterDark', groups: ['friends'] })),
+          ...ids('cd', 3).map((id) => ({ id, text: id, kind: 'dare', tier: 'clean', groups: ['*'] })),
+          ...ids('ad', 5).map((id) => ({ id, text: id, kind: 'dare', tier: 'afterDark', groups: ['*'] })),
+        ] },
+        { id: 'clean-only', game: 'truth-or-dare', title: 'Clean', groups: ['*'], cards: ids('c', 3).map((id) => ({ id, text: id, tier: 'clean', groups: ['*'] })) },
+        { id: 'office', game: 'truth-or-dare', title: 'Office', groups: ['office'], cards: [{ id: 'o1', text: 'o1', tier: 'clean', groups: ['office'] }] },
+        { id: 'other-game', game: 'hot-seat', title: 'Other', groups: ['*'], cards: [{ id: 'h1', text: 'h1', tier: 'clean', groups: ['*'] }] },
+      ],
+      sessions: [
+        { group: 'friends', tier: 'afterDark', isPublic: false },
+        { group: 'campus', tier: 'afterDark', isPublic: false },
+        { group: 'friends', tier: 'afterDark', isPublic: true },
+        { group: 'friends', tier: 'regular', isPublic: false },
+        { group: 'office', tier: 'afterDark', isPublic: false },
+      ],
+    },
+  },
+  {
     name: 'mask-profanity', engine: 'mask',
     init: { texts: ['What the fuck', 'sh1t happens', 'Shiiiit!', 'You are an ASS', 'classic glass assessment', 'grape juice',
       'Sussex', 'cocktail hour', 'Dickens', 'b!tch please', 'Scunthorpe', 'shiitake', 'sexy dance', 'nude beach', 'F*ck',
