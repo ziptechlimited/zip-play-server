@@ -1,30 +1,535 @@
 [
-  { "id": "imposter-classic", "game": "imposter", "title": "Classic", "groups": ["*"], "defaults": { "tier": "clean", "groups": ["*"] },
+  {
+    "id": "imposter-classic",
+    "game": "imposter",
+    "title": "Classic",
+    "groups": ["*"],
+    "defaults": {"tier": "clean", "groups": ["*"]},
     "sections": [
-      { "defaults": { "kind": "Food" }, "cards": ["Pizza", "Rice", "Ice cream", "Burger", "Pancakes", "Chocolate", "Popcorn", "Sushi", "Spaghetti", "Fried chicken", "Salad", "Mango"] },
-      { "defaults": { "kind": "Places" }, "cards": ["Beach", "Airport", "Hospital", "Library", "Cinema", "Market", "Gym", "Zoo", "Church", "Stadium", "Bank", "Hotel"] },
-      { "defaults": { "kind": "Animals" }, "cards": ["Lion", "Elephant", "Snake", "Penguin", "Giraffe", "Dog", "Cat", "Shark", "Monkey", "Eagle", "Tortoise", "Goat"] },
-      { "defaults": { "kind": "Jobs" }, "cards": ["Doctor", "Teacher", "Pilot", "Chef", "Farmer", "Lawyer", "Barber", "Footballer", "Musician", "Police officer", "Tailor", "Nurse"] },
-      { "defaults": { "kind": "Things at home" }, "cards": ["Fridge", "Television", "Pillow", "Mirror", "Fan", "Toothbrush", "Sofa", "Broom", "Kettle", "Remote control", "Curtain", "Bucket"] },
-      { "defaults": { "kind": "Sports" }, "cards": ["Football", "Basketball", "Tennis", "Swimming", "Boxing", "Athletics", "Volleyball", "Table tennis", "Golf", "Cycling"] },
-      { "defaults": { "kind": "Transport" }, "cards": ["Bus", "Motorbike", "Train", "Bicycle", "Helicopter", "Canoe", "Taxi", "Airplane", "Ship", "Tricycle"] },
-      { "defaults": { "kind": "Events" }, "cards": ["Wedding", "Birthday party", "Graduation", "Funeral", "Job interview", "Concert", "Christmas", "New Year's Eve", "Baby shower", "Road trip"] }
-    ] },
-  { "id": "imposter-bible", "game": "imposter", "title": "Bible", "groups": ["church"], "defaults": { "tier": "clean", "groups": ["church"] },
+      {
+        "defaults": {"kind": "Food"},
+        "cards": [
+          "Pizza",
+          "Rice",
+          "Ice cream",
+          "Burger",
+          "Pancakes",
+          "Chocolate",
+          "Popcorn",
+          "Sushi",
+          "Spaghetti",
+          "Fried chicken",
+          "Salad",
+          "Mango"
+        ]
+      },
+      {
+        "defaults": {"kind": "Places"},
+        "cards": [
+          "Beach",
+          "Airport",
+          "Hospital",
+          "Library",
+          "Cinema",
+          "Market",
+          "Gym",
+          "Zoo",
+          "Church",
+          "Stadium",
+          "Bank",
+          "Hotel"
+        ]
+      },
+      {
+        "defaults": {"kind": "Animals"},
+        "cards": [
+          "Lion",
+          "Elephant",
+          "Snake",
+          "Penguin",
+          "Giraffe",
+          "Dog",
+          "Cat",
+          "Shark",
+          "Monkey",
+          "Eagle",
+          "Tortoise",
+          "Goat"
+        ]
+      },
+      {
+        "defaults": {"kind": "Jobs"},
+        "cards": [
+          "Doctor",
+          "Teacher",
+          "Pilot",
+          "Chef",
+          "Farmer",
+          "Lawyer",
+          "Barber",
+          "Footballer",
+          "Musician",
+          "Police officer",
+          "Tailor",
+          "Nurse"
+        ]
+      },
+      {
+        "defaults": {"kind": "Things at home"},
+        "cards": [
+          "Fridge",
+          "Television",
+          "Pillow",
+          "Mirror",
+          "Fan",
+          "Toothbrush",
+          "Sofa",
+          "Broom",
+          "Kettle",
+          "Remote control",
+          "Curtain",
+          "Bucket"
+        ]
+      },
+      {
+        "defaults": {"kind": "Sports"},
+        "cards": [
+          "Football",
+          "Basketball",
+          "Tennis",
+          "Swimming",
+          "Boxing",
+          "Athletics",
+          "Volleyball",
+          "Table tennis",
+          "Golf",
+          "Cycling"
+        ]
+      },
+      {
+        "defaults": {"kind": "Transport"},
+        "cards": [
+          "Bus",
+          "Motorbike",
+          "Train",
+          "Bicycle",
+          "Helicopter",
+          "Canoe",
+          "Taxi",
+          "Airplane",
+          "Ship",
+          "Tricycle"
+        ]
+      },
+      {
+        "defaults": {"kind": "Events"},
+        "cards": [
+          "Wedding",
+          "Birthday party",
+          "Graduation",
+          "Funeral",
+          "Job interview",
+          "Concert",
+          "Christmas",
+          "New Year's Eve",
+          "Baby shower",
+          "Road trip"
+        ]
+      },
+      {
+        "defaults": {"kind": "Food"},
+        "cards": [
+          "Jollof rice",
+          "Suya",
+          "Pounded yam",
+          "Egusi soup",
+          "Moi moi",
+          "Akara",
+          "Fried plantain",
+          "Shawarma"
+        ]
+      },
+      {
+        "defaults": {"kind": "Places"},
+        "cards": [
+          "Prison",
+          "Museum",
+          "Farm",
+          "Police station",
+          "Petrol station",
+          "Restaurant",
+          "Supermarket",
+          "Park"
+        ]
+      },
+      {
+        "defaults": {"kind": "Animals"},
+        "cards": [
+          "Crocodile",
+          "Horse",
+          "Chicken",
+          "Bat",
+          "Owl",
+          "Rabbit",
+          "Camel",
+          "Parrot"
+        ]
+      },
+      {
+        "defaults": {"kind": "Jobs"},
+        "cards": [
+          "Mechanic",
+          "Pastor",
+          "Dentist",
+          "Soldier",
+          "Engineer",
+          "Hairdresser",
+          "Journalist",
+          "Taxi driver"
+        ]
+      },
+      {
+        "defaults": {"kind": "Things at home"},
+        "cards": [
+          "Bed",
+          "Generator",
+          "Microwave",
+          "Wardrobe",
+          "Toilet",
+          "Iron",
+          "Rug",
+          "Ceiling fan"
+        ]
+      },
+      {
+        "defaults": {"kind": "Sports"},
+        "cards": [
+          "Rugby",
+          "Wrestling",
+          "Badminton",
+          "Skipping",
+          "Chess",
+          "Ludo",
+          "Ayo",
+          "Darts"
+        ]
+      },
+      {
+        "defaults": {"kind": "Transport"},
+        "cards": [
+          "Keke",
+          "Danfo",
+          "Lorry",
+          "Wheelbarrow",
+          "Hot air balloon",
+          "Rocket",
+          "Ferry",
+          "Skateboard"
+        ]
+      },
+      {
+        "defaults": {"kind": "Events"},
+        "cards": [
+          "Naming ceremony",
+          "Owambe",
+          "Exam day",
+          "Church harvest",
+          "Christmas party",
+          "First day at school",
+          "Housewarming",
+          "Sports day"
+        ]
+      },
+      {
+        "defaults": {"kind": "Countries"},
+        "cards": [
+          "Nigeria",
+          "Ghana",
+          "Kenya",
+          "Egypt",
+          "South Africa",
+          "France",
+          "Brazil",
+          "Japan",
+          "USA",
+          "China",
+          "UK",
+          "India"
+        ]
+      },
+      {
+        "defaults": {"kind": "Music"},
+        "cards": [
+          "Afrobeats",
+          "Gospel",
+          "Hip-hop",
+          "Highlife",
+          "Fuji",
+          "Amapiano",
+          "Reggae",
+          "Jazz",
+          "Karaoke",
+          "Choir",
+          "DJ",
+          "Talking drum"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "imposter-bible",
+    "game": "imposter",
+    "title": "Bible",
+    "groups": ["church"],
+    "defaults": {"tier": "clean", "groups": ["church"]},
     "sections": [
-      { "defaults": { "kind": "Bible characters" }, "cards": ["Moses", "David", "Noah", "Esther", "Peter", "Paul", "Ruth", "Daniel", "Samson", "Mary", "Abraham", "Jonah", "Elijah", "Joseph"] },
-      { "defaults": { "kind": "Bible stories" }, "cards": ["The Flood", "Red Sea crossing", "Lions' den", "Feeding the 5,000", "The Last Supper", "Walls of Jericho", "Prodigal Son", "Good Samaritan", "Tower of Babel", "Burning bush"] },
-      { "defaults": { "kind": "Church life" }, "cards": ["Choir", "Offering", "Sunday school", "Baptism", "Altar call", "Bible study", "Youth camp", "Ushers", "Prayer meeting", "Harvest"] }
-    ] },
-  { "id": "imposter-office", "game": "imposter", "title": "Office", "groups": ["office"], "defaults": { "tier": "clean", "groups": ["office"] },
+      {
+        "defaults": {"kind": "Bible characters"},
+        "cards": [
+          "Moses",
+          "David",
+          "Noah",
+          "Esther",
+          "Peter",
+          "Paul",
+          "Ruth",
+          "Daniel",
+          "Samson",
+          "Mary",
+          "Abraham",
+          "Jonah",
+          "Elijah",
+          "Joseph"
+        ]
+      },
+      {
+        "defaults": {"kind": "Bible stories"},
+        "cards": [
+          "The Flood",
+          "Red Sea crossing",
+          "Lions' den",
+          "Feeding the 5,000",
+          "The Last Supper",
+          "Walls of Jericho",
+          "Prodigal Son",
+          "Good Samaritan",
+          "Tower of Babel",
+          "Burning bush"
+        ]
+      },
+      {
+        "defaults": {"kind": "Church life"},
+        "cards": [
+          "Choir",
+          "Offering",
+          "Sunday school",
+          "Baptism",
+          "Altar call",
+          "Bible study",
+          "Youth camp",
+          "Ushers",
+          "Prayer meeting",
+          "Harvest"
+        ]
+      },
+      {
+        "defaults": {"kind": "Bible characters"},
+        "cards": [
+          "Solomon",
+          "Joshua",
+          "Gideon",
+          "Deborah",
+          "Lazarus",
+          "Zacchaeus"
+        ]
+      },
+      {
+        "defaults": {"kind": "Bible stories"},
+        "cards": [
+          "Jonah and the fish",
+          "Fiery furnace",
+          "Walking on water",
+          "Water into wine",
+          "David and Goliath",
+          "Joseph's coat"
+        ]
+      },
+      {
+        "defaults": {"kind": "Church life"},
+        "cards": [
+          "Hymn book",
+          "Pulpit",
+          "Tithe",
+          "Vigil",
+          "Communion",
+          "Choir robe"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "imposter-office",
+    "game": "imposter",
+    "title": "Office",
+    "groups": ["office"],
+    "defaults": {"tier": "clean", "groups": ["office"]},
     "sections": [
-      { "defaults": { "kind": "At the office" }, "cards": ["Printer", "Stapler", "Coffee machine", "Meeting room", "Whiteboard", "Lift", "Reception", "Water dispenser", "Name badge", "Swivel chair"] },
-      { "defaults": { "kind": "Work life" }, "cards": ["Deadline", "Payday", "Team building", "Appraisal", "Promotion", "Overtime", "Annual leave", "Video call", "Monday morning", "End-of-year party"] }
-    ] },
-  { "id": "imposter-campus", "game": "imposter", "title": "Campus", "groups": ["campus", "friends"], "defaults": { "tier": "clean", "groups": ["campus", "friends"] },
+      {
+        "defaults": {"kind": "At the office"},
+        "cards": [
+          "Printer",
+          "Stapler",
+          "Coffee machine",
+          "Meeting room",
+          "Whiteboard",
+          "Lift",
+          "Reception",
+          "Water dispenser",
+          "Name badge",
+          "Swivel chair"
+        ]
+      },
+      {
+        "defaults": {"kind": "Work life"},
+        "cards": [
+          "Deadline",
+          "Payday",
+          "Team building",
+          "Appraisal",
+          "Promotion",
+          "Overtime",
+          "Annual leave",
+          "Video call",
+          "Monday morning",
+          "End-of-year party"
+        ]
+      },
+      {
+        "defaults": {"kind": "At the office"},
+        "cards": [
+          "Laptop",
+          "Projector",
+          "Filing cabinet",
+          "Photocopier",
+          "Desk phone",
+          "Notice board",
+          "Security post",
+          "Canteen"
+        ]
+      },
+      {
+        "defaults": {"kind": "Work life"},
+        "cards": [
+          "Resignation",
+          "Interview",
+          "Commute",
+          "Lunch break",
+          "Bonus",
+          "Conference",
+          "Training",
+          "Performance review"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "imposter-campus",
+    "game": "imposter",
+    "title": "Campus",
+    "groups": ["campus", "friends"],
+    "defaults": {"tier": "clean", "groups": ["campus", "friends"]},
     "sections": [
-      { "defaults": { "kind": "Campus life" }, "cards": ["Lecture hall", "Hostel", "Exam", "Library", "Cafeteria", "Group project", "Matriculation", "Convocation", "Lecturer", "Handout", "Night class", "Student union"] },
-      { "defaults": { "kind": "Social media" }, "cards": ["Instagram", "TikTok", "WhatsApp", "X (Twitter)", "Snapchat", "YouTube", "Selfie", "Hashtag", "Livestream", "Voice note"] },
-      { "defaults": { "kind": "Night out", "tier": "regular" }, "cards": ["Club", "Karaoke", "House party", "Bonfire", "Late-night food run", "DJ"] }
-    ] }
+      {
+        "defaults": {"kind": "Campus life"},
+        "cards": [
+          "Lecture hall",
+          "Hostel",
+          "Exam",
+          "Library",
+          "Cafeteria",
+          "Group project",
+          "Matriculation",
+          "Convocation",
+          "Lecturer",
+          "Handout",
+          "Night class",
+          "Student union"
+        ]
+      },
+      {
+        "defaults": {"kind": "Social media"},
+        "cards": [
+          "Instagram",
+          "TikTok",
+          "WhatsApp",
+          "X (Twitter)",
+          "Snapchat",
+          "YouTube",
+          "Selfie",
+          "Hashtag",
+          "Livestream",
+          "Voice note"
+        ]
+      },
+      {
+        "defaults": {"kind": "Night out", "tier": "regular"},
+        "cards": [
+          "Club",
+          "Karaoke",
+          "House party",
+          "Bonfire",
+          "Late-night food run",
+          "DJ"
+        ]
+      },
+      {
+        "defaults": {"kind": "Campus life"},
+        "cards": [
+          "Shuttle bus",
+          "Lab coat",
+          "Course registration",
+          "Carry-over",
+          "Departmental dinner",
+          "Project defence"
+        ]
+      },
+      {
+        "defaults": {"kind": "Social media"},
+        "cards": [
+          "Facebook",
+          "LinkedIn",
+          "Reels",
+          "Meme",
+          "Viral video",
+          "Influencer"
+        ]
+      },
+      {
+        "defaults": {"kind": "Night out", "tier": "regular"},
+        "cards": [
+          "Beach party",
+          "Pool party",
+          "Afterparty",
+          "Club bouncer",
+          "VIP table",
+          "Silent disco"
+        ]
+      },
+      {
+        "defaults": {"kind": "After Dark", "tier": "afterDark", "groups": ["friends", "campus"]},
+        "cards": [
+          "Lingerie",
+          "Hickey",
+          "Skinny-dipping",
+          "Lap dance",
+          "Massage oil",
+          "Hot tub",
+          "Love bite",
+          "Booty call",
+          "Strip club",
+          "Honeymoon suite"
+        ]
+      }
+    ]
+  }
 ]

@@ -1,30 +1,200 @@
 [
-  { "id": "five-classic", "game": "five-second", "title": "Classic", "groups": ["*"], "defaults": { "tier": "clean", "groups": ["*"] },
-    "cards": [
-      "Name 3 fruits", "Name 3 countries in Africa", "Name 3 things in a kitchen", "Name 3 football clubs", "Name 3 colours of the rainbow",
-      "Name 3 things that are cold", "Name 3 musical instruments", "Name 3 car brands", "Name 3 things you take on holiday",
-      "Name 3 animals that live in water", "Name 3 superheroes", "Name 3 types of shoes", "Name 3 things that fly",
-      "Name 3 board games", "Name 3 capital cities", "Name 3 breakfast foods", "Name 3 things in a bathroom", "Name 3 jobs that wear uniforms",
-      "Name 3 social media apps", "Name 3 vegetables", "Name 3 things that are round", "Name 3 famous singers", "Name 3 cartoon characters",
-      "Name 3 things you plug in", "Name 3 sports played with a ball", "Name 3 desserts", "Name 3 things you find at a wedding",
-      "Name 3 planets", "Name 3 things that are yellow", "Name 3 languages", "Name 3 birds", "Name 3 things in a classroom",
-      { "text": "Name 3 pickup lines", "tier": "regular", "groups": ["friends", "campus"] },
-      { "text": "Name 3 excuses for being late", "tier": "regular", "groups": ["*"] },
-      { "text": "Name 3 reasons to break up with someone", "tier": "regular", "groups": ["friends", "campus"] },
-      { "text": "Name 3 things you'd never say on a first date", "tier": "afterDark", "groups": ["friends", "campus"] },
-      { "text": "Name 3 things you'd never post on your status", "tier": "afterDark", "groups": ["friends", "campus"] }
-    ] },
-  { "id": "five-bible", "game": "five-second", "title": "Bible", "groups": ["church"], "defaults": { "tier": "clean", "groups": ["church"] },
-    "cards": [
-      "Name 3 books of the Bible", "Name 3 of the twelve disciples", "Name 3 animals in Noah's ark", "Name 3 kings in the Bible",
-      "Name 3 women in the Bible", "Name 3 miracles of Jesus", "Name 3 of the Ten Commandments", "Name 3 parables",
-      "Name 3 prophets", "Name 3 fruits of the Spirit", "Name 3 places in the Bible", "Name 3 hymns", "Name 3 plagues of Egypt",
-      "Name 3 sons of Jacob", "Name 3 books written by Paul"
-    ] },
-  { "id": "five-office", "game": "five-second", "title": "Office", "groups": ["office"], "defaults": { "tier": "clean", "groups": ["office"] },
-    "cards": [
-      "Name 3 things on your desk", "Name 3 job titles", "Name 3 apps used at work", "Name 3 excuses for missing a meeting",
-      "Name 3 office snacks", "Name 3 things you do on a call while muted", "Name 3 famous companies", "Name 3 things in a meeting room",
-      "Name 3 words that mean 'busy'", "Name 3 public holidays"
-    ] }
+  {
+    "id": "five-classic",
+    "game": "five-second",
+    "title": "Classic",
+    "groups": ["*"],
+    "defaults": {"tier": "clean", "groups": ["*"]},
+    "sections": [
+      {
+        "cards": [
+          "Name 3 fruits",
+          "Name 3 countries in Africa",
+          "Name 3 things in a kitchen",
+          "Name 3 football clubs",
+          "Name 3 colours of the rainbow",
+          "Name 3 things that are cold",
+          "Name 3 musical instruments",
+          "Name 3 car brands",
+          "Name 3 things you take on holiday",
+          "Name 3 animals that live in water",
+          "Name 3 superheroes",
+          "Name 3 types of shoes",
+          "Name 3 things that fly",
+          "Name 3 board games",
+          "Name 3 capital cities",
+          "Name 3 breakfast foods",
+          "Name 3 things in a bathroom",
+          "Name 3 jobs that wear uniforms",
+          "Name 3 social media apps",
+          "Name 3 vegetables",
+          "Name 3 things that are round",
+          "Name 3 famous singers",
+          "Name 3 cartoon characters",
+          "Name 3 things you plug in",
+          "Name 3 sports played with a ball",
+          "Name 3 desserts",
+          "Name 3 things you find at a wedding",
+          "Name 3 planets",
+          "Name 3 things that are yellow",
+          "Name 3 languages",
+          "Name 3 birds",
+          "Name 3 things in a classroom",
+          {"text": "Name 3 pickup lines", "tier": "regular", "groups": ["friends", "campus"]},
+          {"text": "Name 3 excuses for being late", "tier": "regular", "groups": ["*"]},
+          {"text": "Name 3 reasons to break up with someone", "tier": "regular", "groups": ["friends", "campus"]},
+          {"text": "Name 3 things you'd never say on a first date", "tier": "afterDark", "groups": ["friends", "campus"]},
+          {"text": "Name 3 things you'd never post on your status", "tier": "afterDark", "groups": ["friends", "campus"]}
+        ]
+      },
+      {
+        "cards": [
+          "Name 3 Nigerian dishes",
+          "Name 3 things in a handbag",
+          "Name 3 things you find at the beach",
+          "Name 3 African musicians",
+          "Name 3 things that are hot",
+          "Name 3 types of weather",
+          "Name 3 things with wheels",
+          "Name 3 fast-food restaurants",
+          "Name 3 phone brands",
+          "Name 3 things you do every morning",
+          "Name 3 animals with stripes",
+          "Name 3 famous footballers",
+          "Name 3 cities in Nigeria",
+          "Name 3 things with buttons",
+          "Name 3 types of bread",
+          "Name 3 soft drinks",
+          "Name 3 things in a fridge",
+          "Name 3 things that are sticky",
+          "Name 3 shapes",
+          "Name 3 things that make a loud noise",
+          "Name 3 TV shows",
+          "Name 3 Disney films",
+          "Name 3 things you can't live without",
+          "Name 3 body parts with three letters",
+          "Name 3 things in a school bag",
+          "Name 3 dances",
+          "Name 3 sports without a ball",
+          "Name 3 insects",
+          "Name 3 things in a first-aid kit",
+          "Name 3 films with a number in the title"
+        ]
+      },
+      {
+        "defaults": {"tier": "regular", "groups": ["friends", "campus"]},
+        "cards": [
+          "Name 3 things to do on a date",
+          "Name 3 excuses to leave a party early",
+          "Name 3 celebrity couples",
+          "Name 3 love songs",
+          "Name 3 things on a dating profile",
+          "Name 3 places for a first date",
+          "Name 3 romantic films",
+          "Name 3 things you check before replying to a crush"
+        ]
+      },
+      {
+        "defaults": {"tier": "afterDark", "groups": ["friends", "campus"]},
+        "cards": [
+          "Name 3 places you love to be kissed",
+          "Name 3 sexy accents",
+          "Name 3 places to make out",
+          "Name 3 of your turn-ons",
+          "Name 3 pet names for a lover",
+          "Name 3 gifts that say \"I want you\"",
+          "Name 3 things you'd wear to seduce someone",
+          "Name 3 flirty emojis",
+          "Name 3 songs for a steamy night",
+          "Name 3 celebrities you'd kiss",
+          "Name 3 things that are sexy in a partner",
+          "Name 3 bedroom deal-breakers",
+          "Name 3 ways to text \"come over\"",
+          "Name 3 underrated places to be touched",
+          "Name 3 moves that make someone blush"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "five-bible",
+    "game": "five-second",
+    "title": "Bible",
+    "groups": ["church"],
+    "defaults": {"tier": "clean", "groups": ["church"]},
+    "sections": [
+      {
+        "cards": [
+          "Name 3 books of the Bible",
+          "Name 3 of the twelve disciples",
+          "Name 3 animals in Noah's ark",
+          "Name 3 kings in the Bible",
+          "Name 3 women in the Bible",
+          "Name 3 miracles of Jesus",
+          "Name 3 of the Ten Commandments",
+          "Name 3 parables",
+          "Name 3 prophets",
+          "Name 3 fruits of the Spirit",
+          "Name 3 places in the Bible",
+          "Name 3 hymns",
+          "Name 3 plagues of Egypt",
+          "Name 3 sons of Jacob",
+          "Name 3 books written by Paul"
+        ]
+      },
+      {
+        "cards": [
+          "Name 3 people Jesus raised from the dead",
+          "Name 3 judges of Israel",
+          "Name 3 books of the New Testament",
+          "Name the 3 men in the fiery furnace",
+          "Name 3 rivers in the Bible",
+          "Name 3 musical instruments in the Bible",
+          "Name 3 queens in the Bible",
+          "Name 3 mountains in the Bible",
+          "Name the 3 gifts of the wise men",
+          "Name 3 Christmas carols",
+          "Name 3 things you find in a church",
+          "Name 3 women in Jesus's family tree"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "five-office",
+    "game": "five-second",
+    "title": "Office",
+    "groups": ["office"],
+    "defaults": {"tier": "clean", "groups": ["office"]},
+    "sections": [
+      {
+        "cards": [
+          "Name 3 things on your desk",
+          "Name 3 job titles",
+          "Name 3 apps used at work",
+          "Name 3 excuses for missing a meeting",
+          "Name 3 office snacks",
+          "Name 3 things you do on a call while muted",
+          "Name 3 famous companies",
+          "Name 3 things in a meeting room",
+          "Name 3 words that mean 'busy'",
+          "Name 3 public holidays"
+        ]
+      },
+      {
+        "cards": [
+          "Name 3 types of meetings",
+          "Name 3 departments in a company",
+          "Name 3 things you'd put on a CV",
+          "Name 3 office supplies",
+          "Name 3 keyboard shortcuts",
+          "Name 3 email sign-offs",
+          "Name 3 banks",
+          "Name 3 video-call apps",
+          "Name 3 things that annoy you at work",
+          "Name 3 places for a team lunch"
+        ]
+      }
+    ]
+  }
 ]

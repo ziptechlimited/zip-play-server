@@ -1,826 +1,255 @@
 [
- {
-  "id": "trivia-general",
-  "game": "trivia",
-  "title": "General Knowledge",
-  "groups": [
-   "friends",
-   "office",
-   "campus"
-  ],
-  "defaults": {
-   "tier": "clean",
-   "groups": [
-    "friends",
-    "office",
-    "campus"
-   ],
-   "kind": "General"
+  {
+    "id": "trivia-general",
+    "game": "trivia",
+    "title": "General Knowledge",
+    "groups": ["friends", "office", "campus"],
+    "defaults": {"tier": "clean", "groups": ["friends", "office", "campus"], "kind": "General"},
+    "sections": [
+      {
+        "cards": [
+          {"text": "What is the largest planet in our solar system?", "options": ["Jupiter", "Saturn", "Neptune", "Earth"], "answer": "Jupiter"},
+          {"text": "How many continents are there?", "options": ["7", "5", "6", "8"], "answer": "7"},
+          {"text": "What is the chemical symbol for gold?", "options": ["Au", "Ag", "Gd", "Go"], "answer": "Au"},
+          {"text": "Which is the largest ocean?", "options": ["Pacific", "Atlantic", "Indian", "Arctic"], "answer": "Pacific"},
+          {"text": "How many legs does a spider have?", "options": ["8", "6", "10", "12"], "answer": "8"},
+          {"text": "What is the capital of Japan?", "options": ["Tokyo", "Kyoto", "Osaka", "Seoul"], "answer": "Tokyo"},
+          {"text": "Which planet is known as the Red Planet?", "options": ["Mars", "Venus", "Jupiter", "Mercury"], "answer": "Mars"},
+          {"text": "How many days are in a leap year?", "options": ["366", "365", "364", "367"], "answer": "366"},
+          {"text": "What is the tallest animal in the world?", "options": ["Giraffe", "Elephant", "Ostrich", "Camel"], "answer": "Giraffe"},
+          {"text": "Which gas do plants take in from the air to make food?", "options": ["Carbon dioxide", "Oxygen", "Nitrogen", "Helium"], "answer": "Carbon dioxide"},
+          {"text": "How many sides does a hexagon have?", "options": ["6", "5", "7", "8"], "answer": "6"},
+          {"text": "What is the longest river in Africa?", "options": ["Nile", "Congo", "Niger", "Zambezi"], "answer": "Nile"},
+          {"text": "At what temperature does water freeze?", "options": ["0°C", "32°C", "-10°C", "100°C"], "answer": "0°C"},
+          {"text": "Who painted the Mona Lisa?", "options": ["Leonardo da Vinci", "Michelangelo", "Pablo Picasso", "Vincent van Gogh"], "answer": "Leonardo da Vinci"},
+          {"text": "What is the largest mammal?", "options": ["Blue whale", "Elephant", "Giraffe", "Hippopotamus"], "answer": "Blue whale"},
+          {"text": "How many players does a football (soccer) team have on the pitch?", "options": ["11", "10", "9", "12"], "answer": "11"},
+          {"text": "Which African country has the largest population?", "options": ["Nigeria", "Egypt", "Ethiopia", "South Africa"], "answer": "Nigeria"},
+          {"text": "What is the hardest natural substance?", "options": ["Diamond", "Gold", "Iron", "Quartz"], "answer": "Diamond"},
+          {"text": "On which continent is the Sahara Desert?", "options": ["Africa", "Asia", "Australia", "South America"], "answer": "Africa"},
+          {"text": "How many minutes are in an hour and a half?", "options": ["90", "60", "120", "150"], "answer": "90"},
+          {"text": "Which colour do you get by mixing blue and yellow?", "options": ["Green", "Purple", "Orange", "Brown"], "answer": "Green"},
+          {"text": "Which instrument usually has 88 keys?", "options": ["Piano", "Guitar", "Violin", "Flute"], "answer": "Piano"},
+          {"text": "What is the capital of Kenya?", "options": ["Nairobi", "Mombasa", "Kampala", "Addis Ababa"], "answer": "Nairobi"},
+          {"text": "Which is the smallest planet in our solar system?", "options": ["Mercury", "Mars", "Venus", "Earth"], "answer": "Mercury"},
+          {"text": "What is H₂O more commonly called?", "options": ["Water", "Salt", "Oxygen", "Hydrogen"], "answer": "Water"}
+        ]
+      },
+      {
+        "cards": [
+          {"text": "What is the capital of Nigeria?", "options": ["Abuja", "Lagos", "Kano", "Ibadan"], "answer": "Abuja"},
+          {"text": "In which year did Nigeria gain independence?", "options": ["1960", "1963", "1957", "1970"], "answer": "1960"},
+          {"text": "What is the capital of Ghana?", "options": ["Accra", "Kumasi", "Lomé", "Tamale"], "answer": "Accra"},
+          {"text": "How many bones are in the adult human body?", "options": ["206", "201", "212", "196"], "answer": "206"},
+          {"text": "Which organ pumps blood around the body?", "options": ["Heart", "Liver", "Lungs", "Kidneys"], "answer": "Heart"},
+          {"text": "At sea level, at what temperature does water boil?", "options": ["100°C", "90°C", "110°C", "120°C"], "answer": "100°C"},
+          {"text": "Which planet is best known for its rings?", "options": ["Saturn", "Jupiter", "Uranus", "Neptune"], "answer": "Saturn"},
+          {"text": "What is the largest country in Africa by area?", "options": ["Algeria", "Nigeria", "DR Congo", "Sudan"], "answer": "Algeria"},
+          {"text": "Who was the first person to walk on the Moon?", "options": ["Neil Armstrong", "Buzz Aldrin", "Yuri Gagarin", "Michael Collins"], "answer": "Neil Armstrong"},
+          {"text": "What is the fastest land animal?", "options": ["Cheetah", "Lion", "Horse", "Gazelle"], "answer": "Cheetah"},
+          {"text": "What is the square root of 81?", "options": ["9", "8", "7", "11"], "answer": "9"},
+          {"text": "What do bees make?", "options": ["Honey", "Silk", "Butter", "Syrup"], "answer": "Honey"},
+          {"text": "On which continent is Brazil?", "options": ["South America", "North America", "Africa", "Europe"], "answer": "South America"},
+          {"text": "What is Nigeria's currency?", "options": ["Naira", "Cedi", "Rand", "Shilling"], "answer": "Naira"},
+          {"text": "What is South Africa's currency?", "options": ["Rand", "Naira", "Kwacha", "Pound"], "answer": "Rand"},
+          {"text": "In which country are the pyramids of Giza?", "options": ["Egypt", "Sudan", "Morocco", "Ethiopia"], "answer": "Egypt"},
+          {"text": "What is the main language spoken in Brazil?", "options": ["Portuguese", "Spanish", "French", "English"], "answer": "Portuguese"},
+          {"text": "How many sides does an octagon have?", "options": ["8", "6", "10", "7"], "answer": "8"},
+          {"text": "Which vitamin does sunlight help your body make?", "options": ["Vitamin D", "Vitamin C", "Vitamin A", "Vitamin B12"], "answer": "Vitamin D"},
+          {"text": "What is the capital of Australia?", "options": ["Canberra", "Sydney", "Melbourne", "Perth"], "answer": "Canberra"},
+          {"text": "Which metal is liquid at room temperature?", "options": ["Mercury", "Iron", "Lead", "Silver"], "answer": "Mercury"},
+          {"text": "Who wrote \"Things Fall Apart\"?", "options": ["Chinua Achebe", "Wole Soyinka", "Chimamanda Ngozi Adichie", "Ngũgĩ wa Thiong'o"], "answer": "Chinua Achebe"},
+          {"text": "Who was the first African to win the Nobel Prize in Literature?", "options": ["Wole Soyinka", "Chinua Achebe", "Nadine Gordimer", "Naguib Mahfouz"], "answer": "Wole Soyinka"},
+          {"text": "How many colours are in a rainbow?", "options": ["7", "6", "5", "8"], "answer": "7"},
+          {"text": "What is the largest organ of the human body?", "options": ["Skin", "Liver", "Heart", "Brain"], "answer": "Skin"},
+          {"text": "Which gas do we need to breathe in to live?", "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Helium"], "answer": "Oxygen"},
+          {"text": "What is the capital of Egypt?", "options": ["Cairo", "Alexandria", "Giza", "Luxor"], "answer": "Cairo"},
+          {"text": "How many zeros are in one million?", "options": ["6", "5", "7", "9"], "answer": "6"},
+          {"text": "Which shape has four equal sides and four right angles?", "options": ["Square", "Rectangle", "Rhombus", "Trapezium"], "answer": "Square"},
+          {"text": "In which country is Mount Kilimanjaro?", "options": ["Tanzania", "Kenya", "Uganda", "Ethiopia"], "answer": "Tanzania"},
+          {"text": "Which two rivers meet at Lokoja?", "options": ["Niger and Benue", "Niger and Ogun", "Benue and Cross", "Niger and Kaduna"], "answer": "Niger and Benue"},
+          {"text": "What is the closest star to Earth?", "options": ["The Sun", "Proxima Centauri", "Sirius", "Polaris"], "answer": "The Sun"},
+          {"text": "What is 12 × 12?", "options": ["144", "124", "132", "154"], "answer": "144"},
+          {"text": "What do fish use to breathe?", "options": ["Gills", "Lungs", "Fins", "Scales"], "answer": "Gills"},
+          {"text": "What is the largest bird in the world?", "options": ["Ostrich", "Eagle", "Emu", "Albatross"], "answer": "Ostrich"},
+          {"text": "Who is usually credited with inventing the telephone?", "options": ["Alexander Graham Bell", "Thomas Edison", "Nikola Tesla", "Isaac Newton"], "answer": "Alexander Graham Bell"},
+          {"text": "What is the largest country in the world by area?", "options": ["Russia", "Canada", "China", "USA"], "answer": "Russia"},
+          {"text": "What colours are on Nigeria's flag?", "options": ["Green and white", "Green, white and red", "Green and yellow", "Green, white and black"], "answer": "Green and white"},
+          {"text": "Which language has the most native speakers?", "options": ["Mandarin Chinese", "English", "Spanish", "Hindi"], "answer": "Mandarin Chinese"},
+          {"text": "How many players are on a basketball team on the court?", "options": ["5", "6", "7", "11"], "answer": "5"}
+        ]
+      }
+    ]
   },
-  "cards": [
-   {
-    "text": "What is the largest planet in our solar system?",
-    "options": [
-     "Jupiter",
-     "Saturn",
-     "Neptune",
-     "Earth"
-    ],
-    "answer": "Jupiter"
-   },
-   {
-    "text": "How many continents are there?",
-    "options": [
-     "7",
-     "5",
-     "6",
-     "8"
-    ],
-    "answer": "7"
-   },
-   {
-    "text": "What is the chemical symbol for gold?",
-    "options": [
-     "Au",
-     "Ag",
-     "Gd",
-     "Go"
-    ],
-    "answer": "Au"
-   },
-   {
-    "text": "Which is the largest ocean?",
-    "options": [
-     "Pacific",
-     "Atlantic",
-     "Indian",
-     "Arctic"
-    ],
-    "answer": "Pacific"
-   },
-   {
-    "text": "How many legs does a spider have?",
-    "options": [
-     "8",
-     "6",
-     "10",
-     "12"
-    ],
-    "answer": "8"
-   },
-   {
-    "text": "What is the capital of Japan?",
-    "options": [
-     "Tokyo",
-     "Kyoto",
-     "Osaka",
-     "Seoul"
-    ],
-    "answer": "Tokyo"
-   },
-   {
-    "text": "Which planet is known as the Red Planet?",
-    "options": [
-     "Mars",
-     "Venus",
-     "Jupiter",
-     "Mercury"
-    ],
-    "answer": "Mars"
-   },
-   {
-    "text": "How many days are in a leap year?",
-    "options": [
-     "366",
-     "365",
-     "364",
-     "367"
-    ],
-    "answer": "366"
-   },
-   {
-    "text": "What is the tallest animal in the world?",
-    "options": [
-     "Giraffe",
-     "Elephant",
-     "Ostrich",
-     "Camel"
-    ],
-    "answer": "Giraffe"
-   },
-   {
-    "text": "Which gas do plants take in from the air to make food?",
-    "options": [
-     "Carbon dioxide",
-     "Oxygen",
-     "Nitrogen",
-     "Helium"
-    ],
-    "answer": "Carbon dioxide"
-   },
-   {
-    "text": "How many sides does a hexagon have?",
-    "options": [
-     "6",
-     "5",
-     "7",
-     "8"
-    ],
-    "answer": "6"
-   },
-   {
-    "text": "What is the longest river in Africa?",
-    "options": [
-     "Nile",
-     "Congo",
-     "Niger",
-     "Zambezi"
-    ],
-    "answer": "Nile"
-   },
-   {
-    "text": "At what temperature does water freeze?",
-    "options": [
-     "0°C",
-     "32°C",
-     "-10°C",
-     "100°C"
-    ],
-    "answer": "0°C"
-   },
-   {
-    "text": "Who painted the Mona Lisa?",
-    "options": [
-     "Leonardo da Vinci",
-     "Michelangelo",
-     "Pablo Picasso",
-     "Vincent van Gogh"
-    ],
-    "answer": "Leonardo da Vinci"
-   },
-   {
-    "text": "What is the largest mammal?",
-    "options": [
-     "Blue whale",
-     "Elephant",
-     "Giraffe",
-     "Hippopotamus"
-    ],
-    "answer": "Blue whale"
-   },
-   {
-    "text": "How many players does a football (soccer) team have on the pitch?",
-    "options": [
-     "11",
-     "10",
-     "9",
-     "12"
-    ],
-    "answer": "11"
-   },
-   {
-    "text": "Which African country has the largest population?",
-    "options": [
-     "Nigeria",
-     "Egypt",
-     "Ethiopia",
-     "South Africa"
-    ],
-    "answer": "Nigeria"
-   },
-   {
-    "text": "What is the hardest natural substance?",
-    "options": [
-     "Diamond",
-     "Gold",
-     "Iron",
-     "Quartz"
-    ],
-    "answer": "Diamond"
-   },
-   {
-    "text": "On which continent is the Sahara Desert?",
-    "options": [
-     "Africa",
-     "Asia",
-     "Australia",
-     "South America"
-    ],
-    "answer": "Africa"
-   },
-   {
-    "text": "How many minutes are in an hour and a half?",
-    "options": [
-     "90",
-     "60",
-     "120",
-     "150"
-    ],
-    "answer": "90"
-   },
-   {
-    "text": "Which colour do you get by mixing blue and yellow?",
-    "options": [
-     "Green",
-     "Purple",
-     "Orange",
-     "Brown"
-    ],
-    "answer": "Green"
-   },
-   {
-    "text": "Which instrument usually has 88 keys?",
-    "options": [
-     "Piano",
-     "Guitar",
-     "Violin",
-     "Flute"
-    ],
-    "answer": "Piano"
-   },
-   {
-    "text": "What is the capital of Kenya?",
-    "options": [
-     "Nairobi",
-     "Mombasa",
-     "Kampala",
-     "Addis Ababa"
-    ],
-    "answer": "Nairobi"
-   },
-   {
-    "text": "Which is the smallest planet in our solar system?",
-    "options": [
-     "Mercury",
-     "Mars",
-     "Venus",
-     "Earth"
-    ],
-    "answer": "Mercury"
-   },
-   {
-    "text": "What is H₂O more commonly called?",
-    "options": [
-     "Water",
-     "Salt",
-     "Oxygen",
-     "Hydrogen"
-    ],
-    "answer": "Water"
-   }
-  ]
- },
- {
-  "id": "trivia-bible",
-  "game": "trivia",
-  "title": "Bible",
-  "groups": [
-   "church"
-  ],
-  "defaults": {
-   "tier": "clean",
-   "groups": [
-    "church"
-   ],
-   "kind": "Bible"
+  {
+    "id": "trivia-bible",
+    "game": "trivia",
+    "title": "Bible",
+    "groups": ["church"],
+    "defaults": {"tier": "clean", "groups": ["church"], "kind": "Bible"},
+    "sections": [
+      {
+        "cards": [
+          {"text": "Who built the ark?", "options": ["Noah", "Moses", "Abraham", "David"], "answer": "Noah"},
+          {"text": "How many books are in the Protestant Bible?", "options": ["66", "73", "39", "27"], "answer": "66"},
+          {"text": "What was the first plague of Egypt?", "options": ["Water turned to blood", "Frogs", "Locusts", "Darkness"], "answer": "Water turned to blood"},
+          {"text": "Who was swallowed by a great fish?", "options": ["Jonah", "Elijah", "Peter", "Daniel"], "answer": "Jonah"},
+          {"text": "In which town was Jesus born?", "options": ["Bethlehem", "Nazareth", "Jerusalem", "Capernaum"], "answer": "Bethlehem"},
+          {"text": "How many disciples did Jesus choose as His apostles?", "options": ["12", "10", "7", "70"], "answer": "12"},
+          {"text": "Who killed Goliath?", "options": ["David", "Saul", "Samson", "Jonathan"], "answer": "David"},
+          {"text": "What is the first book of the Bible?", "options": ["Genesis", "Exodus", "Matthew", "Psalms"], "answer": "Genesis"},
+          {"text": "What is the last book of the Bible?", "options": ["Revelation", "Jude", "Malachi", "Acts"], "answer": "Revelation"},
+          {"text": "Who denied Jesus three times?", "options": ["Peter", "Judas", "Thomas", "John"], "answer": "Peter"},
+          {"text": "What did God create on the first day?", "options": ["Light", "Animals", "Man", "Plants"], "answer": "Light"},
+          {"text": "Who was thrown into the lions' den?", "options": ["Daniel", "Joseph", "Shadrach", "Jonah"], "answer": "Daniel"},
+          {"text": "Which disciple doubted the resurrection until he saw Jesus?", "options": ["Thomas", "Peter", "Andrew", "Philip"], "answer": "Thomas"},
+          {"text": "For how many days and nights did it rain in the flood?", "options": ["40", "7", "12", "100"], "answer": "40"},
+          {"text": "Who led the Israelites out of Egypt?", "options": ["Moses", "Joshua", "Aaron", "Abraham"], "answer": "Moses"},
+          {"text": "What was Paul's name before his conversion?", "options": ["Saul", "Simon", "Silas", "Barnabas"], "answer": "Saul"},
+          {"text": "Who was the mother of Jesus?", "options": ["Mary", "Martha", "Elizabeth", "Ruth"], "answer": "Mary"},
+          {"text": "In which river was Jesus baptised?", "options": ["Jordan", "Nile", "Euphrates", "Tigris"], "answer": "Jordan"},
+          {"text": "Which judge's strength was tied to his uncut hair?", "options": ["Samson", "Gideon", "Samuel", "Joshua"], "answer": "Samson"},
+          {"text": "How many loaves did Jesus use to feed the 5,000?", "options": ["Five", "Two", "Seven", "Twelve"], "answer": "Five"}
+        ]
+      },
+      {
+        "cards": [
+          {"text": "Who was the first man?", "options": ["Adam", "Abel", "Noah", "Seth"], "answer": "Adam"},
+          {"text": "Who was Abraham's wife?", "options": ["Sarah", "Rebekah", "Rachel", "Leah"], "answer": "Sarah"},
+          {"text": "Who was sold into slavery by his brothers?", "options": ["Joseph", "Benjamin", "Reuben", "Judah"], "answer": "Joseph"},
+          {"text": "What did Jesus turn water into at the wedding in Cana?", "options": ["Wine", "Oil", "Milk", "Honey"], "answer": "Wine"},
+          {"text": "Who betrayed Jesus?", "options": ["Judas Iscariot", "Peter", "Thomas", "John"], "answer": "Judas Iscariot"},
+          {"text": "How many days had Lazarus been in the tomb when Jesus raised him?", "options": ["Four", "Three", "Two", "Seven"], "answer": "Four"},
+          {"text": "In which book are the Ten Commandments first given?", "options": ["Exodus", "Genesis", "Leviticus", "Deuteronomy"], "answer": "Exodus"},
+          {"text": "Who is the oldest man recorded in the Bible?", "options": ["Methuselah", "Noah", "Adam", "Abraham"], "answer": "Methuselah"},
+          {"text": "Which king of Israel is famous for his wisdom?", "options": ["Solomon", "David", "Saul", "Hezekiah"], "answer": "Solomon"},
+          {"text": "In which garden did Jesus pray before His arrest?", "options": ["Gethsemane", "Eden", "Sharon", "Carmel"], "answer": "Gethsemane"},
+          {"text": "Who wrote many of the Psalms?", "options": ["David", "Solomon", "Moses", "Isaiah"], "answer": "David"},
+          {"text": "Which apostle was a tax collector?", "options": ["Matthew", "Luke", "Peter", "Andrew"], "answer": "Matthew"},
+          {"text": "Who was the first king of Israel?", "options": ["Saul", "David", "Solomon", "Samuel"], "answer": "Saul"},
+          {"text": "Whose wife turned into a pillar of salt?", "options": ["Lot's", "Abraham's", "Noah's", "Isaac's"], "answer": "Lot's"},
+          {"text": "Which is the shortest verse in the King James Bible?", "options": ["\"Jesus wept.\"", "\"Rejoice evermore.\"", "\"Pray without ceasing.\"", "\"God is love.\""], "answer": "\"Jesus wept.\""},
+          {"text": "How many books are in the New Testament?", "options": ["27", "39", "24", "30"], "answer": "27"},
+          {"text": "How many books are in the Old Testament of the Protestant Bible?", "options": ["39", "27", "46", "40"], "answer": "39"},
+          {"text": "Who was the father of John the Baptist?", "options": ["Zechariah", "Joseph", "Zacchaeus", "Simeon"], "answer": "Zechariah"},
+          {"text": "Who climbed a sycamore tree to see Jesus?", "options": ["Zacchaeus", "Nicodemus", "Bartimaeus", "Lazarus"], "answer": "Zacchaeus"},
+          {"text": "Who read the writing on the wall for King Belshazzar?", "options": ["Daniel", "Joseph", "Ezekiel", "Elijah"], "answer": "Daniel"},
+          {"text": "Which prophet was taken up to heaven in a whirlwind?", "options": ["Elijah", "Elisha", "Isaiah", "Jeremiah"], "answer": "Elijah"},
+          {"text": "What was the name of Ruth's mother-in-law?", "options": ["Naomi", "Orpah", "Rachel", "Hannah"], "answer": "Naomi"},
+          {"text": "Which queen saved her people from Haman's plot?", "options": ["Esther", "Vashti", "Jezebel", "Deborah"], "answer": "Esther"},
+          {"text": "How many sons did Jacob have?", "options": ["12", "10", "7", "11"], "answer": "12"},
+          {"text": "Which sea did the Israelites cross on dry ground?", "options": ["Red Sea", "Dead Sea", "Sea of Galilee", "Mediterranean Sea"], "answer": "Red Sea"},
+          {"text": "Who was the mother of the prophet Samuel?", "options": ["Hannah", "Sarah", "Elizabeth", "Rachel"], "answer": "Hannah"},
+          {"text": "Which disciple walked on water towards Jesus?", "options": ["Peter", "John", "Andrew", "James"], "answer": "Peter"},
+          {"text": "On which mountain did Moses receive the Ten Commandments?", "options": ["Mount Sinai", "Mount Carmel", "Mount Zion", "Mount of Olives"], "answer": "Mount Sinai"},
+          {"text": "Who was the first Christian martyr?", "options": ["Stephen", "James", "Peter", "Paul"], "answer": "Stephen"},
+          {"text": "For how many days did Jesus fast in the wilderness?", "options": ["40", "7", "12", "30"], "answer": "40"}
+        ]
+      }
+    ]
   },
-  "cards": [
-   {
-    "text": "Who built the ark?",
-    "options": [
-     "Noah",
-     "Moses",
-     "Abraham",
-     "David"
-    ],
-    "answer": "Noah"
-   },
-   {
-    "text": "How many books are in the Protestant Bible?",
-    "options": [
-     "66",
-     "73",
-     "39",
-     "27"
-    ],
-    "answer": "66"
-   },
-   {
-    "text": "What was the first plague of Egypt?",
-    "options": [
-     "Water turned to blood",
-     "Frogs",
-     "Locusts",
-     "Darkness"
-    ],
-    "answer": "Water turned to blood"
-   },
-   {
-    "text": "Who was swallowed by a great fish?",
-    "options": [
-     "Jonah",
-     "Elijah",
-     "Peter",
-     "Daniel"
-    ],
-    "answer": "Jonah"
-   },
-   {
-    "text": "In which town was Jesus born?",
-    "options": [
-     "Bethlehem",
-     "Nazareth",
-     "Jerusalem",
-     "Capernaum"
-    ],
-    "answer": "Bethlehem"
-   },
-   {
-    "text": "How many disciples did Jesus choose as His apostles?",
-    "options": [
-     "12",
-     "10",
-     "7",
-     "70"
-    ],
-    "answer": "12"
-   },
-   {
-    "text": "Who killed Goliath?",
-    "options": [
-     "David",
-     "Saul",
-     "Samson",
-     "Jonathan"
-    ],
-    "answer": "David"
-   },
-   {
-    "text": "What is the first book of the Bible?",
-    "options": [
-     "Genesis",
-     "Exodus",
-     "Matthew",
-     "Psalms"
-    ],
-    "answer": "Genesis"
-   },
-   {
-    "text": "What is the last book of the Bible?",
-    "options": [
-     "Revelation",
-     "Jude",
-     "Malachi",
-     "Acts"
-    ],
-    "answer": "Revelation"
-   },
-   {
-    "text": "Who denied Jesus three times?",
-    "options": [
-     "Peter",
-     "Judas",
-     "Thomas",
-     "John"
-    ],
-    "answer": "Peter"
-   },
-   {
-    "text": "What did God create on the first day?",
-    "options": [
-     "Light",
-     "Animals",
-     "Man",
-     "Plants"
-    ],
-    "answer": "Light"
-   },
-   {
-    "text": "Who was thrown into the lions' den?",
-    "options": [
-     "Daniel",
-     "Joseph",
-     "Shadrach",
-     "Jonah"
-    ],
-    "answer": "Daniel"
-   },
-   {
-    "text": "Which disciple doubted the resurrection until he saw Jesus?",
-    "options": [
-     "Thomas",
-     "Peter",
-     "Andrew",
-     "Philip"
-    ],
-    "answer": "Thomas"
-   },
-   {
-    "text": "For how many days and nights did it rain in the flood?",
-    "options": [
-     "40",
-     "7",
-     "12",
-     "100"
-    ],
-    "answer": "40"
-   },
-   {
-    "text": "Who led the Israelites out of Egypt?",
-    "options": [
-     "Moses",
-     "Joshua",
-     "Aaron",
-     "Abraham"
-    ],
-    "answer": "Moses"
-   },
-   {
-    "text": "What was Paul's name before his conversion?",
-    "options": [
-     "Saul",
-     "Simon",
-     "Silas",
-     "Barnabas"
-    ],
-    "answer": "Saul"
-   },
-   {
-    "text": "Who was the mother of Jesus?",
-    "options": [
-     "Mary",
-     "Martha",
-     "Elizabeth",
-     "Ruth"
-    ],
-    "answer": "Mary"
-   },
-   {
-    "text": "In which river was Jesus baptised?",
-    "options": [
-     "Jordan",
-     "Nile",
-     "Euphrates",
-     "Tigris"
-    ],
-    "answer": "Jordan"
-   },
-   {
-    "text": "Which judge's strength was tied to his uncut hair?",
-    "options": [
-     "Samson",
-     "Gideon",
-     "Samuel",
-     "Joshua"
-    ],
-    "answer": "Samson"
-   },
-   {
-    "text": "How many loaves did Jesus use to feed the 5,000?",
-    "options": [
-     "Five",
-     "Two",
-     "Seven",
-     "Twelve"
-    ],
-    "answer": "Five"
-   }
-  ]
- },
- {
-  "id": "trivia-office",
-  "game": "trivia",
-  "title": "Work Life",
-  "groups": [
-   "office"
-  ],
-  "defaults": {
-   "tier": "clean",
-   "groups": [
-    "office"
-   ],
-   "kind": "Work"
+  {
+    "id": "trivia-office",
+    "game": "trivia",
+    "title": "Work Life",
+    "groups": ["office"],
+    "defaults": {"tier": "clean", "groups": ["office"], "kind": "Work"},
+    "sections": [
+      {
+        "cards": [
+          {"text": "What does CEO stand for?", "options": ["Chief Executive Officer", "Chief Economic Officer", "Central Executive Officer", "Chief Operating Executive"], "answer": "Chief Executive Officer"},
+          {"text": "In an email, what does CC stand for?", "options": ["Carbon copy", "Copy confirm", "Central copy", "Clear copy"], "answer": "Carbon copy"},
+          {"text": "What does ASAP mean?", "options": ["As soon as possible", "As simple as possible", "Always send a proposal", "After sales and payment"], "answer": "As soon as possible"},
+          {"text": "Which company makes Excel?", "options": ["Microsoft", "Google", "Apple", "Oracle"], "answer": "Microsoft"},
+          {"text": "What does HR stand for?", "options": ["Human Resources", "Hiring Review", "Head Recruiter", "Help Request"], "answer": "Human Resources"},
+          {"text": "How many hours are in a five-day week of eight-hour days?", "options": ["40", "35", "45", "48"], "answer": "40"},
+          {"text": "What does ROI stand for?", "options": ["Return on investment", "Rate of inflation", "Revenue over income", "Risk of interest"], "answer": "Return on investment"},
+          {"text": "What does the shortcut Ctrl+C (Cmd+C) do?", "options": ["Copy", "Cut", "Close", "Cancel"], "answer": "Copy"},
+          {"text": "What does FYI stand for?", "options": ["For your information", "Follow your instincts", "For your inbox", "File your invoice"], "answer": "For your information"},
+          {"text": "In \"Q1 results\", what does the Q stand for?", "options": ["Quarter", "Quality", "Quota", "Question"], "answer": "Quarter"},
+          {"text": "Which shortcut undoes your last action on most computers?", "options": ["Ctrl+Z", "Ctrl+U", "Ctrl+X", "Ctrl+B"], "answer": "Ctrl+Z"},
+          {"text": "What does B2B mean?", "options": ["Business to business", "Back to basics", "Bring to boss", "Budget to budget"], "answer": "Business to business"},
+          {"text": "What does PDF stand for?", "options": ["Portable Document Format", "Printed Document File", "Public Data Format", "Personal Document File"], "answer": "Portable Document Format"},
+          {"text": "In a work email, what does OOO usually mean?", "options": ["Out of office", "On our own", "Order of operations", "Over our objectives"], "answer": "Out of office"},
+          {"text": "What is the usual name for the yearly review of an employee's work?", "options": ["Appraisal", "Audit", "Invoice", "Onboarding"], "answer": "Appraisal"}
+        ]
+      },
+      {
+        "cards": [
+          {"text": "What does KPI stand for?", "options": ["Key performance indicator", "Key profit index", "Known process item", "Key personnel interview"], "answer": "Key performance indicator"},
+          {"text": "What does CFO stand for?", "options": ["Chief Financial Officer", "Chief Funding Officer", "Central Finance Office", "Chief Forecast Officer"], "answer": "Chief Financial Officer"},
+          {"text": "In an email, what does BCC stand for?", "options": ["Blind carbon copy", "Basic carbon copy", "Backup carbon copy", "Bulk contact copy"], "answer": "Blind carbon copy"},
+          {"text": "Which shortcut pastes on most Windows computers?", "options": ["Ctrl+V", "Ctrl+P", "Ctrl+C", "Ctrl+X"], "answer": "Ctrl+V"},
+          {"text": "At work, what does EOD usually mean?", "options": ["End of day", "End of discussion", "Every other day", "Early on duty"], "answer": "End of day"},
+          {"text": "What does SWOT stand for?", "options": ["Strengths, Weaknesses, Opportunities, Threats", "Sales, Work, Output, Targets", "Strategy, Workflow, Operations, Teams", "Skills, Wages, Objectives, Time"], "answer": "Strengths, Weaknesses, Opportunities, Threats"},
+          {"text": "Which Microsoft app is mainly used for slide presentations?", "options": ["PowerPoint", "Word", "Excel", "Outlook"], "answer": "PowerPoint"},
+          {"text": "What does WFH stand for?", "options": ["Work from home", "Wait for help", "Week full of holidays", "Work for hire"], "answer": "Work from home"},
+          {"text": "What does AGM stand for?", "options": ["Annual General Meeting", "Average Growth Margin", "Annual Goals Memo", "Approved General Manager"], "answer": "Annual General Meeting"},
+          {"text": "What does NDA stand for?", "options": ["Non-disclosure agreement", "New deal approval", "National data act", "Next day action"], "answer": "Non-disclosure agreement"},
+          {"text": "What does Ctrl+S do in most programs?", "options": ["Save", "Select", "Search", "Send"], "answer": "Save"},
+          {"text": "Which shortcut selects everything on most Windows computers?", "options": ["Ctrl+A", "Ctrl+S", "Ctrl+E", "Ctrl+X"], "answer": "Ctrl+A"},
+          {"text": "What does B2C mean?", "options": ["Business to consumer", "Back to company", "Bank to customer", "Business to contractor"], "answer": "Business to consumer"},
+          {"text": "In a plan, what does TBC usually mean?", "options": ["To be confirmed", "To be cancelled", "Time before close", "Taken by colleague"], "answer": "To be confirmed"},
+          {"text": "What does COB usually mean?", "options": ["Close of business", "Cost of budget", "Cash on board", "Change of boss"], "answer": "Close of business"}
+        ]
+      }
+    ]
   },
-  "cards": [
-   {
-    "text": "What does CEO stand for?",
-    "options": [
-     "Chief Executive Officer",
-     "Chief Economic Officer",
-     "Central Executive Officer",
-     "Chief Operating Executive"
-    ],
-    "answer": "Chief Executive Officer"
-   },
-   {
-    "text": "In an email, what does CC stand for?",
-    "options": [
-     "Carbon copy",
-     "Copy confirm",
-     "Central copy",
-     "Clear copy"
-    ],
-    "answer": "Carbon copy"
-   },
-   {
-    "text": "What does ASAP mean?",
-    "options": [
-     "As soon as possible",
-     "As simple as possible",
-     "Always send a proposal",
-     "After sales and payment"
-    ],
-    "answer": "As soon as possible"
-   },
-   {
-    "text": "Which company makes Excel?",
-    "options": [
-     "Microsoft",
-     "Google",
-     "Apple",
-     "Oracle"
-    ],
-    "answer": "Microsoft"
-   },
-   {
-    "text": "What does HR stand for?",
-    "options": [
-     "Human Resources",
-     "Hiring Review",
-     "Head Recruiter",
-     "Help Request"
-    ],
-    "answer": "Human Resources"
-   },
-   {
-    "text": "How many hours are in a five-day week of eight-hour days?",
-    "options": [
-     "40",
-     "35",
-     "45",
-     "48"
-    ],
-    "answer": "40"
-   },
-   {
-    "text": "What does ROI stand for?",
-    "options": [
-     "Return on investment",
-     "Rate of inflation",
-     "Revenue over income",
-     "Risk of interest"
-    ],
-    "answer": "Return on investment"
-   },
-   {
-    "text": "What does the shortcut Ctrl+C (Cmd+C) do?",
-    "options": [
-     "Copy",
-     "Cut",
-     "Close",
-     "Cancel"
-    ],
-    "answer": "Copy"
-   },
-   {
-    "text": "What does FYI stand for?",
-    "options": [
-     "For your information",
-     "Follow your instincts",
-     "For your inbox",
-     "File your invoice"
-    ],
-    "answer": "For your information"
-   },
-   {
-    "text": "In \"Q1 results\", what does the Q stand for?",
-    "options": [
-     "Quarter",
-     "Quality",
-     "Quota",
-     "Question"
-    ],
-    "answer": "Quarter"
-   },
-   {
-    "text": "Which shortcut undoes your last action on most computers?",
-    "options": [
-     "Ctrl+Z",
-     "Ctrl+U",
-     "Ctrl+X",
-     "Ctrl+B"
-    ],
-    "answer": "Ctrl+Z"
-   },
-   {
-    "text": "What does B2B mean?",
-    "options": [
-     "Business to business",
-     "Back to basics",
-     "Bring to boss",
-     "Budget to budget"
-    ],
-    "answer": "Business to business"
-   },
-   {
-    "text": "What does PDF stand for?",
-    "options": [
-     "Portable Document Format",
-     "Printed Document File",
-     "Public Data Format",
-     "Personal Document File"
-    ],
-    "answer": "Portable Document Format"
-   },
-   {
-    "text": "In a work email, what does OOO usually mean?",
-    "options": [
-     "Out of office",
-     "On our own",
-     "Order of operations",
-     "Over our objectives"
-    ],
-    "answer": "Out of office"
-   },
-   {
-    "text": "What is the usual name for the yearly review of an employee's work?",
-    "options": [
-     "Appraisal",
-     "Audit",
-     "Invoice",
-     "Onboarding"
-    ],
-    "answer": "Appraisal"
-   }
-  ]
- },
- {
-  "id": "trivia-pop",
-  "game": "trivia",
-  "title": "Pop Culture",
-  "groups": [
-   "campus",
-   "friends"
-  ],
-  "defaults": {
-   "tier": "clean",
-   "groups": [
-    "campus",
-    "friends"
-   ],
-   "kind": "Pop culture"
-  },
-  "cards": [
-   {
-    "text": "Which app is known for short videos and a \"For You\" page?",
-    "options": [
-     "TikTok",
-     "LinkedIn",
-     "Snapchat",
-     "Pinterest"
-    ],
-    "answer": "TikTok"
-   },
-   {
-    "text": "What does LOL stand for?",
-    "options": [
-     "Laugh out loud",
-     "Lots of love",
-     "Living out loud",
-     "Look online"
-    ],
-    "answer": "Laugh out loud"
-   },
-   {
-    "text": "Which company makes the iPhone?",
-    "options": [
-     "Apple",
-     "Samsung",
-     "Google",
-     "Huawei"
-    ],
-    "answer": "Apple"
-   },
-   {
-    "text": "Which superhero is known as the Dark Knight?",
-    "options": [
-     "Batman",
-     "Superman",
-     "Spider-Man",
-     "Iron Man"
-    ],
-    "answer": "Batman"
-   },
-   {
-    "text": "On social media, what is a DM?",
-    "options": [
-     "Direct message",
-     "Daily meme",
-     "Digital media",
-     "Double mention"
-    ],
-    "answer": "Direct message"
-   },
-   {
-    "text": "In which country did the ancient Olympic Games begin?",
-    "options": [
-     "Greece",
-     "Italy",
-     "Egypt",
-     "China"
-    ],
-    "answer": "Greece"
-   },
-   {
-    "text": "Which Disney film features the song \"Let It Go\"?",
-    "options": [
-     "Frozen",
-     "Moana",
-     "Tangled",
-     "Encanto"
-    ],
-    "answer": "Frozen"
-   },
-   {
-    "text": "Which school does Harry Potter attend?",
-    "options": [
-     "Hogwarts",
-     "Durmstrang",
-     "Beauxbatons",
-     "Ilvermorny"
-    ],
-    "answer": "Hogwarts"
-   },
-   {
-    "text": "Which company owns WhatsApp?",
-    "options": [
-     "Meta",
-     "Google",
-     "Microsoft",
-     "Apple"
-    ],
-    "answer": "Meta"
-   },
-   {
-    "text": "In slang, what does GOAT mean?",
-    "options": [
-     "Greatest of all time",
-     "Going over all things",
-     "Good on any team",
-     "Gone out all tonight"
-    ],
-    "answer": "Greatest of all time"
-   },
-   {
-    "text": "How many strings does a standard guitar have?",
-    "options": [
-     "6",
-     "4",
-     "5",
-     "7"
-    ],
-    "answer": "6"
-   },
-   {
-    "text": "Which planet is Superman from?",
-    "options": [
-     "Krypton",
-     "Vulcan",
-     "Tatooine",
-     "Mars"
-    ],
-    "answer": "Krypton"
-   },
-   {
-    "text": "Which sport is played at Wimbledon?",
-    "options": [
-     "Tennis",
-     "Golf",
-     "Cricket",
-     "Football"
-    ],
-    "answer": "Tennis"
-   },
-   {
-    "text": "In chess, which piece only ever moves diagonally?",
-    "options": [
-     "Bishop",
-     "Rook",
-     "Knight",
-     "King"
-    ],
-    "answer": "Bishop"
-   },
-   {
-    "text": "What does FOMO stand for?",
-    "options": [
-     "Fear of missing out",
-     "Friends of my office",
-     "First on my order",
-     "Free online movie offers"
-    ],
-    "answer": "Fear of missing out"
-   }
-  ]
- }
+  {
+    "id": "trivia-pop",
+    "game": "trivia",
+    "title": "Pop Culture",
+    "groups": ["campus", "friends"],
+    "defaults": {"tier": "clean", "groups": ["campus", "friends"], "kind": "Pop culture"},
+    "sections": [
+      {
+        "cards": [
+          {"text": "Which app is known for short videos and a \"For You\" page?", "options": ["TikTok", "LinkedIn", "Snapchat", "Pinterest"], "answer": "TikTok"},
+          {"text": "What does LOL stand for?", "options": ["Laugh out loud", "Lots of love", "Living out loud", "Look online"], "answer": "Laugh out loud"},
+          {"text": "Which company makes the iPhone?", "options": ["Apple", "Samsung", "Google", "Huawei"], "answer": "Apple"},
+          {"text": "Which superhero is known as the Dark Knight?", "options": ["Batman", "Superman", "Spider-Man", "Iron Man"], "answer": "Batman"},
+          {"text": "On social media, what is a DM?", "options": ["Direct message", "Daily meme", "Digital media", "Double mention"], "answer": "Direct message"},
+          {"text": "In which country did the ancient Olympic Games begin?", "options": ["Greece", "Italy", "Egypt", "China"], "answer": "Greece"},
+          {"text": "Which Disney film features the song \"Let It Go\"?", "options": ["Frozen", "Moana", "Tangled", "Encanto"], "answer": "Frozen"},
+          {"text": "Which school does Harry Potter attend?", "options": ["Hogwarts", "Durmstrang", "Beauxbatons", "Ilvermorny"], "answer": "Hogwarts"},
+          {"text": "Which company owns WhatsApp?", "options": ["Meta", "Google", "Microsoft", "Apple"], "answer": "Meta"},
+          {"text": "In slang, what does GOAT mean?", "options": ["Greatest of all time", "Going over all things", "Good on any team", "Gone out all tonight"], "answer": "Greatest of all time"},
+          {"text": "How many strings does a standard guitar have?", "options": ["6", "4", "5", "7"], "answer": "6"},
+          {"text": "Which planet is Superman from?", "options": ["Krypton", "Vulcan", "Tatooine", "Mars"], "answer": "Krypton"},
+          {"text": "Which sport is played at Wimbledon?", "options": ["Tennis", "Golf", "Cricket", "Football"], "answer": "Tennis"},
+          {"text": "In chess, which piece only ever moves diagonally?", "options": ["Bishop", "Rook", "Knight", "King"], "answer": "Bishop"},
+          {"text": "What does FOMO stand for?", "options": ["Fear of missing out", "Friends of my office", "First on my order", "Free online movie offers"], "answer": "Fear of missing out"}
+        ]
+      },
+      {
+        "cards": [
+          {"text": "Which artist released \"Essence\" featuring Tems?", "options": ["Wizkid", "Burna Boy", "Davido", "Rema"], "answer": "Wizkid"},
+          {"text": "Which singer's album and nickname is \"African Giant\"?", "options": ["Burna Boy", "Davido", "Wizkid", "Olamide"], "answer": "Burna Boy"},
+          {"text": "Who sang the 2022 hit \"Calm Down\"?", "options": ["Rema", "CKay", "Fireboy DML", "Asake"], "answer": "Rema"},
+          {"text": "Which Marvel hero is the king of Wakanda?", "options": ["Black Panther", "Iron Man", "Thor", "Captain America"], "answer": "Black Panther"},
+          {"text": "Which app is known for \"snaps\" and \"streaks\"?", "options": ["Snapchat", "Instagram", "TikTok", "Telegram"], "answer": "Snapchat"},
+          {"text": "Which animated film follows a lion cub named Simba?", "options": ["The Lion King", "Madagascar", "The Jungle Book", "Zootopia"], "answer": "The Lion King"},
+          {"text": "Which country won the 2022 FIFA World Cup?", "options": ["Argentina", "France", "Brazil", "Croatia"], "answer": "Argentina"},
+          {"text": "Which footballer is nicknamed \"CR7\"?", "options": ["Cristiano Ronaldo", "Lionel Messi", "Kylian Mbappé", "Neymar"], "answer": "Cristiano Ronaldo"},
+          {"text": "Complete the reality show: Big Brother ___", "options": ["Naija", "Lagos", "Africa", "Nigeria"], "answer": "Naija"},
+          {"text": "Which company created Super Mario?", "options": ["Nintendo", "Sony", "Sega", "Microsoft"], "answer": "Nintendo"},
+          {"text": "What does IYKYK stand for?", "options": ["If you know, you know", "I'm young, you know", "In your key years", "If you keep yapping"], "answer": "If you know, you know"},
+          {"text": "What does TBH stand for?", "options": ["To be honest", "Talk being held", "Too bad, honey", "The best hits"], "answer": "To be honest"},
+          {"text": "Which country is the series \"Squid Game\" from?", "options": ["South Korea", "Japan", "China", "Thailand"], "answer": "South Korea"},
+          {"text": "Which singer is often called \"Queen Bey\"?", "options": ["Beyoncé", "Rihanna", "Adele", "Tiwa Savage"], "answer": "Beyoncé"},
+          {"text": "Which Nigerian star is known as \"OBO\"?", "options": ["Davido", "Wizkid", "Burna Boy", "Olamide"], "answer": "Davido"},
+          {"text": "Which streaming service made \"Stranger Things\"?", "options": ["Netflix", "Prime Video", "Disney+", "Showmax"], "answer": "Netflix"},
+          {"text": "Who is Harry Potter's greatest enemy?", "options": ["Voldemort", "Dumbledore", "Snape", "Draco Malfoy"], "answer": "Voldemort"},
+          {"text": "Which fast-food chain is known for its golden arches?", "options": ["McDonald's", "KFC", "Burger King", "Chicken Republic"], "answer": "McDonald's"},
+          {"text": "Which sport does LeBron James play?", "options": ["Basketball", "Football", "Tennis", "Baseball"], "answer": "Basketball"},
+          {"text": "Which music genre did Fela Kuti pioneer?", "options": ["Afrobeat", "Highlife", "Jùjú", "Fuji"], "answer": "Afrobeat"},
+          {"text": "Which Avenger carries the hammer Mjölnir?", "options": ["Thor", "Hulk", "Hawkeye", "Captain America"], "answer": "Thor"},
+          {"text": "Which platform has a short-video feature called Shorts?", "options": ["YouTube", "Twitch", "Vimeo", "Netflix"], "answer": "YouTube"},
+          {"text": "Who sang \"Love Nwantiti\"?", "options": ["CKay", "Rema", "Joeboy", "Fireboy DML"], "answer": "CKay"},
+          {"text": "In texting slang, what does 💀 usually mean?", "options": ["\"That's so funny\"", "\"I'm scared\"", "\"Happy Halloween\"", "\"I'm sick\""], "answer": "\"That's so funny\""},
+          {"text": "Which social media app is mainly for professional networking?", "options": ["LinkedIn", "Pinterest", "Snapchat", "Tumblr"], "answer": "LinkedIn"}
+        ]
+      }
+    ]
+  }
 ]

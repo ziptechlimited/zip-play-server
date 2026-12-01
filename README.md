@@ -53,6 +53,7 @@ After changing an engine, a deck or a fixture:
 
 ```bash
 npm run content      # if you edited decks: validate + rebuild bundle.json
+npm run sounds       # if you changed scripts/gen-sounds.ts: regenerate content/sounds/*.wav
 npm run fixtures     # if you changed engine behaviour on purpose: regenerate fixtures + recorded views
 npm test
 npm run sync         # copy into ../client and ../mobile (stamps a fingerprint)

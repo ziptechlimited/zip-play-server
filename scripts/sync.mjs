@@ -1,5 +1,5 @@
 // The server is the master copy of ZipPlay's shared code: game engines,
-// content decks and the parity fixtures. This copies them into the client
+// content decks, sound effects and the parity fixtures. This copies them into the client
 // and mobile projects (checked out next to this one) and stamps each copy
 // with a fingerprint. Each project's own tests fail if its copy is edited
 // by hand. `--check` only reports copies that are out of date.
@@ -22,6 +22,7 @@ const TARGETS = [
     copies: [
       ['src/shared/engine', 'src/shared/engine'],
       ['content/bundle.json', 'src/shared/content/bundle.json'],
+      ['content/sounds', 'public/sounds'],
     ],
   },
   {
@@ -30,6 +31,7 @@ const TARGETS = [
     stamp: 'test/fixtures/SYNCED.json',
     copies: [
       ['content/bundle.json', 'assets/content/bundle.json'],
+      ['content/sounds', 'assets/sounds'],
       ['fixtures/cases', 'test/fixtures/cases'],
       ['fixtures/views', 'test/fixtures/views'],
     ],

@@ -276,6 +276,18 @@ const scenarios: Fixture[] = [
     },
   },
   {
+    name: 'room-sounds', engine: 'roomSound',
+    init: { cases: [
+      ['most-likely-to', null, { phase: 'vote' }], ['most-likely-to', { phase: 'vote' }, { phase: 'vote' }],
+      ['most-likely-to', { phase: 'vote' }, { phase: 'reveal' }], ['most-likely-to', { phase: 'reveal' }, { phase: 'final' }],
+      ['trivia', { phase: 'question' }, { phase: 'reveal', myChoice: 2, correct: 2 }], ['trivia', { phase: 'question' }, { phase: 'reveal', myChoice: 1, correct: 2 }],
+      ['trivia', { phase: 'question' }, { phase: 'reveal', myChoice: null, correct: 0 }], ['trivia', { phase: 'reveal' }, { phase: 'question' }],
+      ['imposter', null, { phase: 'reveal' }], ['imposter', { phase: 'reveal' }, { phase: 'clues' }], ['imposter', { phase: 'vote' }, { phase: 'result' }],
+      ['twenty-questions', { phase: 'pick' }, { phase: 'ask' }], ['twenty-questions', { phase: 'ask' }, { phase: 'over' }],
+      ['two-truths', { phase: 'write' }, { phase: 'guess' }], ['hot-takes', null, null], ['guess-the-colleague', { phase: 'guess' }, {}],
+    ] },
+  },
+  {
     name: 'mask-profanity', engine: 'mask',
     init: { texts: ['What the fuck', 'sh1t happens', 'Shiiiit!', 'You are an ASS', 'classic glass assessment', 'grape juice',
       'Sussex', 'cocktail hour', 'Dickens', 'b!tch please', 'Scunthorpe', 'shiitake', 'sexy dance', 'nude beach', 'F*ck',

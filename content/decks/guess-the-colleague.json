@@ -1,33 +1,59 @@
 [
- {
-  "id": "guess-office",
-  "game": "guess-the-colleague",
-  "title": "Get to Know You",
-  "groups": [
-   "office"
-  ],
-  "defaults": {
-   "tier": "clean",
-   "groups": [
-    "office"
-   ]
-  },
-  "cards": [
-   "What was your very first job?",
-   "What's your go-to karaoke song?",
-   "What's the strangest food you've ever tried?",
-   "If you weren't in this job, what would you be doing?",
-   "What's your hidden talent?",
-   "What's the best holiday you've ever had?",
-   "What's a skill you'd love to learn?",
-   "What was your childhood dream job?",
-   "How do you like to spend a Saturday?",
-   "What's the last thing that made you laugh out loud?",
-   "Which celebrity would you swap lives with for a day?",
-   "What's your most-used emoji?",
-   "What food could you eat every day?",
-   "What's the most useful thing you own?",
-   "What's your favourite movie of all time?"
-  ]
- }
+  {
+    "id": "guess-office",
+    "game": "guess-the-colleague",
+    "title": "Get to Know You",
+    "groups": ["office"],
+    "defaults": {"tier": "clean", "groups": ["office"]},
+    "sections": [
+      {
+        "cards": [
+          "What was your very first job?",
+          "What's your go-to karaoke song?",
+          "What's the strangest food you've ever tried?",
+          "If you weren't in this job, what would you be doing?",
+          "What's your hidden talent?",
+          "What's the best holiday you've ever had?",
+          "What's a skill you'd love to learn?",
+          "What was your childhood dream job?",
+          "How do you like to spend a Saturday?",
+          "What's the last thing that made you laugh out loud?",
+          "Which celebrity would you swap lives with for a day?",
+          "What's your most-used emoji?",
+          "What food could you eat every day?",
+          "What's the most useful thing you own?",
+          "What's your favourite movie of all time?"
+        ]
+      },
+      {
+        "cards": [
+          "What's a song that always gets you dancing?",
+          "What was your first big purchase?",
+          "What's the most interesting place you've visited?",
+          "What's your favourite local dish?",
+          "What's a movie you could watch over and over?",
+          "What's your dream holiday destination?",
+          "What's a hobby you wish you had more time for?",
+          "What's the best concert or show you've ever seen?",
+          "What's a fun fact about you that would surprise the team?",
+          "What was your nickname growing up?",
+          "What's your favourite sport or team?",
+          "What's the most unusual job you've ever had?",
+          "What's the best piece of advice you've received?",
+          "Which three things would you take to a desert island?",
+          "What's your go-to order at a restaurant?",
+          "Which app do you spend the most time on?",
+          "What's a goal you're working towards outside work?",
+          "Morning person or night owl, and why?",
+          "What's the best book you've read recently?",
+          "Who was your favourite teacher, and why?",
+          "What was your talent as a child?",
+          "What's your favourite time of year?",
+          "If you could live in any city, which would it be?",
+          "What's the most adventurous thing you've done?",
+          "Which superpower would you choose?"
+        ]
+      }
+    ]
+  }
 ]

@@ -1,68 +1,221 @@
 [
-  { "id": "forbidden-classic", "game": "forbidden-words", "title": "Classic", "groups": ["*"], "defaults": { "tier": "clean", "groups": ["*"] },
-    "cards": [
-      { "text": "Pizza", "banned": ["cheese", "slice", "Italian", "delivery", "pepperoni"] },
-      { "text": "Beach", "banned": ["sand", "sea", "waves", "sun", "swim"] },
-      { "text": "Birthday", "banned": ["cake", "party", "candles", "age", "gift"] },
-      { "text": "Doctor", "banned": ["hospital", "sick", "nurse", "medicine", "patient"] },
-      { "text": "Phone", "banned": ["call", "mobile", "screen", "text", "ring"] },
-      { "text": "Football", "banned": ["ball", "goal", "kick", "match", "team"] },
-      { "text": "Wedding", "banned": ["bride", "groom", "marry", "ring", "dress"] },
-      { "text": "Rain", "banned": ["water", "umbrella", "cloud", "wet", "weather"] },
-      { "text": "Airport", "banned": ["plane", "fly", "travel", "passport", "luggage"] },
-      { "text": "Teacher", "banned": ["school", "class", "students", "lesson", "exam"] },
-      { "text": "Chocolate", "banned": ["sweet", "brown", "cocoa", "bar", "candy"] },
-      { "text": "Sleep", "banned": ["bed", "night", "tired", "dream", "pillow"] },
-      { "text": "Music", "banned": ["song", "listen", "sing", "beat", "radio"] },
-      { "text": "Money", "banned": ["cash", "bank", "pay", "rich", "spend"] },
-      { "text": "Kitchen", "banned": ["cook", "food", "stove", "fridge", "room"] },
-      { "text": "Dog", "banned": ["bark", "pet", "puppy", "bone", "walk"] },
-      { "text": "Moon", "banned": ["night", "sky", "star", "full", "space"] },
-      { "text": "Shoes", "banned": ["feet", "wear", "laces", "sneakers", "walk"] },
-      { "text": "Movie", "banned": ["film", "cinema", "watch", "actor", "popcorn"] },
-      { "text": "Ice cream", "banned": ["cold", "cone", "sweet", "vanilla", "scoop"] },
-      { "text": "Traffic", "banned": ["cars", "road", "jam", "late", "lights"] },
-      { "text": "Holiday", "banned": ["vacation", "travel", "break", "trip", "relax"] },
-      { "text": "Selfie", "banned": ["photo", "camera", "picture", "phone", "pose"] },
-      { "text": "Library", "banned": ["books", "read", "quiet", "borrow", "study"] },
-      { "text": "Mirror", "banned": ["reflection", "glass", "look", "bathroom", "face"] },
-      { "text": "Grandmother", "banned": ["old", "family", "mother", "parent", "grandma"] },
-      { "text": "Bicycle", "banned": ["ride", "wheels", "pedal", "bike", "cycle"] },
-      { "text": "Bread", "banned": ["loaf", "bake", "toast", "sandwich", "slice"] },
-      { "text": "Fire", "banned": ["hot", "burn", "flame", "smoke", "camp"] },
-      { "text": "Superhero", "banned": ["power", "cape", "save", "villain", "fly"] }
-    ] },
-  { "id": "forbidden-bible", "game": "forbidden-words", "title": "Bible", "groups": ["church"], "defaults": { "tier": "clean", "groups": ["church"] },
-    "cards": [
-      { "text": "Noah", "banned": ["ark", "flood", "animals", "rain", "boat"] },
-      { "text": "Moses", "banned": ["Red Sea", "Egypt", "commandments", "Pharaoh", "staff"] },
-      { "text": "David", "banned": ["Goliath", "king", "sling", "shepherd", "psalms"] },
-      { "text": "Christmas", "banned": ["Jesus", "birth", "December", "manger", "Santa"] },
-      { "text": "Easter", "banned": ["resurrection", "cross", "tomb", "risen", "egg"] },
-      { "text": "Prayer", "banned": ["pray", "God", "amen", "talk", "kneel"] },
-      { "text": "Choir", "banned": ["sing", "songs", "voices", "church", "hymn"] },
-      { "text": "Angel", "banned": ["wings", "heaven", "Gabriel", "halo", "messenger"] },
-      { "text": "Jonah", "banned": ["whale", "fish", "Nineveh", "swallowed", "three days"] },
-      { "text": "Eden", "banned": ["garden", "Adam", "Eve", "apple", "serpent"] },
-      { "text": "Disciples", "banned": ["twelve", "Peter", "followers", "Jesus", "apostles"] },
-      { "text": "Bethlehem", "banned": ["born", "town", "Jesus", "manger", "star"] },
-      { "text": "Tithe", "banned": ["ten", "percent", "offering", "money", "give"] },
-      { "text": "Psalms", "banned": ["David", "songs", "book", "23", "praise"] },
-      { "text": "Baptism", "banned": ["water", "John", "dip", "river", "wash"] }
-    ] },
-  { "id": "forbidden-office", "game": "forbidden-words", "title": "Office", "groups": ["office"], "defaults": { "tier": "clean", "groups": ["office"] },
-    "cards": [
-      { "text": "Meeting", "banned": ["room", "discuss", "agenda", "team", "boring"] },
-      { "text": "Deadline", "banned": ["date", "due", "late", "time", "finish"] },
-      { "text": "Salary", "banned": ["pay", "money", "month", "earn", "raise"] },
-      { "text": "Email", "banned": ["inbox", "send", "mail", "reply", "message"] },
-      { "text": "Boss", "banned": ["manager", "head", "leader", "in charge", "report"] },
-      { "text": "Printer", "banned": ["paper", "ink", "print", "jam", "copy"] },
-      { "text": "Promotion", "banned": ["raise", "new role", "title", "move up", "senior"] },
-      { "text": "Laptop", "banned": ["computer", "screen", "keyboard", "work", "charge"] },
-      { "text": "Lunch break", "banned": ["eat", "food", "noon", "rest", "canteen"] },
-      { "text": "Spreadsheet", "banned": ["Excel", "cells", "rows", "columns", "numbers"] },
-      { "text": "Interview", "banned": ["job", "questions", "hire", "CV", "candidate"] },
-      { "text": "Weekend", "banned": ["Saturday", "Sunday", "rest", "off", "Friday"] }
-    ] }
+  {
+    "id": "forbidden-classic",
+    "game": "forbidden-words",
+    "title": "Classic",
+    "groups": ["*"],
+    "defaults": {"tier": "clean", "groups": ["*"]},
+    "sections": [
+      {
+        "cards": [
+          {"text": "Pizza", "banned": ["cheese", "slice", "Italian", "delivery", "pepperoni"]},
+          {"text": "Beach", "banned": ["sand", "sea", "waves", "sun", "swim"]},
+          {"text": "Birthday", "banned": ["cake", "party", "candles", "age", "gift"]},
+          {"text": "Doctor", "banned": ["hospital", "sick", "nurse", "medicine", "patient"]},
+          {"text": "Phone", "banned": ["call", "mobile", "screen", "text", "ring"]},
+          {"text": "Football", "banned": ["ball", "goal", "kick", "match", "team"]},
+          {"text": "Wedding", "banned": ["bride", "groom", "marry", "ring", "dress"]},
+          {"text": "Rain", "banned": ["water", "umbrella", "cloud", "wet", "weather"]},
+          {"text": "Airport", "banned": ["plane", "fly", "travel", "passport", "luggage"]},
+          {"text": "Teacher", "banned": ["school", "class", "students", "lesson", "exam"]},
+          {"text": "Chocolate", "banned": ["sweet", "brown", "cocoa", "bar", "candy"]},
+          {"text": "Sleep", "banned": ["bed", "night", "tired", "dream", "pillow"]},
+          {"text": "Music", "banned": ["song", "listen", "sing", "beat", "radio"]},
+          {"text": "Money", "banned": ["cash", "bank", "pay", "rich", "spend"]},
+          {"text": "Kitchen", "banned": ["cook", "food", "stove", "fridge", "room"]},
+          {"text": "Dog", "banned": ["bark", "pet", "puppy", "bone", "walk"]},
+          {"text": "Moon", "banned": ["night", "sky", "star", "full", "space"]},
+          {"text": "Shoes", "banned": ["feet", "wear", "laces", "sneakers", "walk"]},
+          {"text": "Movie", "banned": ["film", "cinema", "watch", "actor", "popcorn"]},
+          {"text": "Ice cream", "banned": ["cold", "cone", "sweet", "vanilla", "scoop"]},
+          {"text": "Traffic", "banned": ["cars", "road", "jam", "late", "lights"]},
+          {"text": "Holiday", "banned": ["vacation", "travel", "break", "trip", "relax"]},
+          {"text": "Selfie", "banned": ["photo", "camera", "picture", "phone", "pose"]},
+          {"text": "Library", "banned": ["books", "read", "quiet", "borrow", "study"]},
+          {"text": "Mirror", "banned": ["reflection", "glass", "look", "bathroom", "face"]},
+          {"text": "Grandmother", "banned": ["old", "family", "mother", "parent", "grandma"]},
+          {"text": "Bicycle", "banned": ["ride", "wheels", "pedal", "bike", "cycle"]},
+          {"text": "Bread", "banned": ["loaf", "bake", "toast", "sandwich", "slice"]},
+          {"text": "Fire", "banned": ["hot", "burn", "flame", "smoke", "camp"]},
+          {"text": "Superhero", "banned": ["power", "cape", "save", "villain", "fly"]}
+        ]
+      },
+      {
+        "cards": [
+          {"text": "Jollof rice", "banned": ["party", "tomato", "Ghana", "pepper", "cook"]},
+          {"text": "Generator", "banned": ["light", "NEPA", "fuel", "noise", "power"]},
+          {"text": "Okada", "banned": ["motorcycle", "bike", "ride", "helmet", "passenger"]},
+          {"text": "Owambe", "banned": ["party", "aso ebi", "spray", "dance", "Yoruba"]},
+          {"text": "Suya", "banned": ["meat", "pepper", "stick", "Hausa", "grill"]},
+          {"text": "Lagos", "banned": ["city", "traffic", "Nigeria", "island", "Eko"]},
+          {"text": "Hospital", "banned": ["doctor", "nurse", "sick", "bed", "ambulance"]},
+          {"text": "Bank", "banned": ["money", "account", "ATM", "loan", "save"]},
+          {"text": "Church", "banned": ["pray", "Sunday", "pastor", "God", "worship"]},
+          {"text": "Market", "banned": ["buy", "sell", "price", "trader", "shop"]},
+          {"text": "Rainbow", "banned": ["colours", "rain", "sky", "arch", "seven"]},
+          {"text": "Snake", "banned": ["bite", "poison", "slither", "reptile", "python"]},
+          {"text": "Lion", "banned": ["king", "roar", "jungle", "cat", "mane"]},
+          {"text": "Elephant", "banned": ["trunk", "big", "grey", "ivory", "tusk"]},
+          {"text": "Television", "banned": ["watch", "channel", "remote", "screen", "show"]},
+          {"text": "Christmas", "banned": ["December", "Santa", "Jesus", "gift", "tree"]},
+          {"text": "Exam", "banned": ["test", "study", "question", "pass", "school"]},
+          {"text": "Gym", "banned": ["exercise", "weights", "fit", "train", "muscle"]},
+          {"text": "Hair salon", "banned": ["braids", "stylist", "cut", "weave", "barber"]},
+          {"text": "Pilot", "banned": ["plane", "fly", "airport", "cockpit", "captain"]},
+          {"text": "Sun", "banned": ["hot", "sky", "light", "day", "shine"]},
+          {"text": "Coffee", "banned": ["drink", "cup", "morning", "caffeine", "tea"]},
+          {"text": "Toothbrush", "banned": ["teeth", "paste", "mouth", "clean", "morning"]},
+          {"text": "Passport", "banned": ["travel", "visa", "country", "airport", "photo"]},
+          {"text": "Hotel", "banned": ["room", "sleep", "travel", "bed", "check-in"]},
+          {"text": "Wi-Fi", "banned": ["internet", "password", "network", "connect", "data"]},
+          {"text": "Laptop", "banned": ["computer", "keyboard", "screen", "work", "type"]},
+          {"text": "Ambulance", "banned": ["hospital", "siren", "emergency", "sick", "vehicle"]},
+          {"text": "Camera", "banned": ["photo", "picture", "lens", "snap", "flash"]},
+          {"text": "Guitar", "banned": ["strings", "play", "music", "instrument", "strum"]},
+          {"text": "Ocean", "banned": ["sea", "water", "blue", "fish", "waves"]},
+          {"text": "Mosquito", "banned": ["bite", "malaria", "net", "insect", "buzz"]},
+          {"text": "Pineapple", "banned": ["fruit", "yellow", "spiky", "sweet", "juice"]},
+          {"text": "Garri", "banned": ["cassava", "soak", "eba", "water", "sugar"]},
+          {"text": "Puff-puff", "banned": ["dough", "fried", "sweet", "ball", "small chops"]},
+          {"text": "Zoo", "banned": ["animals", "cage", "lion", "visit", "keeper"]},
+          {"text": "Clock", "banned": ["time", "hour", "tick", "watch", "minute"]},
+          {"text": "Birthday cake", "banned": ["candles", "party", "sweet", "blow", "slice"]}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "forbidden-bible",
+    "game": "forbidden-words",
+    "title": "Bible",
+    "groups": ["church"],
+    "defaults": {"tier": "clean", "groups": ["church"]},
+    "sections": [
+      {
+        "cards": [
+          {"text": "Noah", "banned": ["ark", "flood", "animals", "rain", "boat"]},
+          {"text": "Moses", "banned": ["Red Sea", "Egypt", "commandments", "Pharaoh", "staff"]},
+          {"text": "David", "banned": ["Goliath", "king", "sling", "shepherd", "psalms"]},
+          {"text": "Christmas", "banned": ["Jesus", "birth", "December", "manger", "Santa"]},
+          {"text": "Easter", "banned": ["resurrection", "cross", "tomb", "risen", "egg"]},
+          {"text": "Prayer", "banned": ["pray", "God", "amen", "talk", "kneel"]},
+          {"text": "Choir", "banned": ["sing", "songs", "voices", "church", "hymn"]},
+          {"text": "Angel", "banned": ["wings", "heaven", "Gabriel", "halo", "messenger"]},
+          {"text": "Jonah", "banned": ["whale", "fish", "Nineveh", "swallowed", "three days"]},
+          {"text": "Eden", "banned": ["garden", "Adam", "Eve", "apple", "serpent"]},
+          {"text": "Disciples", "banned": ["twelve", "Peter", "followers", "Jesus", "apostles"]},
+          {"text": "Bethlehem", "banned": ["born", "town", "Jesus", "manger", "star"]},
+          {"text": "Tithe", "banned": ["ten", "percent", "offering", "money", "give"]},
+          {"text": "Psalms", "banned": ["David", "songs", "book", "23", "praise"]},
+          {"text": "Baptism", "banned": ["water", "John", "dip", "river", "wash"]}
+        ]
+      },
+      {
+        "cards": [
+          {"text": "Jerusalem", "banned": ["city", "temple", "Israel", "holy", "David"]},
+          {"text": "Goliath", "banned": ["giant", "David", "stone", "Philistine", "sling"]},
+          {"text": "Manna", "banned": ["bread", "heaven", "wilderness", "Israelites", "food"]},
+          {"text": "Ten Commandments", "banned": ["Moses", "law", "stone", "Sinai", "rules"]},
+          {"text": "Resurrection", "banned": ["Easter", "rise", "tomb", "Jesus", "dead"]},
+          {"text": "Shepherd", "banned": ["sheep", "flock", "staff", "David", "Psalm"]},
+          {"text": "Lazarus", "banned": ["dead", "raised", "Martha", "Mary", "tomb"]},
+          {"text": "Pharaoh", "banned": ["Egypt", "king", "Moses", "plague", "slaves"]},
+          {"text": "Holy Spirit", "banned": ["Pentecost", "dove", "God", "fire", "tongues"]},
+          {"text": "Sermon", "banned": ["preach", "pastor", "message", "Sunday", "pulpit"]},
+          {"text": "Hymn", "banned": ["sing", "song", "choir", "church", "praise"]},
+          {"text": "Ark", "banned": ["Noah", "boat", "flood", "animals", "rain"]},
+          {"text": "Zacchaeus", "banned": ["tree", "short", "tax", "Jesus", "climb"]},
+          {"text": "Prodigal Son", "banned": ["father", "lost", "return", "pigs", "brother"]},
+          {"text": "Offering", "banned": ["money", "church", "give", "basket", "tithe"]}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "forbidden-office",
+    "game": "forbidden-words",
+    "title": "Office",
+    "groups": ["office"],
+    "defaults": {"tier": "clean", "groups": ["office"]},
+    "sections": [
+      {
+        "cards": [
+          {"text": "Meeting", "banned": ["room", "discuss", "agenda", "team", "boring"]},
+          {"text": "Deadline", "banned": ["date", "due", "late", "time", "finish"]},
+          {"text": "Salary", "banned": ["pay", "money", "month", "earn", "raise"]},
+          {"text": "Email", "banned": ["inbox", "send", "mail", "reply", "message"]},
+          {"text": "Boss", "banned": ["manager", "head", "leader", "in charge", "report"]},
+          {"text": "Printer", "banned": ["paper", "ink", "print", "jam", "copy"]},
+          {"text": "Promotion", "banned": ["raise", "new role", "title", "move up", "senior"]},
+          {"text": "Laptop", "banned": ["computer", "screen", "keyboard", "work", "charge"]},
+          {"text": "Lunch break", "banned": ["eat", "food", "noon", "rest", "canteen"]},
+          {"text": "Spreadsheet", "banned": ["Excel", "cells", "rows", "columns", "numbers"]},
+          {"text": "Interview", "banned": ["job", "questions", "hire", "CV", "candidate"]},
+          {"text": "Weekend", "banned": ["Saturday", "Sunday", "rest", "off", "Friday"]}
+        ]
+      },
+      {
+        "cards": [
+          {"text": "Appraisal", "banned": ["review", "manager", "performance", "rating", "year"]},
+          {"text": "Payday", "banned": ["salary", "money", "month", "pay", "end"]},
+          {"text": "Coffee break", "banned": ["rest", "drink", "cup", "pause", "kitchen"]},
+          {"text": "Presentation", "banned": ["slides", "PowerPoint", "speak", "audience", "projector"]},
+          {"text": "Overtime", "banned": ["late", "extra", "hours", "work", "night"]},
+          {"text": "Resignation", "banned": ["quit", "leave", "letter", "job", "notice"]},
+          {"text": "Receptionist", "banned": ["front", "desk", "visitors", "phone", "welcome"]},
+          {"text": "Team building", "banned": ["games", "fun", "colleagues", "bonding", "trip"]},
+          {"text": "Annual leave", "banned": ["holiday", "days", "off", "vacation", "rest"]},
+          {"text": "Video call", "banned": ["Zoom", "camera", "mute", "online", "meeting"]},
+          {"text": "Password", "banned": ["login", "secret", "computer", "forgot", "reset"]},
+          {"text": "Office party", "banned": ["December", "celebrate", "dance", "colleagues", "end-of-year"]},
+          {"text": "Manager", "banned": ["boss", "lead", "team", "report", "in charge"]},
+          {"text": "Commute", "banned": ["traffic", "bus", "journey", "travel", "morning"]},
+          {"text": "Stapler", "banned": ["paper", "pin", "clip", "desk", "press"]}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "forbidden-party",
+    "game": "forbidden-words",
+    "title": "Party Night",
+    "groups": ["friends", "campus"],
+    "defaults": {"tier": "clean", "groups": ["friends", "campus"]},
+    "sections": [
+      {
+        "defaults": {"tier": "regular", "groups": ["friends", "campus"]},
+        "cards": [
+          {"text": "Crush", "banned": ["like", "love", "secret", "admire", "fancy"]},
+          {"text": "First date", "banned": ["dinner", "nervous", "meet", "romantic", "restaurant"]},
+          {"text": "Ex", "banned": ["former", "partner", "breakup", "old", "boyfriend"]},
+          {"text": "Dating app", "banned": ["swipe", "match", "Tinder", "profile", "online"]},
+          {"text": "Wedding ring", "banned": ["marry", "finger", "gold", "propose", "diamond"]},
+          {"text": "Valentine's Day", "banned": ["February", "love", "roses", "chocolate", "romantic"]},
+          {"text": "Hangover", "banned": ["drink", "headache", "morning", "party", "night"]},
+          {"text": "Ghosting", "banned": ["ignore", "disappear", "reply", "text", "vanish"]}
+        ]
+      },
+      {
+        "defaults": {"tier": "afterDark", "groups": ["friends", "campus"]},
+        "cards": [
+          {"text": "Kiss", "banned": ["lips", "mouth", "smooch", "peck", "French"]},
+          {"text": "Lingerie", "banned": ["underwear", "lace", "sexy", "bra", "wear"]},
+          {"text": "Hickey", "banned": ["neck", "bite", "mark", "love", "suck"]},
+          {"text": "One-night stand", "banned": ["hook-up", "stranger", "once", "night", "bed"]},
+          {"text": "Skinny-dipping", "banned": ["naked", "swim", "pool", "night", "clothes"]},
+          {"text": "Lap dance", "banned": ["sit", "lap", "dance", "chair", "strip"]},
+          {"text": "Seduce", "banned": ["tempt", "flirt", "attract", "sexy", "charm"]},
+          {"text": "Booty call", "banned": ["late", "night", "text", "come over", "hook-up"]},
+          {"text": "Massage", "banned": ["oil", "hands", "back", "relax", "rub"]},
+          {"text": "Honeymoon", "banned": ["wedding", "trip", "married", "couple", "hotel"]},
+          {"text": "Make-out", "banned": ["kiss", "snog", "couch", "lips", "car"]},
+          {"text": "Body count", "banned": ["number", "partners", "slept", "how many", "past"]},
+          {"text": "Strip poker", "banned": ["cards", "clothes", "game", "lose", "take off"]},
+          {"text": "Turn-on", "banned": ["attract", "sexy", "like", "excite", "desire"]},
+          {"text": "Sexting", "banned": ["text", "phone", "naughty", "message", "photo"]},
+          {"text": "Walk of shame", "banned": ["morning", "night", "clothes", "home", "after"]}
+        ]
+      }
+    ]
+  }
 ]

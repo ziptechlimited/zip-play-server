@@ -1,184 +1,248 @@
 [
- {
-  "id": "twentyq-ideas",
-  "game": "twenty-questions",
-  "title": "Ideas",
-  "groups": [
-   "*"
-  ],
-  "defaults": {
-   "tier": "clean",
-   "groups": [
-    "*"
-   ]
+  {
+    "id": "twentyq-ideas",
+    "game": "twenty-questions",
+    "title": "Ideas",
+    "groups": ["*"],
+    "defaults": {"tier": "clean", "groups": ["*"]},
+    "sections": [
+      {
+        "defaults": {"kind": "Animal"},
+        "cards": [
+          "Lion",
+          "Penguin",
+          "Giraffe",
+          "Octopus",
+          "Tortoise",
+          "Eagle"
+        ]
+      },
+      {
+        "defaults": {"kind": "Place"},
+        "cards": [
+          "Eiffel Tower",
+          "Beach",
+          "Airport",
+          "Hospital",
+          "The Moon",
+          "Library"
+        ]
+      },
+      {
+        "defaults": {"kind": "Thing"},
+        "cards": [
+          "Smartphone",
+          "Umbrella",
+          "Bicycle",
+          "Toothbrush",
+          "Guitar",
+          "Fridge"
+        ]
+      },
+      {
+        "defaults": {"kind": "Food"},
+        "cards": [
+          "Pizza",
+          "Rice",
+          "Chocolate",
+          "Mango",
+          "Ice cream",
+          "Pancakes"
+        ]
+      },
+      {
+        "defaults": {"kind": "Character"},
+        "cards": [
+          "Spider-Man",
+          "Cinderella",
+          "Batman",
+          "Mickey Mouse",
+          "Harry Potter"
+        ]
+      },
+      {
+        "defaults": {"kind": "Person"},
+        "cards": [
+          "Teacher",
+          "Pilot",
+          "Doctor",
+          "Footballer",
+          "Chef"
+        ]
+      },
+      {
+        "defaults": {"kind": "Animal"},
+        "cards": [
+          "Elephant",
+          "Crocodile",
+          "Chicken",
+          "Snail",
+          "Shark",
+          "Butterfly"
+        ]
+      },
+      {
+        "defaults": {"kind": "Place"},
+        "cards": [
+          "School",
+          "Market",
+          "Cinema",
+          "Desert",
+          "Zoo",
+          "Stadium"
+        ]
+      },
+      {
+        "defaults": {"kind": "Thing"},
+        "cards": [
+          "Television",
+          "Generator",
+          "Mirror",
+          "Clock",
+          "Football",
+          "Candle"
+        ]
+      },
+      {
+        "defaults": {"kind": "Food"},
+        "cards": [
+          "Jollof rice",
+          "Suya",
+          "Banana",
+          "Bread",
+          "Egg",
+          "Popcorn"
+        ]
+      },
+      {
+        "defaults": {"kind": "Character"},
+        "cards": [
+          "Superman",
+          "Shrek",
+          "SpongeBob",
+          "Elsa"
+        ]
+      },
+      {
+        "defaults": {"kind": "Person"},
+        "cards": [
+          "Nurse",
+          "Police officer",
+          "Farmer",
+          "Musician"
+        ]
+      }
+    ]
   },
-  "sections": [
-   {
-    "defaults": {
-     "kind": "Animal"
-    },
-    "cards": [
-     "Lion",
-     "Penguin",
-     "Giraffe",
-     "Octopus",
-     "Tortoise",
-     "Eagle"
+  {
+    "id": "twentyq-bible",
+    "game": "twenty-questions",
+    "title": "Bible",
+    "groups": ["church"],
+    "defaults": {"tier": "clean", "groups": ["church"]},
+    "sections": [
+      {
+        "defaults": {"kind": "Person"},
+        "cards": [
+          "Moses",
+          "Noah",
+          "Esther",
+          "Peter",
+          "Mary",
+          "David"
+        ]
+      },
+      {
+        "defaults": {"kind": "Place"},
+        "cards": [
+          "Bethlehem",
+          "Jerusalem",
+          "Garden of Eden",
+          "Red Sea"
+        ]
+      },
+      {
+        "defaults": {"kind": "Thing"},
+        "cards": [
+          "Noah's ark",
+          "Ten Commandments",
+          "Burning bush",
+          "Manna"
+        ]
+      },
+      {
+        "defaults": {"kind": "Person"},
+        "cards": [
+          "Abraham",
+          "Joseph",
+          "Daniel",
+          "Jonah",
+          "Paul",
+          "Ruth"
+        ]
+      },
+      {
+        "defaults": {"kind": "Place"},
+        "cards": [
+          "Egypt",
+          "Nazareth",
+          "Mount Sinai"
+        ]
+      },
+      {
+        "defaults": {"kind": "Thing"},
+        "cards": [
+          "Five loaves and two fish",
+          "Jacob's ladder",
+          "Crown of thorns"
+        ]
+      }
     ]
-   },
-   {
-    "defaults": {
-     "kind": "Place"
-    },
-    "cards": [
-     "Eiffel Tower",
-     "Beach",
-     "Airport",
-     "Hospital",
-     "The Moon",
-     "Library"
-    ]
-   },
-   {
-    "defaults": {
-     "kind": "Thing"
-    },
-    "cards": [
-     "Smartphone",
-     "Umbrella",
-     "Bicycle",
-     "Toothbrush",
-     "Guitar",
-     "Fridge"
-    ]
-   },
-   {
-    "defaults": {
-     "kind": "Food"
-    },
-    "cards": [
-     "Pizza",
-     "Rice",
-     "Chocolate",
-     "Mango",
-     "Ice cream",
-     "Pancakes"
-    ]
-   },
-   {
-    "defaults": {
-     "kind": "Character"
-    },
-    "cards": [
-     "Spider-Man",
-     "Cinderella",
-     "Batman",
-     "Mickey Mouse",
-     "Harry Potter"
-    ]
-   },
-   {
-    "defaults": {
-     "kind": "Person"
-    },
-    "cards": [
-     "Teacher",
-     "Pilot",
-     "Doctor",
-     "Footballer",
-     "Chef"
-    ]
-   }
-  ]
- },
- {
-  "id": "twentyq-bible",
-  "game": "twenty-questions",
-  "title": "Bible",
-  "groups": [
-   "church"
-  ],
-  "defaults": {
-   "tier": "clean",
-   "groups": [
-    "church"
-   ]
   },
-  "sections": [
-   {
-    "defaults": {
-     "kind": "Person"
-    },
-    "cards": [
-     "Moses",
-     "Noah",
-     "Esther",
-     "Peter",
-     "Mary",
-     "David"
+  {
+    "id": "twentyq-office",
+    "game": "twenty-questions",
+    "title": "Office",
+    "groups": ["office"],
+    "defaults": {"tier": "clean", "groups": ["office"]},
+    "sections": [
+      {
+        "defaults": {"kind": "Thing"},
+        "cards": [
+          "Stapler",
+          "Printer",
+          "Coffee machine",
+          "Laptop",
+          "Whiteboard"
+        ]
+      },
+      {
+        "defaults": {"kind": "Person"},
+        "cards": [
+          "Receptionist",
+          "Accountant",
+          "Boss",
+          "Intern"
+        ]
+      },
+      {
+        "defaults": {"kind": "Thing"},
+        "cards": [
+          "Calculator",
+          "Office chair",
+          "Email",
+          "Projector"
+        ]
+      },
+      {
+        "defaults": {"kind": "Person"},
+        "cards": [
+          "Manager",
+          "Security guard",
+          "Driver",
+          "IT support"
+        ]
+      }
     ]
-   },
-   {
-    "defaults": {
-     "kind": "Place"
-    },
-    "cards": [
-     "Bethlehem",
-     "Jerusalem",
-     "Garden of Eden",
-     "Red Sea"
-    ]
-   },
-   {
-    "defaults": {
-     "kind": "Thing"
-    },
-    "cards": [
-     "Noah's ark",
-     "Ten Commandments",
-     "Burning bush",
-     "Manna"
-    ]
-   }
-  ]
- },
- {
-  "id": "twentyq-office",
-  "game": "twenty-questions",
-  "title": "Office",
-  "groups": [
-   "office"
-  ],
-  "defaults": {
-   "tier": "clean",
-   "groups": [
-    "office"
-   ]
-  },
-  "sections": [
-   {
-    "defaults": {
-     "kind": "Thing"
-    },
-    "cards": [
-     "Stapler",
-     "Printer",
-     "Coffee machine",
-     "Laptop",
-     "Whiteboard"
-    ]
-   },
-   {
-    "defaults": {
-     "kind": "Person"
-    },
-    "cards": [
-     "Receptionist",
-     "Accountant",
-     "Boss",
-     "Intern"
-    ]
-   }
-  ]
- }
+  }
 ]

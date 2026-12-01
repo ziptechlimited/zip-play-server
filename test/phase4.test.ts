@@ -92,6 +92,17 @@ describe('accounts', () => {
 });
 
 describe('public rooms', () => {
+  it('mask swear words in nicknames, in public and Clean rooms only', async () => {
+    const pub = await room(['Sh1t Host', 'Fuuuck Guest'], { public: true, auth: hostToken });
+    const names = (await pub.host.until((v) => v.players.length === 2)).players.map((p) => p.name);
+    expect(names.some((n) => /sh1t|fuu+ck/i.test(n))).toBe(false);
+    expect(names[1]).toMatch(/Guest$/);
+    const clean = await room(['Ada', 'Sh1t Happens'], { tier: 'clean' });
+    expect((await clean.host.until((v) => v.players.length === 2)).players[1].name).toBe('**** Happens');
+    const regular = await room(['Ada', 'Sh1t Happens'], { tier: 'regular' });
+    expect((await regular.host.until((v) => v.players.length === 2)).players[1].name).toBe('Sh1t Happens');
+  });
+
   it('need a signed-in host, are always Clean, and are listed', async () => {
     const anon = await room(['Ada'], { public: true });
     expect(anon.created).toEqual({ ok: false, error: 'auth_required' });

@@ -2,7 +2,7 @@
 // these methods and broadcasts `viewFor` to every connected player afterwards.
 import { randomBytes, randomInt, randomUUID } from 'node:crypto';
 import {
-  GROUP_POLICY, REPORT_REASONS, ROOM_CODE_ALPHABET, ROOM_CODE_LENGTH, ROOM_GAMES, effectiveTier, maskStrings, normalizeCode,
+  GROUP_POLICY, REPORT_REASONS, ROOM_CODE_ALPHABET, ROOM_CODE_LENGTH, ROOM_GAMES, effectiveTier, maskStrings, maskText, normalizeCode,
   type GroupType, type MirrorView, type PublicRoomInfo, type RoomError, type RoomMode, type RoomView, type Session, type Tier,
 } from './shared/engine';
 import type { Config } from './config';
@@ -82,7 +82,7 @@ export class RoomManager {
     const requested = (['clean', 'regular', 'afterDark'] as Tier[]).includes(input.tier as Tier) ? (input.tier as Tier) : 'clean';
     const isPublic = input.isPublic === true;
     const tier = effectiveTier({ group, tier: requested, isPublic });
-    const player = this.newPlayer(name);
+    const player = this.newPlayer(isPublic || tier === 'clean' ? maskText(name) : name);
     const t = this.now();
     const room: Room = {
       code: this.newCode(), group, tier, hostId: player.id, players: [player], mode: 'lobby',
@@ -97,8 +97,10 @@ export class RoomManager {
   join(codeInput: unknown, nameInput: unknown): Result<{ room: Room; player: Player }> {
     const room = this.get(codeInput);
     if (!room) return fail('not_found');
-    const name = cleanName(nameInput);
-    if (!name) return fail('bad_name');
+    const cleaned = cleanName(nameInput);
+    if (!cleaned) return fail('bad_name');
+    // Nicknames are shown to everyone, so they're masked like game text.
+    const name = room.isPublic || room.tier === 'clean' ? maskText(cleaned) : cleaned;
     const same = room.players.find((p) => p.name.toLowerCase() === name.toLowerCase());
     if (same?.connected) return fail('name_taken');
     if (same) {

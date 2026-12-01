@@ -12,7 +12,8 @@
     "fixtures": "tsx scripts/gen-fixtures.ts && WRITE_VIEWS=1 vitest run test/server.test.ts",
     "sync": "node scripts/sync.mjs",
     "sync:check": "node scripts/sync.mjs --check",
-    "build": "esbuild src/index.ts --bundle --platform=node --format=esm --target=node22 --packages=external --outfile=dist/index.js"
+    "build": "esbuild src/index.ts --bundle --platform=node --format=esm --target=node22 --packages=external --outfile=dist/index.js",
+    "sounds": "tsx scripts/gen-sounds.ts"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",

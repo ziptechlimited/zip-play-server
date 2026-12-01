@@ -9,11 +9,12 @@ import type { Card, GameInfo } from '../src/shared/engine/types';
 import { ROOM_GAMES } from '../src/shared/engine/room';
 import { maskText } from '../src/shared/engine/moderation';
 import { decksFor } from '../src/shared/engine/content';
+import { roomPhaseSound } from '../src/shared/engine/sounds';
 import type { Deck, Session } from '../src/shared/engine/types';
 
 export interface Fixture {
   name: string;
-  engine: 'rng' | 'timedTeams' | 'deck' | 'scoreboard' | 'splitTeams' | 'spin' | 'mirrorTimed' | 'mirrorDeck' | 'room' | 'mask';
+  engine: 'rng' | 'timedTeams' | 'deck' | 'scoreboard' | 'splitTeams' | 'spin' | 'mirrorTimed' | 'mirrorDeck' | 'room' | 'mask' | 'decksFor' | 'roomSound';
   init: any;
   actions?: any[];
   expect?: unknown;
@@ -64,6 +65,8 @@ export function runFixture(f: Fixture): unknown {
     }
     case 'mask':
       return (f.init.texts as string[]).map((t) => maskText(t));
+    case 'roomSound':
+      return (f.init.cases as [string, { phase?: string } | null, Record<string, unknown> | null][]).map(([g, prev, next]) => roomPhaseSound(g, prev, next));
     case 'decksFor':
       return (f.init.sessions as Session[]).map((session) =>
         decksFor(f.init.decks as Deck[], f.init.gameId, session).map((d) => ({ id: d.id, cards: d.cards.map((c) => c.id) })));

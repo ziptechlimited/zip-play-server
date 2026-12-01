@@ -1,7 +1,7 @@
 {
- "code": "GMGZ",
+ "code": "GSQF",
  "me": {
-  "id": "749f9a78",
+  "id": "445d479b",
   "name": "Ada",
   "isHost": true
  },
@@ -9,19 +9,19 @@
  "tier": "regular",
  "players": [
   {
-   "id": "749f9a78",
+   "id": "445d479b",
    "name": "Ada",
    "connected": true,
    "isHost": true
   },
   {
-   "id": "8e318f2f",
+   "id": "d2358701",
    "name": "Bayo",
    "connected": true,
    "isHost": false
   },
   {
-   "id": "b6d3047f",
+   "id": "b5e6d15a",
    "name": "Chi",
    "connected": true,
    "isHost": false
@@ -32,14 +32,14 @@
  "game": {
   "phase": "reveal",
   "players": [
-   "749f9a78",
-   "8e318f2f",
-   "b6d3047f"
+   "445d479b",
+   "d2358701",
+   "b5e6d15a"
   ],
   "submitted": [
-   "749f9a78",
-   "8e318f2f",
-   "b6d3047f"
+   "445d479b",
+   "d2358701",
+   "b5e6d15a"
   ],
   "mine": {
    "statements": [
@@ -49,7 +49,7 @@
    ],
    "lie": 1
   },
-  "spotlight": "8e318f2f",
+  "spotlight": "445d479b",
   "spot": 0,
   "total": 3,
   "statements": [
@@ -58,24 +58,24 @@
    "I met a king"
   ],
   "lie": 1,
-  "myGuess": 1,
+  "myGuess": null,
   "guessed": [
-   "749f9a78",
-   "b6d3047f"
+   "d2358701",
+   "b5e6d15a"
   ],
   "guesses": {
-   "749f9a78": 1,
-   "b6d3047f": 1
+   "d2358701": 1,
+   "b5e6d15a": 1
   },
   "scores": {
-   "749f9a78": 1,
-   "8e318f2f": 0,
-   "b6d3047f": 1
+   "445d479b": 0,
+   "d2358701": 1,
+   "b5e6d15a": 1
   }
  },
  "mirror": null,
  "version": 12,
  "isPublic": false,
- "playId": "78495435-0c48-4853-892e-c05a7e48532a",
- "serverNow": 1796138128470
+ "playId": "53ec5989-18c4-4696-807b-5475d5e94049",
+ "serverNow": 1796139721406
 }

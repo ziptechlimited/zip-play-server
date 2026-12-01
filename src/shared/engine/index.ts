@@ -7,3 +7,4 @@ export * from './toolkit';
 export * from './room';
 export * from './mirror';
 export * from './moderation';
+export * from './sounds';
