@@ -4,7 +4,7 @@ import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { createApp } from '../src/app';
 import type { GoogleProfile } from '../src/auth';
 import { loadConfig } from '../src/config';
-import { cloudinaryPhotos, decodeImage, parseCloudinaryUrl } from '../src/photos';
+import { checkCloudinaryUrl, cloudinaryPhotos, decodeImage, parseCloudinaryUrl } from '../src/photos';
 import { RoomManager } from '../src/rooms';
 import { AVATARS, avatarPreset, defaultAvatar } from '../src/shared/engine';
 
@@ -71,6 +71,11 @@ describe('photos', () => {
   it('reads CLOUDINARY_URL', () => {
     expect(parseCloudinaryUrl('cloudinary://123:abc-DEF@my-cloud')).toEqual({ apiKey: '123', apiSecret: 'abc-DEF', cloudName: 'my-cloud' });
     expect(parseCloudinaryUrl('nonsense')).toBeNull();
+    // What people actually paste from the dashboard.
+    expect(parseCloudinaryUrl('CLOUDINARY_URL=cloudinary://123:abc@my-cloud')?.cloudName).toBe('my-cloud');
+    expect(parseCloudinaryUrl(' "cloudinary://123:abc@my-cloud" ')?.apiSecret).toBe('abc');
+    expect(checkCloudinaryUrl('cloudinary://123:<your_api_secret>@my-cloud').problem).toContain('placeholder');
+    expect(checkCloudinaryUrl('cloudinary://123@my-cloud').problem).toContain('must look like');
     expect(parseCloudinaryUrl(undefined)).toBeNull();
   });
 

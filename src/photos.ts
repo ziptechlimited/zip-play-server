@@ -17,10 +17,22 @@ export interface CloudinaryConfig {
   apiSecret: string;
 }
 
-/** CLOUDINARY_URL=cloudinary://<api_key>:<api_secret>@<cloud_name> (copied from the Cloudinary dashboard). */
+/**
+ * CLOUDINARY_URL=cloudinary://<api_key>:<api_secret>@<cloud_name> (copied from the Cloudinary dashboard).
+ * Forgiving about what people paste: a leading "CLOUDINARY_URL=", quotes, spaces.
+ */
 export function parseCloudinaryUrl(url: string | undefined): CloudinaryConfig | null {
-  const m = url?.trim().match(/^cloudinary:\/\/([^:]+):([^@]+)@([A-Za-z0-9_-]+)$/);
-  return m ? { apiKey: m[1], apiSecret: m[2], cloudName: m[3] } : null;
+  return checkCloudinaryUrl(url).config;
+}
+
+/** The parsed config, or why it can't be used (logged at startup; never includes the secret). */
+export function checkCloudinaryUrl(url: string | undefined): { config: CloudinaryConfig | null; problem: string | null } {
+  if (!url?.trim()) return { config: null, problem: null };
+  const v = url.trim().replace(/^CLOUDINARY_URL\s*=\s*/i, '').replace(/^["']|["']$/g, '').trim();
+  const m = v.match(/^cloudinary:\/\/([^:\s]+):([^@\s]+)@([A-Za-z0-9_-]+)\/?$/);
+  if (!m) return { config: null, problem: 'CLOUDINARY_URL must look like cloudinary://API_KEY:API_SECRET@CLOUD_NAME' };
+  if (/[<>]/.test(m[2])) return { config: null, problem: 'CLOUDINARY_URL still has the <your_api_secret> placeholder: put the real API secret in' };
+  return { config: { apiKey: m[1], apiSecret: m[2], cloudName: m[3] }, problem: null };
 }
 
 export interface PhotoStore {
