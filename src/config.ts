@@ -1,4 +1,5 @@
 import { randomBytes } from 'node:crypto';
+import { parseCloudinaryUrl, type CloudinaryConfig } from './photos';
 
 /** A web origin allowed to connect: exact, or a pattern like https://zipplay-*.vercel.app (previews). */
 export type Origin = string | RegExp;
@@ -24,6 +25,10 @@ export interface Config {
   maxPublicPlayers: number;
   jwtSecret: string;
   adminEmails: string[];
+  /** Photo uploads; unset = preset avatars only. */
+  cloudinary: CloudinaryConfig | null;
+  /** OAuth client ids whose Google ID tokens we accept; empty = Google sign-in off. */
+  googleClientIds: string[];
 }
 
 export function loadConfig(env = process.env): Config {
@@ -46,5 +51,7 @@ export function loadConfig(env = process.env): Config {
     // Dev only: a fresh secret per run (sign-ins reset on restart). Production must set JWT_SECRET.
     jwtSecret: env.JWT_SECRET || randomBytes(32).toString('hex'),
     adminEmails: (env.ADMIN_EMAILS ?? '').split(',').map((e) => e.trim().toLowerCase()).filter(Boolean),
+    cloudinary: parseCloudinaryUrl(env.CLOUDINARY_URL),
+    googleClientIds: (env.GOOGLE_CLIENT_IDS ?? '').split(',').map((e) => e.trim()).filter(Boolean),
   };
 }

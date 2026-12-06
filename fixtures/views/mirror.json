@@ -1,22 +1,25 @@
 {
- "code": "GFGF",
+ "code": "XQQZ",
  "me": {
-  "id": "df88b82b",
+  "id": "e495fd8f",
   "name": "Bayo",
+  "avatar": "a:cat",
   "isHost": false
  },
  "group": "friends",
  "tier": "regular",
  "players": [
   {
-   "id": "5e98df5d",
+   "id": "c2730d45",
    "name": "Ada",
+   "avatar": "a:robot",
    "connected": true,
    "isHost": true
   },
   {
-   "id": "df88b82b",
+   "id": "e495fd8f",
    "name": "Bayo",
+   "avatar": "a:cat",
    "connected": true,
    "isHost": false
   }
@@ -48,5 +51,5 @@
  "version": 5,
  "isPublic": false,
  "playId": null,
- "serverNow": 1796139721406
+ "serverNow": 1796513333561
 }

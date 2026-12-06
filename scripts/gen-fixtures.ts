@@ -288,6 +288,13 @@ const scenarios: Fixture[] = [
     ] },
   },
   {
+    name: 'avatars', engine: 'avatar',
+    init: {
+      seeds: ['', 'a', 'abc12345', 'f3e1c0d9', 'BCDF', 'Ünïcödé 🙂', 'player-with-a-much-longer-id-0123456789'],
+      refs: ['a:fox', 'a:party', 'a:nope', 'fox', 'https://res.cloudinary.com/x/image/upload/v1/a.jpg', null, 42],
+    },
+  },
+  {
     name: 'mask-profanity', engine: 'mask',
     init: { texts: ['What the fuck', 'sh1t happens', 'Shiiiit!', 'You are an ASS', 'classic glass assessment', 'grape juice',
       'Sussex', 'cocktail hour', 'Dickens', 'b!tch please', 'Scunthorpe', 'shiitake', 'sexy dance', 'nude beach', 'F*ck',

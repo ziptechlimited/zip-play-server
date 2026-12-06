@@ -2,7 +2,7 @@
 // these methods and broadcasts `viewFor` to every connected player afterwards.
 import { randomBytes, randomInt, randomUUID } from 'node:crypto';
 import {
-  GROUP_POLICY, REPORT_REASONS, ROOM_CODE_ALPHABET, ROOM_CODE_LENGTH, ROOM_GAMES, effectiveTier, maskStrings, maskText, normalizeCode,
+  GROUP_POLICY, REPORT_REASONS, avatarPreset, defaultAvatar, ROOM_CODE_ALPHABET, ROOM_CODE_LENGTH, ROOM_GAMES, effectiveTier, maskStrings, maskText, normalizeCode,
   type GroupType, type MirrorView, type PublicRoomInfo, type RoomError, type RoomMode, type RoomView, type Session, type Tier,
 } from './shared/engine';
 import type { Config } from './config';
@@ -12,6 +12,8 @@ import { cleanName } from './names';
 export interface Player {
   id: string;
   name: string;
+  /** Preset 'a:<id>' or an allowed photo URL (never a photo in public rooms). */
+  avatar: string;
   token: string;
   connected: boolean;
   socketId: string | null;
@@ -66,7 +68,16 @@ export class RoomManager {
   constructor(
     private config: Pick<Config, 'maxPlayers' | 'hostGraceMs' | 'idleRoomMs' | 'maxPublicPlayers'>,
     private now: () => number = Date.now,
+    /** Is this photo URL one we host (or Google's)? Others fall back to a preset. */
+    private photoAllowed: (url: unknown) => boolean = () => false,
   ) {}
+
+  /** Presets pass; photos only in private rooms and only from allowed hosts. */
+  private avatarFor(input: unknown, player: Player, isPublic: boolean): string {
+    if (avatarPreset(input)) return input as string;
+    if (!isPublic && this.photoAllowed(input)) return input as string;
+    return defaultAvatar(player.id);
+  }
 
   private maxPlayers(room: Room) {
     return room.isPublic ? Math.min(this.config.maxPlayers, this.config.maxPublicPlayers) : this.config.maxPlayers;
@@ -74,7 +85,7 @@ export class RoomManager {
 
   // ── Seats ────────────────────────────────────────────────────────────────
 
-  create(input: { name: unknown; group: unknown; tier: unknown; gameId?: unknown; isPublic?: boolean; hostUserId?: string | null }): Result<{ room: Room; player: Player }> {
+  create(input: { name: unknown; avatar?: unknown; group: unknown; tier: unknown; gameId?: unknown; isPublic?: boolean; hostUserId?: string | null }): Result<{ room: Room; player: Player }> {
     const name = cleanName(input.name);
     if (!name) return fail('bad_name');
     if (typeof input.group !== 'string' || !(input.group in GROUP_POLICY)) return fail('bad_request');
@@ -83,6 +94,7 @@ export class RoomManager {
     const isPublic = input.isPublic === true;
     const tier = effectiveTier({ group, tier: requested, isPublic });
     const player = this.newPlayer(isPublic || tier === 'clean' ? maskText(name) : name);
+    player.avatar = this.avatarFor(input.avatar, player, isPublic);
     const t = this.now();
     const room: Room = {
       code: this.newCode(), group, tier, hostId: player.id, players: [player], mode: 'lobby',
@@ -94,7 +106,7 @@ export class RoomManager {
     return { ok: true, room, player };
   }
 
-  join(codeInput: unknown, nameInput: unknown): Result<{ room: Room; player: Player }> {
+  join(codeInput: unknown, nameInput: unknown, avatarInput?: unknown): Result<{ room: Room; player: Player }> {
     const room = this.get(codeInput);
     if (!room) return fail('not_found');
     const cleaned = cleanName(nameInput);
@@ -106,10 +118,12 @@ export class RoomManager {
     if (same) {
       // Someone rejoining from a new device: give them their old seat back.
       same.token = randomBytes(18).toString('base64url');
+      if (avatarInput !== undefined) same.avatar = this.avatarFor(avatarInput, same, room.isPublic);
       return { ok: true, room, player: same };
     }
     if (room.players.length >= this.maxPlayers(room)) return fail('room_full');
     const player = this.newPlayer(name);
+    player.avatar = this.avatarFor(avatarInput, player, room.isPublic);
     room.players.push(player);
     this.syncGame(room);
     this.touch(room);
@@ -259,6 +273,7 @@ export class RoomManager {
         code: r.code,
         group: r.group,
         hostName: r.players.find((p) => p.id === r.hostId)?.name ?? 'Host',
+        hostAvatar: r.players.find((p) => p.id === r.hostId)?.avatar ?? defaultAvatar(r.code),
         players: r.players.length,
         maxPlayers: this.maxPlayers(r),
         gameId: r.gameId,
@@ -283,10 +298,10 @@ export class RoomManager {
     const me = room.players.find((p) => p.id === playerId)!;
     return {
       code: room.code,
-      me: { id: me.id, name: me.name, isHost: me.id === room.hostId },
+      me: { id: me.id, name: me.name, avatar: me.avatar, isHost: me.id === room.hostId },
       group: room.group,
       tier: room.tier,
-      players: room.players.map((p) => ({ id: p.id, name: p.name, connected: p.connected, isHost: p.id === room.hostId })),
+      players: room.players.map((p) => ({ id: p.id, name: p.name, avatar: p.avatar, connected: p.connected, isHost: p.id === room.hostId })),
       mode: room.mode,
       gameId: room.gameId,
       game: room.game ? ROOM_GAMES[room.game.id].view(room.game.state, playerId) : null,
@@ -339,6 +354,7 @@ export class RoomManager {
     room.playId ??= null;
     room.reports ??= {};
     for (const p of room.players) {
+      p.avatar ??= defaultAvatar(p.id);
       p.connected = false;
       p.socketId = null;
     }
@@ -382,7 +398,8 @@ export class RoomManager {
   }
 
   private newPlayer(name: string): Player {
-    return { id: randomUUID().slice(0, 8), name, token: randomBytes(18).toString('base64url'), connected: false, socketId: null, joinedAt: this.now() };
+    const id = randomUUID().slice(0, 8);
+    return { id, name, avatar: defaultAvatar(id), token: randomBytes(18).toString('base64url'), connected: false, socketId: null, joinedAt: this.now() };
   }
 
   private newCode(): string {

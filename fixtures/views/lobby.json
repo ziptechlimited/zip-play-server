@@ -1,28 +1,32 @@
 {
- "code": "RRTL",
+ "code": "BCTR",
  "me": {
-  "id": "c02dba55",
+  "id": "844f44db",
   "name": "Chi",
+  "avatar": "a:unicorn",
   "isHost": false
  },
  "group": "friends",
  "tier": "regular",
  "players": [
   {
-   "id": "b4f4b8cc",
+   "id": "2b2adf72",
    "name": "Ada",
+   "avatar": "a:dog",
    "connected": true,
    "isHost": true
   },
   {
-   "id": "eea81818",
+   "id": "23889805",
    "name": "Bayo",
+   "avatar": "a:shark",
    "connected": true,
    "isHost": false
   },
   {
-   "id": "c02dba55",
+   "id": "844f44db",
    "name": "Chi",
+   "avatar": "a:unicorn",
    "connected": true,
    "isHost": false
   }
@@ -34,5 +38,5 @@
  "version": 6,
  "isPublic": false,
  "playId": null,
- "serverNow": 1796139721406
+ "serverNow": 1796513333561
 }

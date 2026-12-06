@@ -1,28 +1,32 @@
 {
- "code": "GSQF",
+ "code": "PWHD",
  "me": {
-  "id": "445d479b",
+  "id": "a0f88edc",
   "name": "Ada",
+  "avatar": "a:octopus",
   "isHost": true
  },
  "group": "friends",
  "tier": "regular",
  "players": [
   {
-   "id": "445d479b",
+   "id": "a0f88edc",
    "name": "Ada",
+   "avatar": "a:octopus",
    "connected": true,
    "isHost": true
   },
   {
-   "id": "d2358701",
+   "id": "2cbbe864",
    "name": "Bayo",
+   "avatar": "a:robot",
    "connected": true,
    "isHost": false
   },
   {
-   "id": "b5e6d15a",
+   "id": "9b3ad394",
    "name": "Chi",
+   "avatar": "a:ghost",
    "connected": true,
    "isHost": false
   }
@@ -32,14 +36,14 @@
  "game": {
   "phase": "guess",
   "players": [
-   "445d479b",
-   "d2358701",
-   "b5e6d15a"
+   "a0f88edc",
+   "2cbbe864",
+   "9b3ad394"
   ],
   "submitted": [
-   "445d479b",
-   "d2358701",
-   "b5e6d15a"
+   "a0f88edc",
+   "2cbbe864",
+   "9b3ad394"
   ],
   "mine": {
    "statements": [
@@ -49,7 +53,7 @@
    ],
    "lie": 1
   },
-  "spotlight": "445d479b",
+  "spotlight": "9b3ad394",
   "spot": 0,
   "total": 3,
   "statements": [
@@ -62,14 +66,14 @@
   "guessed": [],
   "guesses": null,
   "scores": {
-   "445d479b": 0,
-   "d2358701": 0,
-   "b5e6d15a": 0
+   "a0f88edc": 0,
+   "2cbbe864": 0,
+   "9b3ad394": 0
   }
  },
  "mirror": null,
  "version": 10,
  "isPublic": false,
- "playId": "53ec5989-18c4-4696-807b-5475d5e94049",
- "serverNow": 1796139721406
+ "playId": "5b142fc1-ca4b-4a62-9a62-4ec8770b5ef9",
+ "serverNow": 1796513333561
 }

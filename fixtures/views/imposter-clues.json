@@ -1,34 +1,39 @@
 {
- "code": "TCJH",
+ "code": "DGMC",
  "me": {
-  "id": "f81718bd",
+  "id": "50d5b8ed",
   "name": "Ada",
+  "avatar": "a:monkey",
   "isHost": true
  },
  "group": "friends",
  "tier": "regular",
  "players": [
   {
-   "id": "f81718bd",
+   "id": "50d5b8ed",
    "name": "Ada",
+   "avatar": "a:monkey",
    "connected": true,
    "isHost": true
   },
   {
-   "id": "536a441c",
+   "id": "fb742c75",
    "name": "Bayo",
+   "avatar": "a:unicorn",
    "connected": true,
    "isHost": false
   },
   {
-   "id": "b36834c0",
+   "id": "4382fb29",
    "name": "Chi",
+   "avatar": "a:party",
    "connected": true,
    "isHost": false
   },
   {
-   "id": "0b3f27de",
+   "id": "ba861ec1",
    "name": "Dayo",
+   "avatar": "a:fox",
    "connected": true,
    "isHost": false
   }
@@ -39,30 +44,30 @@
   "phase": "clues",
   "round": 1,
   "players": [
-   "f81718bd",
-   "536a441c",
-   "b36834c0",
-   "0b3f27de"
+   "50d5b8ed",
+   "fb742c75",
+   "4382fb29",
+   "ba861ec1"
   ],
   "me": {
    "inRound": true,
    "role": "crew",
-   "word": "Tailor",
+   "word": "Footballer",
    "category": "Jobs",
    "ready": true,
    "vote": null
   },
   "ready": [
-   "f81718bd",
-   "536a441c",
-   "b36834c0",
-   "0b3f27de"
+   "50d5b8ed",
+   "fb742c75",
+   "4382fb29",
+   "ba861ec1"
   ],
   "turnOrder": [
-   "f81718bd",
-   "b36834c0",
-   "536a441c",
-   "0b3f27de"
+   "50d5b8ed",
+   "ba861ec1",
+   "fb742c75",
+   "4382fb29"
   ],
   "turn": 0,
   "clues": [],
@@ -75,10 +80,10 @@
   "imposterGuess": null,
   "imposterLeft": false,
   "scores": {
-   "f81718bd": 0,
-   "536a441c": 0,
-   "b36834c0": 0,
-   "0b3f27de": 0
+   "50d5b8ed": 0,
+   "fb742c75": 0,
+   "4382fb29": 0,
+   "ba861ec1": 0
   },
   "options": {
    "typedClues": false,
@@ -88,6 +93,6 @@
  "mirror": null,
  "version": 13,
  "isPublic": false,
- "playId": "a34ae5d2-10ae-4541-bbd9-9f2203c00ce0",
- "serverNow": 1796139721406
+ "playId": "bc950078-dd1e-47de-8137-ff1fc0e4e2bb",
+ "serverNow": 1796513333561
 }

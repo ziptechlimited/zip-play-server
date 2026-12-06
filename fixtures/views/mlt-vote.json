@@ -1,28 +1,32 @@
 {
- "code": "WNND",
+ "code": "KBXS",
  "me": {
-  "id": "e0261e5a",
+  "id": "da45647c",
   "name": "Ada",
+  "avatar": "a:butterfly",
   "isHost": true
  },
  "group": "church",
  "tier": "clean",
  "players": [
   {
-   "id": "e0261e5a",
+   "id": "da45647c",
    "name": "Ada",
+   "avatar": "a:butterfly",
    "connected": true,
    "isHost": true
   },
   {
-   "id": "281b4a53",
+   "id": "d8ba01ab",
    "name": "Bayo",
+   "avatar": "a:koala",
    "connected": true,
    "isHost": false
   },
   {
-   "id": "9dcc892d",
+   "id": "974bf9bf",
    "name": "Chi",
+   "avatar": "a:cool",
    "connected": true,
    "isHost": false
   }
@@ -34,23 +38,23 @@
   "round": 1,
   "rounds": 3,
   "players": [
-   "e0261e5a",
-   "281b4a53",
-   "9dcc892d"
+   "da45647c",
+   "d8ba01ab",
+   "974bf9bf"
   ],
-  "prompt": "Who is most likely to lose their phone today?",
+  "prompt": "Who is most likely to win an argument with a lawyer?",
   "myVote": null,
   "voted": [],
   "tally": null,
   "titles": {
-   "e0261e5a": 0,
-   "281b4a53": 0,
-   "9dcc892d": 0
+   "da45647c": 0,
+   "d8ba01ab": 0,
+   "974bf9bf": 0
   }
  },
  "mirror": null,
  "version": 7,
  "isPublic": false,
- "playId": "d666d3b1-cbca-4387-83e5-e72b970f5c74",
- "serverNow": 1796139721406
+ "playId": "9fc0c50c-3100-4186-91a9-a8073826322d",
+ "serverNow": 1796513333561
 }

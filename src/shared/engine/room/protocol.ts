@@ -7,6 +7,8 @@ export type RoomMode = 'lobby' | 'game' | 'mirror';
 export interface PlayerInfo {
   id: string;
   name: string;
+  /** 'a:<preset id>' or a photo URL (see avatars.ts). */
+  avatar: string;
   connected: boolean;
   isHost: boolean;
 }
@@ -30,7 +32,7 @@ export interface MirrorView {
 
 export interface RoomView {
   code: string;
-  me: { id: string; name: string; isHost: boolean };
+  me: { id: string; name: string; avatar: string; isHost: boolean };
   group: GroupType;
   tier: Tier;
   players: PlayerInfo[];
@@ -54,6 +56,8 @@ export interface PublicRoomInfo {
   code: string;
   group: GroupType;
   hostName: string;
+  /** Always a preset (public rooms never show photos). */
+  hostAvatar: string;
   players: number;
   maxPlayers: number;
   gameId: string | null;
@@ -96,8 +100,8 @@ export interface JoinResult {
 
 /** Client → server events and their payloads. Every event takes an ack callback. */
 export interface ClientEvents {
-  'room:create': { v: number; name: string; group: GroupType; tier: Tier; gameId?: string | null; public?: boolean; auth?: string };
-  'room:join': { v: number; code: string; name: string };
+  'room:create': { v: number; name: string; avatar?: string; group: GroupType; tier: Tier; gameId?: string | null; public?: boolean; auth?: string };
+  'room:join': { v: number; code: string; name: string; avatar?: string };
   'room:resume': { v: number; code: string; token: string };
   'room:leave': Record<string, never>;
   'room:kick': { playerId: string };

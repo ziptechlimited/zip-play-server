@@ -93,13 +93,13 @@ export function wireSockets(io: Server, rooms: RoomManager, store: RoomStore, de
       // Public rooms need a signed-in host; private rooms never do.
       const user = p.public === true ? await deps.auth.verify(p.auth) : null;
       if (p.public === true && !user) return { ok: false, error: 'auth_required' };
-      const res = rooms.create({ name: p.name, group: p.group, tier: p.tier, gameId: p.gameId, isPublic: !!user, hostUserId: user?.id ?? null });
+      const res = rooms.create({ name: p.name, avatar: p.avatar, group: p.group, tier: p.tier, gameId: p.gameId, isPublic: !!user, hostUserId: user?.id ?? null });
       return res.ok ? { ok: true, ...seat(res.room, res.player) } : res;
     });
 
     on('room:join', (p) => {
       if (tooOld(p)) return { ok: false, error: 'update_required' };
-      const res = rooms.join(p.code, p.name);
+      const res = rooms.join(p.code, p.name, p.avatar);
       return res.ok ? { ok: true, ...seat(res.room, res.player) } : res;
     });
 

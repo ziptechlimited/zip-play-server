@@ -140,5 +140,26 @@ describe('MongoDB stats and accounts', () => {
     expect((await auth.register({ email: 'ADMIN@x.co', password: 'longenough', name: 'Admin' })).ok).toBe(false);
     const login = await auth.login({ email: 'admin@x.co', password: 'longenough' });
     expect(login.ok && (await auth.verify(login.token))?.role).toBe('admin');
+
+    // Google accounts: several password-only users (googleId null) coexist
+    // with the unique googleId index; linking and profile edits persist.
+    const g = new Auth(mongoUsers(), 'secret'.repeat(8), [], Date.now, async (t) =>
+      t === 'tok' ? { sub: 'g-9', email: 'admin@x.co', emailVerified: true, name: 'A', picture: null, iat: 0 } : t === 'tok2' ? { sub: 'g-10', email: 'new@x.co', emailVerified: true, name: 'New Person', picture: null, iat: 0 } : null,
+    );
+    expect((await g.register({ email: 'second@x.co', password: 'longenough', name: 'Second' })).ok).toBe(true);
+    const linked = await g.googleSignIn('tok');
+    expect(linked.ok && linked.user).toMatchObject({ email: 'admin@x.co', google: true, hasPassword: true });
+    const fresh = await g.googleSignIn('tok2');
+    expect(fresh.ok && fresh.created && fresh.user).toMatchObject({ name: 'New Person', hasPassword: false });
+    const id = fresh.ok ? fresh.user.id : '';
+    await g.updateProfile(id, { avatar: 'a:fox' });
+    expect((await mongoUsers().byGoogleId('g-10'))?.avatar).toBe('a:fox');
+
+    const { mongoFeedback } = await import('../src/feedback');
+    const fb = mongoFeedback();
+    await fb.add({ id: 'f1', kind: 'bug', message: 'Crash', rating: null, contact: 'a@b.co', platform: 'ios', appVersion: '1.0.0', device: null, userId: id, userEmail: 'new@x.co', at });
+    expect(await fb.list(10, 'bug')).toEqual([expect.objectContaining({ id: 'f1', message: 'Crash', at })]);
+    await fb.forgetUser(id);
+    expect((await fb.list(10))[0]).toMatchObject({ userId: null, userEmail: null, contact: null });
   }, 60_000);
 });

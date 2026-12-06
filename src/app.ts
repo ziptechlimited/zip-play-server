@@ -3,7 +3,10 @@ import cors from 'cors';
 import express, { type NextFunction, type Request, type Response } from 'express';
 import { Server } from 'socket.io';
 import { GROUPS, normalizeCode, type GroupType } from './shared/engine';
-import { Auth, bearer, memoryUsers, type PublicUser, type UserStore } from './auth';
+import { randomUUID } from 'node:crypto';
+import { Auth, bearer, googleVerifier, memoryUsers, type GoogleVerifier, type PublicUser, type UserStore } from './auth';
+import { FEEDBACK_KINDS, memoryFeedback, parseFeedback, type FeedbackKind, type FeedbackStore } from './feedback';
+import { cloudinaryPhotos, type PhotoStore } from './photos';
 import type { Config } from './config';
 import { bundle } from './content';
 import { RateLimiter } from './ratelimit';
@@ -16,6 +19,13 @@ export interface Stores {
   rooms: RoomStore;
   stats: StatsStore;
   users: UserStore;
+  feedback: FeedbackStore;
+}
+
+/** Outside services, replaceable in tests. */
+export interface Services {
+  photos: PhotoStore;
+  google: GoogleVerifier | null;
 }
 
 const DAY = 86_400_000;
@@ -23,11 +33,14 @@ const RECS_TTL = 5 * 60_000;
 const gameIds = new Set(bundle.games.map((g) => g.id));
 const isGroup = (g: unknown): g is GroupType => typeof g === 'string' && (GROUPS as string[]).includes(g);
 
-export async function createApp(config: Config, stores: Partial<Stores> = {}, now: () => number = Date.now) {
+export async function createApp(config: Config, stores: Partial<Stores> = {}, now: () => number = Date.now, services: Partial<Services> = {}) {
   const store = stores.rooms ?? memoryStore;
   const stats = stores.stats ?? memoryStats();
-  const auth = new Auth(stores.users ?? memoryUsers(), config.jwtSecret, config.adminEmails, now);
-  const rooms = new RoomManager(config, now);
+  const feedback = stores.feedback ?? memoryFeedback();
+  const photos = services.photos ?? cloudinaryPhotos(config.cloudinary);
+  const google = services.google !== undefined ? services.google : await googleVerifier(config.googleClientIds);
+  const auth = new Auth(stores.users ?? memoryUsers(), config.jwtSecret, config.adminEmails, now, google, (u) => photos.allowed(u));
+  const rooms = new RoomManager(config, now, (u) => photos.allowed(u));
   for (const room of await store.load()) rooms.restore(room);
 
   // Online games are counted by the server itself (clients only report offline plays).
@@ -41,12 +54,19 @@ export async function createApp(config: Config, stores: Partial<Stores> = {}, no
   const app = express();
   app.set('trust proxy', 1); // Render/Vercel sit in front: rate limits use the real client IP
   app.use(cors({ origin: config.corsOrigins }));
+  // Photo uploads carry a resized image (~50 kB); everything else is small.
+  app.use('/uploads', express.json({ limit: '600kb' }));
   app.use(express.json({ limit: '64kb' }));
 
   const authLimit = new RateLimiter(10, 60_000, now);
   const statsLimit = new RateLimiter(30, 60_000, now);
+  const uploadLimit = new RateLimiter(8, 10 * 60_000, now);
+  const feedbackLimit = new RateLimiter(5, 10 * 60_000, now);
 
-  app.get('/health', (_req, res) => res.json({ ok: true, rooms: rooms.rooms.size }));
+  // `features` tells the apps whether to offer photo upload and Google sign-in.
+  app.get('/health', (_req, res) =>
+    res.json({ ok: true, rooms: rooms.rooms.size, features: { photos: photos.enabled, google: auth.googleEnabled } }),
+  );
 
   // Lets the join screen say "no such room" before asking for a name.
   app.get('/rooms/public', (req, res) => {
@@ -72,6 +92,12 @@ export async function createApp(config: Config, stores: Partial<Stores> = {}, no
     const r = await auth.login(req.body ?? {});
     res.status(r.ok ? 200 : 401).json(r);
   });
+  app.post('/auth/google', limited(authLimit), async (req, res) => {
+    const r = await auth.googleSignIn(req.body?.idToken);
+    res.status(r.ok ? (r.created ? 201 : 200) : r.error === 'google_unavailable' ? 503 : 401).json(r);
+  });
+  /** Signed-in user, or null (no error) for endpoints that work either way. */
+  const optionalUser = (req: Request) => auth.verify(bearer(req.headers.authorization));
   const signedIn = async (req: Request, res: Response, next: NextFunction) => {
     const user = await auth.verify(bearer(req.headers.authorization));
     if (!user) return res.status(401).json({ ok: false, error: 'unauthorized' });
@@ -81,10 +107,40 @@ export async function createApp(config: Config, stores: Partial<Stores> = {}, no
   const adminOnly = (_req: Request, res: Response, next: NextFunction) =>
     (res.locals.user as PublicUser).role === 'admin' ? next() : res.status(403).json({ ok: false, error: 'forbidden' });
   app.get('/auth/me', signedIn, (_req, res) => res.json({ ok: true, user: res.locals.user }));
+  // Display name and profile picture.
+  app.patch('/auth/me', limited(authLimit), signedIn, async (req, res) => {
+    const r = await auth.updateProfile((res.locals.user as PublicUser).id, req.body ?? {});
+    if (!r.ok) return res.status(400).json(r);
+    if (r.previousAvatar && r.previousAvatar !== r.user.avatar) void photos.remove(r.previousAvatar);
+    res.json({ ok: true, user: r.user });
+  });
   // Account deletion, from the apps and from the website's /account page.
   app.post('/auth/delete', limited(authLimit), signedIn, async (req, res) => {
-    const r = await auth.deleteAccount((res.locals.user as PublicUser).id, req.body?.password);
-    res.status(r.ok ? 200 : 401).json(r);
+    const user = res.locals.user as PublicUser;
+    const r = await auth.deleteAccount(user.id, { password: req.body?.password, googleIdToken: req.body?.googleIdToken });
+    if (!r.ok) return res.status(401).json(r);
+    void photos.remove(r.avatar); // a Google picture or older photo outside the user folder: no-op
+    void photos.removeUser(user.id);
+    await feedback.forgetUser(user.id).catch((e) => console.error('feedback unlink failed', e));
+    res.json({ ok: true });
+  });
+
+  // ── Photos ───────────────────────────────────────────────────────────────
+  // Guests may upload too (their photo is deleted after GUEST_PHOTO_DAYS).
+  app.post('/uploads/avatar', limited(uploadLimit), async (req, res) => {
+    const user = await optionalUser(req);
+    const r = await photos.upload(req.body?.image, { userId: user?.id ?? null });
+    res.status(r.ok ? 201 : r.error === 'photos_unavailable' ? 503 : 400).json(r);
+  });
+
+  // ── Feedback ─────────────────────────────────────────────────────────────
+  app.post('/feedback', limited(feedbackLimit), async (req, res) => {
+    const f = parseFeedback(req.body ?? {});
+    if (!f.ok) return res.status(400).json(f);
+    const user = await optionalUser(req);
+    const { ok: _ok, ...fields } = f;
+    await feedback.add({ id: randomUUID(), ...fields, userId: user?.id ?? null, userEmail: user?.email ?? null, at: now() });
+    res.status(201).json({ ok: true });
   });
 
   // ── Plays, likes, recommendations ────────────────────────────────────────
@@ -141,6 +197,10 @@ export async function createApp(config: Config, stores: Partial<Stores> = {}, no
   app.get('/admin/reports', signedIn, adminOnly, async (_req, res) => {
     res.json({ ok: true, reports: await stats.reports(100) });
   });
+  app.get('/admin/feedback', signedIn, adminOnly, async (req, res) => {
+    const kind = FEEDBACK_KINDS.includes(req.query.kind as FeedbackKind) ? (req.query.kind as FeedbackKind) : undefined;
+    res.json({ ok: true, feedback: await feedback.list(200, kind) });
+  });
 
   const httpServer = createServer(app);
   const io = new Server(httpServer, { cors: { origin: config.corsOrigins }, maxHttpBufferSize: 64_000 });
@@ -151,6 +211,13 @@ export async function createApp(config: Config, stores: Partial<Stores> = {}, no
     changed.forEach(broadcast);
     removed.forEach((r) => store.remove(r.code));
   }, 15_000);
+  // Old guest photos: shortly after boot, then daily.
+  const photoSweep = () =>
+    photos
+      .sweepGuests(now())
+      .then((n) => n && console.log(`deleted ${n} old guest photos`))
+      .catch((e) => console.error('photo sweep failed', e));
+  const photoTimers = photos.enabled ? [setTimeout(photoSweep, 60_000), setInterval(photoSweep, 86_400_000)] : [];
 
   return {
     rooms,
@@ -158,9 +225,11 @@ export async function createApp(config: Config, stores: Partial<Stores> = {}, no
     httpServer,
     auth,
     stats,
+    feedback,
     listen: (port: number) => new Promise<number>((resolve) => httpServer.listen(port, () => resolve((httpServer.address() as { port: number }).port))),
     close: async () => {
       clearInterval(sweeper);
+      photoTimers.forEach((t) => clearTimeout(t));
       io.close();
       await store.close();
     },

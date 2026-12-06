@@ -10,11 +10,12 @@ import { ROOM_GAMES } from '../src/shared/engine/room';
 import { maskText } from '../src/shared/engine/moderation';
 import { decksFor } from '../src/shared/engine/content';
 import { roomPhaseSound } from '../src/shared/engine/sounds';
+import { avatarPreset, defaultAvatar } from '../src/shared/engine/avatars';
 import type { Deck, Session } from '../src/shared/engine/types';
 
 export interface Fixture {
   name: string;
-  engine: 'rng' | 'timedTeams' | 'deck' | 'scoreboard' | 'splitTeams' | 'spin' | 'mirrorTimed' | 'mirrorDeck' | 'room' | 'mask' | 'decksFor' | 'roomSound';
+  engine: 'rng' | 'timedTeams' | 'deck' | 'scoreboard' | 'splitTeams' | 'spin' | 'mirrorTimed' | 'mirrorDeck' | 'room' | 'mask' | 'decksFor' | 'roomSound' | 'avatar';
   init: any;
   actions?: any[];
   expect?: unknown;
@@ -63,6 +64,12 @@ export function runFixture(f: Fixture): unknown {
       }
       return { state, views: Object.fromEntries(roster.map((p) => [p.id, def.view(state, p.id)])) };
     }
+    case 'avatar':
+      // Default preset per seed, and what each ref resolves to.
+      return {
+        defaults: (f.init.seeds as string[]).map((seed) => defaultAvatar(seed)),
+        presets: (f.init.refs as unknown[]).map((r) => avatarPreset(r)),
+      };
     case 'mask':
       return (f.init.texts as string[]).map((t) => maskText(t));
     case 'roomSound':

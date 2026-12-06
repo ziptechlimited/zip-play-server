@@ -1,0 +1,52 @@
+{
+ "name": "avatars",
+ "engine": "avatar",
+ "init": {
+  "seeds": [
+   "",
+   "a",
+   "abc12345",
+   "f3e1c0d9",
+   "BCDF",
+   "Ünïcödé 🙂",
+   "player-with-a-much-longer-id-0123456789"
+  ],
+  "refs": [
+   "a:fox",
+   "a:party",
+   "a:nope",
+   "fox",
+   "https://res.cloudinary.com/x/image/upload/v1/a.jpg",
+   null,
+   42
+  ]
+ },
+ "expect": {
+  "defaults": [
+   "a:chick",
+   "a:octopus",
+   "a:panda",
+   "a:koala",
+   "a:koala",
+   "a:butterfly",
+   "a:rabbit"
+  ],
+  "presets": [
+   {
+    "id": "fox",
+    "emoji": "🦊",
+    "bg": "#FDBA74"
+   },
+   {
+    "id": "party",
+    "emoji": "🥳",
+    "bg": "#F9A8D4"
+   },
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ }
+}

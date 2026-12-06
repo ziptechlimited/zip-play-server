@@ -8,3 +8,4 @@ export * from './room';
 export * from './mirror';
 export * from './moderation';
 export * from './sounds';
+export * from './avatars';

@@ -126,6 +126,38 @@ If the server was set up before host accounts existed, add these on Render under
 
 Then sign up on the website with an admin email and open `/admin`.
 
+## Profile photos, Google sign-in and feedback (optional)
+
+All three are off until configured; the apps hide what isn't available
+(`GET /health` reports `features.photos` and `features.google`).
+
+**Photos (Cloudinary).** Create a free account at cloudinary.com, open
+**Settings → API Keys**, and copy the **API environment variable**
+(`cloudinary://API_KEY:API_SECRET@CLOUD_NAME`; replace the `<your_api_secret>`
+placeholder with the real secret). On Render set `CLOUDINARY_URL` to it.
+All photos go in the Media Library folder `Zipplay/profile-pictures` (`PHOTO_FOLDER`
+in `src/photos.ts`): `g-…` are guests' (deleted after 30 days), `u-<account id>-…`
+belong to accounts (deleted with the account).
+
+**Google sign-in.** In Google Cloud Console (same Google account as Play Console):
+1. Create a project, then **Google Auth Platform → Branding**: app name ZipPlay, support email,
+   logo, home page `https://zipplay.ziptechlimited.com`, privacy `…/privacy`, terms `…/terms`,
+   authorised domain `ziptechlimited.com`. **Audience**: External, then **Publish app**.
+   Only the basic scopes (email, profile, openid) are used, so no verification is needed.
+2. **Clients → Create client → Web application**: authorised JavaScript origins
+   `https://zipplay.ziptechlimited.com` and `http://localhost:5173`. Copy its client id.
+3. **Create client → Android**, package `com.ziptech.zipplay`, once per SHA-1:
+   the upload key `48:FA:53:B5:08:FA:77:6D:AD:F5:61:E3:88:CD:65:66:31:1B:72:BD`, the
+   **app signing key** from Play Console → Test and release → App integrity, and (for
+   local debug builds) your debug key (`keytool -list -v -keystore ~/.android/debug.keystore -storepass android`).
+   No id from these is pasted anywhere; Google matches the package and SHA-1.
+4. Put the **Web** client id in: Render `GOOGLE_CLIENT_IDS`, Vercel `VITE_GOOGLE_CLIENT_ID`
+   (redeploy), and `mobile/config/production.json` `GOOGLE_SERVER_CLIENT_ID`, then rebuild the app.
+5. iOS later: create an **iOS** client, add its id to `GOOGLE_CLIENT_IDS` and
+   `GOOGLE_IOS_CLIENT_ID`, and its reversed id as a URL scheme in `ios/Runner/Info.plist`.
+
+**Feedback** needs nothing: it's stored in MongoDB and listed on `/admin` for `ADMIN_EMAILS`.
+
 ## Updating
 
 - **Website or server change:** push to the repo's main branch, and Vercel and Render deploy automatically.

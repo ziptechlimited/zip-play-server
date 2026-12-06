@@ -14,3 +14,10 @@ MAX_PLAYERS=50
 # JWT_SECRET=
 # Accounts with these emails see the /admin stats dashboard (comma-separated)
 # ADMIN_EMAILS=you@ziptech.example
+# Profile photos (optional; without it players pick preset avatars only).
+# Cloudinary dashboard → API Keys → "API environment variable".
+# CLOUDINARY_URL=cloudinary://API_KEY:API_SECRET@CLOUD_NAME
+# Google sign-in (optional): OAuth client ids from Google Cloud Console,
+# comma-separated: the Web client id (used by the website AND the Android app)
+# plus the iOS client id when there is one.
+# GOOGLE_CLIENT_IDS=1234-abc.apps.googleusercontent.com
