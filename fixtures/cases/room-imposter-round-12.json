@@ -278,11 +278,13 @@
     "chi"
    ],
    "turn": 0,
+   "clueRound": 1,
    "clues": [],
    "votes": {},
    "accused": null,
    "caught": null,
    "imposterGuess": null,
+   "guessText": null,
    "imposterLeft": false,
    "scores": {
     "ada": 1,
@@ -347,6 +349,7 @@
      "chi"
     ],
     "turn": 0,
+    "clueRound": 1,
     "clues": [],
     "voted": [],
     "votes": null,
@@ -355,6 +358,8 @@
     "imposterId": null,
     "word": null,
     "imposterGuess": null,
+    "guessText": null,
+    "canJudge": false,
     "imposterLeft": false,
     "scores": {
      "ada": 1,
@@ -392,6 +397,7 @@
      "chi"
     ],
     "turn": 0,
+    "clueRound": 1,
     "clues": [],
     "voted": [],
     "votes": null,
@@ -400,6 +406,8 @@
     "imposterId": null,
     "word": null,
     "imposterGuess": null,
+    "guessText": null,
+    "canJudge": false,
     "imposterLeft": false,
     "scores": {
      "ada": 1,
@@ -437,6 +445,7 @@
      "chi"
     ],
     "turn": 0,
+    "clueRound": 1,
     "clues": [],
     "voted": [],
     "votes": null,
@@ -445,6 +454,8 @@
     "imposterId": null,
     "word": null,
     "imposterGuess": null,
+    "guessText": null,
+    "canJudge": false,
     "imposterLeft": false,
     "scores": {
      "ada": 1,
@@ -482,6 +493,7 @@
      "chi"
     ],
     "turn": 0,
+    "clueRound": 1,
     "clues": [],
     "voted": [],
     "votes": null,
@@ -490,6 +502,8 @@
     "imposterId": null,
     "word": null,
     "imposterGuess": null,
+    "guessText": null,
+    "canJudge": false,
     "imposterLeft": false,
     "scores": {
      "ada": 1,

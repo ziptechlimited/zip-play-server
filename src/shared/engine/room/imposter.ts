@@ -17,11 +17,15 @@ export interface ImposterState {
   ready: string[];
   turnOrder: string[];
   turn: number;
-  clues: { by: string; text: string | null }[];
+  /** Which round of clues is being given (1, then 2 after "another round"…). */
+  clueRound: number;
+  clues: ImposterClue[];
   votes: Record<string, string>;
   accused: string | null;
   caught: boolean | null;
   imposterGuess: 'right' | 'wrong' | null;
+  /** What the caught imposter typed as their guess (remote play), if anything. */
+  guessText: string | null;
   imposterLeft: boolean;
   scores: Record<string, number>;
   deck: { word: string; category: string }[];
@@ -29,6 +33,14 @@ export interface ImposterState {
   cursor: number;
   rng: number;
   options: { typedClues: boolean; imposterSeesCategory: boolean };
+}
+
+export interface ImposterClue {
+  by: string;
+  /** Typed clue, or null when it was said out loud. */
+  text: string | null;
+  /** Clue round it was given in (1-based). */
+  round: number;
 }
 
 export type ImposterAction =
@@ -40,6 +52,7 @@ export type ImposterAction =
   | { type: 'moreClues' }
   | { type: 'vote'; target: string }
   | { type: 'closeVote' }
+  | { type: 'guessWord'; text?: string }
   | { type: 'imposterGuess'; right: boolean }
   | { type: 'nextRound' };
 
@@ -67,11 +80,13 @@ function newRound(s: ImposterState, players: string[]): ImposterState {
     ready: [],
     turnOrder: turns.items,
     turn: 0,
+    clueRound: 1,
     clues: [],
     votes: {},
     accused: null,
     caught: null,
     imposterGuess: null,
+    guessText: null,
     imposterLeft: false,
     order,
     cursor: cursor + 1,
@@ -106,8 +121,8 @@ export const imposter: RoomGameDef<ImposterState, ImposterAction> = {
     const players = ids(ctx.players);
     const base: ImposterState = {
       phase: 'reveal', round: 0, roster: players, players, imposterId: '', word: '', category: '',
-      ready: [], turnOrder: [], turn: 0, clues: [], votes: {}, accused: null, caught: null, imposterGuess: null,
-      imposterLeft: false, scores: Object.fromEntries(players.map((p) => [p, 0])), deck, order: shuffled.items,
+      ready: [], turnOrder: [], turn: 0, clueRound: 1, clues: [], votes: {}, accused: null, caught: null, imposterGuess: null,
+      guessText: null, imposterLeft: false, scores: Object.fromEntries(players.map((p) => [p, 0])), deck, order: shuffled.items,
       cursor: 0, rng: shuffled.state,
       options: {
         typedClues: ctx.options.typedClues === true,
@@ -129,7 +144,7 @@ export const imposter: RoomGameDef<ImposterState, ImposterAction> = {
         if (s.phase !== 'clues' || s.turnOrder[s.turn] !== by) return s;
         const text = typeof a.text === 'string' ? a.text.trim().slice(0, MAX_CLUE) || null : null;
         if (s.options.typedClues && !text) return s;
-        return settle({ ...s, clues: [...s.clues, { by, text }], turn: s.turn + 1 });
+        return settle({ ...s, clues: [...s.clues, { by, text, round: s.clueRound }], turn: s.turn + 1 });
       }
       case 'skipClue':
         if (!isHost || s.phase !== 'clues') return s;
@@ -137,15 +152,22 @@ export const imposter: RoomGameDef<ImposterState, ImposterAction> = {
       case 'startVote':
         return isHost && s.phase === 'clues' ? { ...s, phase: 'vote' } : s;
       case 'moreClues':
-        return isHost && s.phase === 'vote' ? { ...s, phase: 'clues', turn: 0, votes: {} } : s;
+        return isHost && s.phase === 'vote' ? { ...s, phase: 'clues', turn: 0, clueRound: s.clueRound + 1, votes: {} } : s;
       case 'vote':
         if (s.phase !== 'vote' || !inRound || a.target === by || !s.players.includes(a.target)) return s;
         return settle({ ...s, votes: { ...s.votes, [by]: a.target } });
       case 'closeVote':
         return isHost && s.phase === 'vote' && Object.keys(s.votes).length > 0 ? finishVote(s) : s;
+      case 'guessWord': {
+        // The caught imposter may type their guess (handy when playing remotely).
+        if (s.phase !== 'guess' || by !== s.imposterId) return s;
+        const text = typeof a.text === 'string' ? a.text.trim().slice(0, MAX_CLUE) || null : null;
+        return text ? { ...s, guessText: text } : s;
+      }
       case 'imposterGuess': {
-        // Only the host judges the imposter's spoken guess; the imposter can't self-award.
-        if (s.phase !== 'guess' || !isHost) return s;
+        // The crew judges the guess: the host, or any player in the round, but
+        // never the imposter (even when the imposter is the host).
+        if (s.phase !== 'guess' || by === s.imposterId || !(isHost || inRound)) return s;
         const scores = { ...s.scores };
         if (a.right) scores[s.imposterId] = (scores[s.imposterId] ?? 0) + 1;
         else for (const p of s.players) if (p !== s.imposterId) scores[p] = (scores[p] ?? 0) + 1;
@@ -187,6 +209,8 @@ export const imposter: RoomGameDef<ImposterState, ImposterAction> = {
     const inRound = s.players.includes(me);
     const isImposter = me === s.imposterId;
     const over = s.phase === 'result' || s.phase === 'guess';
+    // While the caught imposter is guessing, everyone but them may see the word.
+    const wordShown = s.phase === 'result' || (s.phase === 'guess' && !isImposter);
     return {
       phase: s.phase,
       round: s.round,
@@ -202,14 +226,17 @@ export const imposter: RoomGameDef<ImposterState, ImposterAction> = {
       ready: s.ready,
       turnOrder: s.turnOrder,
       turn: s.turn,
+      clueRound: s.clueRound,
       clues: s.clues,
       voted: Object.keys(s.votes),
       votes: over ? s.votes : null,
       accused: s.accused,
       caught: s.caught,
       imposterId: over ? s.imposterId : null,
-      word: over ? s.word : null,
+      word: wordShown ? s.word : null,
       imposterGuess: s.imposterGuess,
+      guessText: s.guessText,
+      canJudge: s.phase === 'guess' && !isImposter && inRound,
       imposterLeft: s.imposterLeft,
       scores: s.scores,
       options: s.options,
@@ -225,7 +252,8 @@ export interface ImposterView {
   ready: string[];
   turnOrder: string[];
   turn: number;
-  clues: { by: string; text: string | null }[];
+  clueRound: number;
+  clues: ImposterClue[];
   voted: string[];
   votes: Record<string, string> | null;
   accused: string | null;
@@ -233,6 +261,9 @@ export interface ImposterView {
   imposterId: string | null;
   word: string | null;
   imposterGuess: 'right' | 'wrong' | null;
+  guessText: string | null;
+  /** This player may mark the imposter's guess right or wrong (crew in the round; the host is checked separately). */
+  canJudge: boolean;
   imposterLeft: boolean;
   scores: Record<string, number>;
   options: { typedClues: boolean; imposterSeesCategory: boolean };

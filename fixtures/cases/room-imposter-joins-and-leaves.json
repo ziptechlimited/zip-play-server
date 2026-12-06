@@ -289,20 +289,24 @@
     "dayo"
    ],
    "turn": 2,
+   "clueRound": 1,
    "clues": [
     {
      "by": "ada",
-     "text": null
+     "text": null,
+     "round": 1
     },
     {
      "by": "bayo",
-     "text": null
+     "text": null,
+     "round": 1
     }
    ],
    "votes": {},
    "accused": null,
    "caught": null,
    "imposterGuess": null,
+   "guessText": null,
    "imposterLeft": true,
    "scores": {
     "ada": 0,
@@ -369,14 +373,17 @@
      "dayo"
     ],
     "turn": 2,
+    "clueRound": 1,
     "clues": [
      {
       "by": "ada",
-      "text": null
+      "text": null,
+      "round": 1
      },
      {
       "by": "bayo",
-      "text": null
+      "text": null,
+      "round": 1
      }
     ],
     "voted": [],
@@ -386,6 +393,8 @@
     "imposterId": "bayo",
     "word": "Beach",
     "imposterGuess": null,
+    "guessText": null,
+    "canJudge": false,
     "imposterLeft": true,
     "scores": {
      "ada": 0,
@@ -425,14 +434,17 @@
      "dayo"
     ],
     "turn": 2,
+    "clueRound": 1,
     "clues": [
      {
       "by": "ada",
-      "text": null
+      "text": null,
+      "round": 1
      },
      {
       "by": "bayo",
-      "text": null
+      "text": null,
+      "round": 1
      }
     ],
     "voted": [],
@@ -442,6 +454,8 @@
     "imposterId": "bayo",
     "word": "Beach",
     "imposterGuess": null,
+    "guessText": null,
+    "canJudge": false,
     "imposterLeft": true,
     "scores": {
      "ada": 0,
@@ -481,14 +495,17 @@
      "dayo"
     ],
     "turn": 2,
+    "clueRound": 1,
     "clues": [
      {
       "by": "ada",
-      "text": null
+      "text": null,
+      "round": 1
      },
      {
       "by": "bayo",
-      "text": null
+      "text": null,
+      "round": 1
      }
     ],
     "voted": [],
@@ -498,6 +515,8 @@
     "imposterId": "bayo",
     "word": "Beach",
     "imposterGuess": null,
+    "guessText": null,
+    "canJudge": false,
     "imposterLeft": true,
     "scores": {
      "ada": 0,
@@ -537,14 +556,17 @@
      "dayo"
     ],
     "turn": 2,
+    "clueRound": 1,
     "clues": [
      {
       "by": "ada",
-      "text": null
+      "text": null,
+      "round": 1
      },
      {
       "by": "bayo",
-      "text": null
+      "text": null,
+      "round": 1
      }
     ],
     "voted": [],
@@ -554,6 +576,8 @@
     "imposterId": "bayo",
     "word": "Beach",
     "imposterGuess": null,
+    "guessText": null,
+    "canJudge": false,
     "imposterLeft": true,
     "scores": {
      "ada": 0,

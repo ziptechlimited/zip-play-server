@@ -146,8 +146,19 @@ describe('imposter over sockets', () => {
     }
     g = (await host.until((v) => (v.game as any).phase === 'guess')).game as any;
     expect(g.imposterId).toBe(impId);
-    expect(g.word).toBeTruthy();
-    await host.emit('game:action', { action: { type: 'imposterGuess', right: false } });
+    // The caught imposter still can't see the word, and can't judge their own guess.
+    const impClient = all.find((c) => c.view!.me.id === impId)!;
+    const crewClient = all.find((c) => c.view!.me.id !== impId)!;
+    const impView = (await impClient.until((v) => (v.game as any).phase === 'guess')).game as any;
+    expect(impView.word).toBeNull();
+    expect(impView.canJudge).toBe(false);
+    const crewView = (await crewClient.until((v) => (v.game as any).phase === 'guess')).game as any;
+    expect(crewView.word).toBeTruthy();
+    expect(crewView.canJudge).toBe(true);
+    await impClient.emit('game:action', { action: { type: 'guessWord', text: 'pizza?' } });
+    await impClient.emit('game:action', { action: { type: 'imposterGuess', right: true } });
+    expect(((await crewClient.until((v) => (v.game as any).guessText === 'pizza?')).game as any).phase).toBe('guess');
+    await crewClient.emit('game:action', { action: { type: 'imposterGuess', right: false } });
     const done = await host.until((v) => (v.game as any).phase === 'result');
     saveView('imposter-result', done);
     expect((done.game as any).scores[impId]).toBe(0);

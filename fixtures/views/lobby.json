@@ -1,32 +1,32 @@
 {
- "code": "BCTR",
+ "code": "CLRG",
  "me": {
-  "id": "844f44db",
+  "id": "267b1cf3",
   "name": "Chi",
-  "avatar": "a:unicorn",
+  "avatar": "a:dragon",
   "isHost": false
  },
  "group": "friends",
  "tier": "regular",
  "players": [
   {
-   "id": "2b2adf72",
+   "id": "f918991d",
    "name": "Ada",
-   "avatar": "a:dog",
+   "avatar": "a:cool",
    "connected": true,
    "isHost": true
   },
   {
-   "id": "23889805",
+   "id": "614cca8b",
    "name": "Bayo",
-   "avatar": "a:shark",
+   "avatar": "a:frog",
    "connected": true,
    "isHost": false
   },
   {
-   "id": "844f44db",
+   "id": "267b1cf3",
    "name": "Chi",
-   "avatar": "a:unicorn",
+   "avatar": "a:dragon",
    "connected": true,
    "isHost": false
   }
@@ -38,5 +38,5 @@
  "version": 6,
  "isPublic": false,
  "playId": null,
- "serverNow": 1796513333561
+ "serverNow": 1796570044517
 }

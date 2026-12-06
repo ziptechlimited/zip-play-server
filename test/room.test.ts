@@ -63,6 +63,55 @@ describe('imposter', () => {
     expect(s.scores[imp]).toBe(0);
   });
 
+  it('a host who is the imposter never sees the word and cannot judge their own guess', () => {
+    let seed = 1;
+    while (start(seed).imposterId !== 'ada') seed++;
+    let s = toVote(start(seed));
+    const crew = s.players.filter((p) => p !== 'ada');
+    s = play(imposter, s, [...crew.map((p) => [p, { type: 'vote', target: 'ada' }] as [string, any]), ['ada', { type: 'vote', target: crew[0] }]]);
+    expect(s.phase).toBe('guess');
+    const hostView = imposter.view(s, 'ada') as any;
+    expect(hostView.word).toBeNull();
+    expect(hostView.me.word).toBeNull();
+    expect(hostView.canJudge).toBe(false);
+    expect(JSON.stringify(hostView)).not.toContain(`"${s.word}"`);
+    expect(imposter.reduce(s, { type: 'imposterGuess', right: true }, 'ada', true)).toBe(s); // host, but the imposter
+    // Only the imposter can type a guess, and everyone sees it.
+    expect(imposter.reduce(s, { type: 'guessWord', text: 'x' }, crew[0], false)).toBe(s);
+    s = imposter.reduce(s, { type: 'guessWord', text: '  Pizza  ' }, 'ada', true);
+    expect(s.guessText).toBe('Pizza');
+    const crewView = imposter.view(s, crew[1]) as any;
+    expect(crewView.word).toBe(s.word);
+    expect(crewView.guessText).toBe('Pizza');
+    expect(crewView.canJudge).toBe(true);
+    // Any crew member can judge, not just the host.
+    s = imposter.reduce(s, { type: 'imposterGuess', right: true }, crew[1], false);
+    expect(s.phase).toBe('result');
+    expect(s.scores.ada).toBe(1);
+    expect((imposter.view(s, 'ada') as any).word).toBe(s.word); // revealed once it's over
+  });
+
+  it('tags clues with their round, so a second round shows alongside the first', () => {
+    let s = toVote(start(4));
+    expect(s.clues.every((c) => c.round === 1)).toBe(true);
+    expect(s.clueRound).toBe(1);
+    s = imposter.reduce(s, { type: 'moreClues' }, 'ada', true);
+    expect(s.clueRound).toBe(2);
+    s = play(imposter, s, s.turnOrder.map((p) => [p, { type: 'clue' }] as [string, any]));
+    expect(s.phase).toBe('vote');
+    expect(s.clues.map((c) => c.round)).toEqual([1, 1, 1, 1, 2, 2, 2, 2]);
+    expect((imposter.view(s, 'bayo') as any).clueRound).toBe(2);
+    // A new game round starts back at clue round 1.
+    const imp = s.imposterId;
+    const judge = s.players.find((p) => p !== imp)!;
+    s = play(imposter, s, s.players.map((p) => [p, { type: 'vote', target: p === imp ? judge : imp }] as [string, any]));
+    s = imposter.reduce(s, { type: 'imposterGuess', right: false }, judge, false);
+    expect(s.phase).toBe('result');
+    s = imposter.reduce(s, { type: 'nextRound' }, 'ada', true);
+    expect(s.clueRound).toBe(1);
+    expect(s.clues).toEqual([]);
+  });
+
   it('a tied vote lets the imposter escape with 2 points', () => {
     let s = toVote(start(5));
     const [a, b, c, d] = s.players;
@@ -88,7 +137,7 @@ describe('imposter', () => {
     const first = s.turnOrder[0];
     expect(imposter.reduce(s, { type: 'clue', text: '   ' }, first, false)).toBe(s);
     s = imposter.reduce(s, { type: 'clue', text: '  cheesy  ' }, first, false);
-    expect(s.clues[0]).toEqual({ by: first, text: 'cheesy' });
+    expect(s.clues[0]).toEqual({ by: first, text: 'cheesy', round: 1 });
   });
 
   it('late joiners watch until the next round; leavers are dropped', () => {

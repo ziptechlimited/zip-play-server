@@ -1,39 +1,39 @@
 {
- "code": "DGMC",
+ "code": "SZCF",
  "me": {
-  "id": "50d5b8ed",
+  "id": "5731afe7",
   "name": "Ada",
-  "avatar": "a:monkey",
+  "avatar": "a:cat",
   "isHost": true
  },
  "group": "friends",
  "tier": "regular",
  "players": [
   {
-   "id": "50d5b8ed",
+   "id": "5731afe7",
    "name": "Ada",
-   "avatar": "a:monkey",
+   "avatar": "a:cat",
    "connected": true,
    "isHost": true
   },
   {
-   "id": "fb742c75",
+   "id": "d0482fb3",
    "name": "Bayo",
-   "avatar": "a:unicorn",
+   "avatar": "a:cool",
    "connected": true,
    "isHost": false
   },
   {
-   "id": "4382fb29",
+   "id": "d6a96184",
    "name": "Chi",
-   "avatar": "a:party",
+   "avatar": "a:fox",
    "connected": true,
    "isHost": false
   },
   {
-   "id": "ba861ec1",
+   "id": "709dae60",
    "name": "Dayo",
-   "avatar": "a:fox",
+   "avatar": "a:dragon",
    "connected": true,
    "isHost": false
   }
@@ -44,48 +44,53 @@
   "phase": "vote",
   "round": 1,
   "players": [
-   "50d5b8ed",
-   "fb742c75",
-   "4382fb29",
-   "ba861ec1"
+   "5731afe7",
+   "d0482fb3",
+   "d6a96184",
+   "709dae60"
   ],
   "me": {
    "inRound": true,
-   "role": "crew",
-   "word": "Footballer",
-   "category": "Jobs",
+   "role": "imposter",
+   "word": null,
+   "category": "Transport",
    "ready": true,
    "vote": null
   },
   "ready": [
-   "50d5b8ed",
-   "fb742c75",
-   "4382fb29",
-   "ba861ec1"
+   "5731afe7",
+   "d0482fb3",
+   "d6a96184",
+   "709dae60"
   ],
   "turnOrder": [
-   "50d5b8ed",
-   "ba861ec1",
-   "fb742c75",
-   "4382fb29"
+   "709dae60",
+   "5731afe7",
+   "d6a96184",
+   "d0482fb3"
   ],
   "turn": 4,
+  "clueRound": 1,
   "clues": [
    {
-    "by": "50d5b8ed",
-    "text": null
+    "by": "709dae60",
+    "text": null,
+    "round": 1
    },
    {
-    "by": "ba861ec1",
-    "text": null
+    "by": "5731afe7",
+    "text": null,
+    "round": 1
    },
    {
-    "by": "fb742c75",
-    "text": null
+    "by": "d6a96184",
+    "text": null,
+    "round": 1
    },
    {
-    "by": "4382fb29",
-    "text": null
+    "by": "d0482fb3",
+    "text": null,
+    "round": 1
    }
   ],
   "voted": [],
@@ -95,12 +100,14 @@
   "imposterId": null,
   "word": null,
   "imposterGuess": null,
+  "guessText": null,
+  "canJudge": false,
   "imposterLeft": false,
   "scores": {
-   "50d5b8ed": 0,
-   "fb742c75": 0,
-   "4382fb29": 0,
-   "ba861ec1": 0
+   "5731afe7": 0,
+   "d0482fb3": 0,
+   "d6a96184": 0,
+   "709dae60": 0
   },
   "options": {
    "typedClues": false,
@@ -110,6 +117,6 @@
  "mirror": null,
  "version": 17,
  "isPublic": false,
- "playId": "bc950078-dd1e-47de-8137-ff1fc0e4e2bb",
- "serverNow": 1796513333561
+ "playId": "6ce3a9fd-ad3a-4b90-a4ca-4913ec22f95c",
+ "serverNow": 1796570044517
 }

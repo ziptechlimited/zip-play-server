@@ -288,22 +288,27 @@
     "bayo"
    ],
    "turn": 1,
+   "clueRound": 2,
    "clues": [
     {
      "by": "ada",
-     "text": "Ada's clue"
+     "text": "Ada's clue",
+     "round": 1
     },
     {
      "by": "dayo",
-     "text": "Dayo's clue"
+     "text": "Dayo's clue",
+     "round": 1
     },
     {
      "by": "chi",
-     "text": "Chi's clue"
+     "text": "Chi's clue",
+     "round": 1
     },
     {
      "by": "bayo",
-     "text": "Bayo's clue"
+     "text": "Bayo's clue",
+     "round": 1
     }
    ],
    "votes": {
@@ -313,6 +318,7 @@
    "accused": null,
    "caught": false,
    "imposterGuess": null,
+   "guessText": null,
    "imposterLeft": false,
    "scores": {
     "ada": 2,
@@ -377,22 +383,27 @@
      "bayo"
     ],
     "turn": 1,
+    "clueRound": 2,
     "clues": [
      {
       "by": "ada",
-      "text": "Ada's clue"
+      "text": "Ada's clue",
+      "round": 1
      },
      {
       "by": "dayo",
-      "text": "Dayo's clue"
+      "text": "Dayo's clue",
+      "round": 1
      },
      {
       "by": "chi",
-      "text": "Chi's clue"
+      "text": "Chi's clue",
+      "round": 1
      },
      {
       "by": "bayo",
-      "text": "Bayo's clue"
+      "text": "Bayo's clue",
+      "round": 1
      }
     ],
     "voted": [
@@ -408,6 +419,8 @@
     "imposterId": "ada",
     "word": "Beach",
     "imposterGuess": null,
+    "guessText": null,
+    "canJudge": false,
     "imposterLeft": false,
     "scores": {
      "ada": 2,
@@ -445,22 +458,27 @@
      "bayo"
     ],
     "turn": 1,
+    "clueRound": 2,
     "clues": [
      {
       "by": "ada",
-      "text": "Ada's clue"
+      "text": "Ada's clue",
+      "round": 1
      },
      {
       "by": "dayo",
-      "text": "Dayo's clue"
+      "text": "Dayo's clue",
+      "round": 1
      },
      {
       "by": "chi",
-      "text": "Chi's clue"
+      "text": "Chi's clue",
+      "round": 1
      },
      {
       "by": "bayo",
-      "text": "Bayo's clue"
+      "text": "Bayo's clue",
+      "round": 1
      }
     ],
     "voted": [
@@ -476,6 +494,8 @@
     "imposterId": "ada",
     "word": "Beach",
     "imposterGuess": null,
+    "guessText": null,
+    "canJudge": false,
     "imposterLeft": false,
     "scores": {
      "ada": 2,
@@ -513,22 +533,27 @@
      "bayo"
     ],
     "turn": 1,
+    "clueRound": 2,
     "clues": [
      {
       "by": "ada",
-      "text": "Ada's clue"
+      "text": "Ada's clue",
+      "round": 1
      },
      {
       "by": "dayo",
-      "text": "Dayo's clue"
+      "text": "Dayo's clue",
+      "round": 1
      },
      {
       "by": "chi",
-      "text": "Chi's clue"
+      "text": "Chi's clue",
+      "round": 1
      },
      {
       "by": "bayo",
-      "text": "Bayo's clue"
+      "text": "Bayo's clue",
+      "round": 1
      }
     ],
     "voted": [
@@ -544,6 +569,8 @@
     "imposterId": "ada",
     "word": "Beach",
     "imposterGuess": null,
+    "guessText": null,
+    "canJudge": false,
     "imposterLeft": false,
     "scores": {
      "ada": 2,
@@ -581,22 +608,27 @@
      "bayo"
     ],
     "turn": 1,
+    "clueRound": 2,
     "clues": [
      {
       "by": "ada",
-      "text": "Ada's clue"
+      "text": "Ada's clue",
+      "round": 1
      },
      {
       "by": "dayo",
-      "text": "Dayo's clue"
+      "text": "Dayo's clue",
+      "round": 1
      },
      {
       "by": "chi",
-      "text": "Chi's clue"
+      "text": "Chi's clue",
+      "round": 1
      },
      {
       "by": "bayo",
-      "text": "Bayo's clue"
+      "text": "Bayo's clue",
+      "round": 1
      }
     ],
     "voted": [
@@ -612,6 +644,8 @@
     "imposterId": "ada",
     "word": "Beach",
     "imposterGuess": null,
+    "guessText": null,
+    "canJudge": false,
     "imposterLeft": false,
     "scores": {
      "ada": 2,

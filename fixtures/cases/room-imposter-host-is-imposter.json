@@ -1,0 +1,966 @@
+{
+ "name": "room-imposter-host-is-imposter",
+ "engine": "room",
+ "init": {
+  "game": "imposter",
+  "players": [
+   {
+    "id": "ada",
+    "name": "Ada"
+   },
+   {
+    "id": "bayo",
+    "name": "Bayo"
+   },
+   {
+    "id": "chi",
+    "name": "Chi"
+   },
+   {
+    "id": "dayo",
+    "name": "Dayo"
+   }
+  ],
+  "cards": [
+   {
+    "id": "Pizza",
+    "text": "Pizza",
+    "kind": "Food",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   },
+   {
+    "id": "Lion",
+    "text": "Lion",
+    "kind": "Animals",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   },
+   {
+    "id": "Beach",
+    "text": "Beach",
+    "kind": "Places",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   },
+   {
+    "id": "Doctor",
+    "text": "Doctor",
+    "kind": "Jobs",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   }
+  ],
+  "seed": 2,
+  "options": {
+   "typedClues": true
+  }
+ },
+ "actions": [
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ready"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ready"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "ready"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "ready"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Ada one"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Bayo one"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Chi one"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Dayo one"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Ada one"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Bayo one"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Chi one"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Dayo one"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Ada one"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Bayo one"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Chi one"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Dayo one"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Ada one"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Bayo one"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Chi one"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Dayo one"
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "moreClues"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Ada two"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Bayo two"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Chi two"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Dayo two"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Ada two"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Bayo two"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Chi two"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Dayo two"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Ada two"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Bayo two"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Chi two"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Dayo two"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Ada two"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Bayo two"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Chi two"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "clue",
+    "text": "Dayo two"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "bayo"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "ada"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "ada"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "ada"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "guessWord",
+    "text": "not mine"
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "guessWord",
+    "text": "  pizza?  "
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "imposterGuess",
+    "right": true
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "imposterGuess",
+    "right": true
+   }
+  }
+ ],
+ "expect": {
+  "state": {
+   "phase": "result",
+   "round": 1,
+   "roster": [
+    "ada",
+    "bayo",
+    "chi",
+    "dayo"
+   ],
+   "players": [
+    "ada",
+    "bayo",
+    "chi",
+    "dayo"
+   ],
+   "imposterId": "ada",
+   "word": "Pizza",
+   "category": "Food",
+   "ready": [
+    "ada",
+    "bayo",
+    "chi",
+    "dayo"
+   ],
+   "turnOrder": [
+    "chi",
+    "bayo",
+    "ada",
+    "dayo"
+   ],
+   "turn": 4,
+   "clueRound": 2,
+   "clues": [
+    {
+     "by": "chi",
+     "text": "Chi one",
+     "round": 1
+    },
+    {
+     "by": "bayo",
+     "text": "Bayo one",
+     "round": 1
+    },
+    {
+     "by": "ada",
+     "text": "Ada one",
+     "round": 1
+    },
+    {
+     "by": "dayo",
+     "text": "Dayo one",
+     "round": 1
+    },
+    {
+     "by": "chi",
+     "text": "Chi two",
+     "round": 2
+    },
+    {
+     "by": "bayo",
+     "text": "Bayo two",
+     "round": 2
+    },
+    {
+     "by": "ada",
+     "text": "Ada two",
+     "round": 2
+    },
+    {
+     "by": "dayo",
+     "text": "Dayo two",
+     "round": 2
+    }
+   ],
+   "votes": {
+    "ada": "bayo",
+    "bayo": "ada",
+    "chi": "ada",
+    "dayo": "ada"
+   },
+   "accused": "ada",
+   "caught": true,
+   "imposterGuess": "right",
+   "guessText": "pizza?",
+   "imposterLeft": false,
+   "scores": {
+    "ada": 1,
+    "bayo": 0,
+    "chi": 0,
+    "dayo": 0
+   },
+   "deck": [
+    {
+     "word": "Pizza",
+     "category": "Food"
+    },
+    {
+     "word": "Lion",
+     "category": "Animals"
+    },
+    {
+     "word": "Beach",
+     "category": "Places"
+    },
+    {
+     "word": "Doctor",
+     "category": "Jobs"
+    }
+   ],
+   "order": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "cursor": 1,
+   "rng": 4231026101,
+   "options": {
+    "typedClues": true,
+    "imposterSeesCategory": true
+   }
+  },
+  "views": {
+   "ada": {
+    "phase": "result",
+    "round": 1,
+    "players": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "me": {
+     "inRound": true,
+     "role": "imposter",
+     "word": null,
+     "category": "Food",
+     "ready": true,
+     "vote": "bayo"
+    },
+    "ready": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "turnOrder": [
+     "chi",
+     "bayo",
+     "ada",
+     "dayo"
+    ],
+    "turn": 4,
+    "clueRound": 2,
+    "clues": [
+     {
+      "by": "chi",
+      "text": "Chi one",
+      "round": 1
+     },
+     {
+      "by": "bayo",
+      "text": "Bayo one",
+      "round": 1
+     },
+     {
+      "by": "ada",
+      "text": "Ada one",
+      "round": 1
+     },
+     {
+      "by": "dayo",
+      "text": "Dayo one",
+      "round": 1
+     },
+     {
+      "by": "chi",
+      "text": "Chi two",
+      "round": 2
+     },
+     {
+      "by": "bayo",
+      "text": "Bayo two",
+      "round": 2
+     },
+     {
+      "by": "ada",
+      "text": "Ada two",
+      "round": 2
+     },
+     {
+      "by": "dayo",
+      "text": "Dayo two",
+      "round": 2
+     }
+    ],
+    "voted": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "votes": {
+     "ada": "bayo",
+     "bayo": "ada",
+     "chi": "ada",
+     "dayo": "ada"
+    },
+    "accused": "ada",
+    "caught": true,
+    "imposterId": "ada",
+    "word": "Pizza",
+    "imposterGuess": "right",
+    "guessText": "pizza?",
+    "canJudge": false,
+    "imposterLeft": false,
+    "scores": {
+     "ada": 1,
+     "bayo": 0,
+     "chi": 0,
+     "dayo": 0
+    },
+    "options": {
+     "typedClues": true,
+     "imposterSeesCategory": true
+    }
+   },
+   "bayo": {
+    "phase": "result",
+    "round": 1,
+    "players": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "me": {
+     "inRound": true,
+     "role": "crew",
+     "word": "Pizza",
+     "category": "Food",
+     "ready": true,
+     "vote": "ada"
+    },
+    "ready": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "turnOrder": [
+     "chi",
+     "bayo",
+     "ada",
+     "dayo"
+    ],
+    "turn": 4,
+    "clueRound": 2,
+    "clues": [
+     {
+      "by": "chi",
+      "text": "Chi one",
+      "round": 1
+     },
+     {
+      "by": "bayo",
+      "text": "Bayo one",
+      "round": 1
+     },
+     {
+      "by": "ada",
+      "text": "Ada one",
+      "round": 1
+     },
+     {
+      "by": "dayo",
+      "text": "Dayo one",
+      "round": 1
+     },
+     {
+      "by": "chi",
+      "text": "Chi two",
+      "round": 2
+     },
+     {
+      "by": "bayo",
+      "text": "Bayo two",
+      "round": 2
+     },
+     {
+      "by": "ada",
+      "text": "Ada two",
+      "round": 2
+     },
+     {
+      "by": "dayo",
+      "text": "Dayo two",
+      "round": 2
+     }
+    ],
+    "voted": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "votes": {
+     "ada": "bayo",
+     "bayo": "ada",
+     "chi": "ada",
+     "dayo": "ada"
+    },
+    "accused": "ada",
+    "caught": true,
+    "imposterId": "ada",
+    "word": "Pizza",
+    "imposterGuess": "right",
+    "guessText": "pizza?",
+    "canJudge": false,
+    "imposterLeft": false,
+    "scores": {
+     "ada": 1,
+     "bayo": 0,
+     "chi": 0,
+     "dayo": 0
+    },
+    "options": {
+     "typedClues": true,
+     "imposterSeesCategory": true
+    }
+   },
+   "chi": {
+    "phase": "result",
+    "round": 1,
+    "players": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "me": {
+     "inRound": true,
+     "role": "crew",
+     "word": "Pizza",
+     "category": "Food",
+     "ready": true,
+     "vote": "ada"
+    },
+    "ready": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "turnOrder": [
+     "chi",
+     "bayo",
+     "ada",
+     "dayo"
+    ],
+    "turn": 4,
+    "clueRound": 2,
+    "clues": [
+     {
+      "by": "chi",
+      "text": "Chi one",
+      "round": 1
+     },
+     {
+      "by": "bayo",
+      "text": "Bayo one",
+      "round": 1
+     },
+     {
+      "by": "ada",
+      "text": "Ada one",
+      "round": 1
+     },
+     {
+      "by": "dayo",
+      "text": "Dayo one",
+      "round": 1
+     },
+     {
+      "by": "chi",
+      "text": "Chi two",
+      "round": 2
+     },
+     {
+      "by": "bayo",
+      "text": "Bayo two",
+      "round": 2
+     },
+     {
+      "by": "ada",
+      "text": "Ada two",
+      "round": 2
+     },
+     {
+      "by": "dayo",
+      "text": "Dayo two",
+      "round": 2
+     }
+    ],
+    "voted": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "votes": {
+     "ada": "bayo",
+     "bayo": "ada",
+     "chi": "ada",
+     "dayo": "ada"
+    },
+    "accused": "ada",
+    "caught": true,
+    "imposterId": "ada",
+    "word": "Pizza",
+    "imposterGuess": "right",
+    "guessText": "pizza?",
+    "canJudge": false,
+    "imposterLeft": false,
+    "scores": {
+     "ada": 1,
+     "bayo": 0,
+     "chi": 0,
+     "dayo": 0
+    },
+    "options": {
+     "typedClues": true,
+     "imposterSeesCategory": true
+    }
+   },
+   "dayo": {
+    "phase": "result",
+    "round": 1,
+    "players": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "me": {
+     "inRound": true,
+     "role": "crew",
+     "word": "Pizza",
+     "category": "Food",
+     "ready": true,
+     "vote": "ada"
+    },
+    "ready": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "turnOrder": [
+     "chi",
+     "bayo",
+     "ada",
+     "dayo"
+    ],
+    "turn": 4,
+    "clueRound": 2,
+    "clues": [
+     {
+      "by": "chi",
+      "text": "Chi one",
+      "round": 1
+     },
+     {
+      "by": "bayo",
+      "text": "Bayo one",
+      "round": 1
+     },
+     {
+      "by": "ada",
+      "text": "Ada one",
+      "round": 1
+     },
+     {
+      "by": "dayo",
+      "text": "Dayo one",
+      "round": 1
+     },
+     {
+      "by": "chi",
+      "text": "Chi two",
+      "round": 2
+     },
+     {
+      "by": "bayo",
+      "text": "Bayo two",
+      "round": 2
+     },
+     {
+      "by": "ada",
+      "text": "Ada two",
+      "round": 2
+     },
+     {
+      "by": "dayo",
+      "text": "Dayo two",
+      "round": 2
+     }
+    ],
+    "voted": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo"
+    ],
+    "votes": {
+     "ada": "bayo",
+     "bayo": "ada",
+     "chi": "ada",
+     "dayo": "ada"
+    },
+    "accused": "ada",
+    "caught": true,
+    "imposterId": "ada",
+    "word": "Pizza",
+    "imposterGuess": "right",
+    "guessText": "pizza?",
+    "canJudge": false,
+    "imposterLeft": false,
+    "scores": {
+     "ada": 1,
+     "bayo": 0,
+     "chi": 0,
+     "dayo": 0
+    },
+    "options": {
+     "typedClues": true,
+     "imposterSeesCategory": true
+    }
+   }
+  }
+ }
+}

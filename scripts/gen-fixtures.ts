@@ -115,6 +115,23 @@ const scenarios: Fixture[] = [
     ],
   },
   {
+    // Seed 2 makes Ada (the host) the imposter: she must not see the word or judge her own guess.
+    name: 'room-imposter-host-is-imposter', engine: 'room',
+    init: { game: 'imposter', players: four, cards: words, seed: 2, options: { typedClues: true } },
+    actions: [
+      ...everyone('ready'),
+      ...Array.from({ length: 4 }, () => four.map((p) => act(p.id, { type: 'clue', text: `${p.name} one` }))).flat(),
+      act('ada', { type: 'moreClues' }, true),
+      ...Array.from({ length: 4 }, () => four.map((p) => act(p.id, { type: 'clue', text: `${p.name} two` }))).flat(),
+      act('ada', { type: 'vote', target: 'bayo' }), act('bayo', { type: 'vote', target: 'ada' }),
+      act('chi', { type: 'vote', target: 'ada' }), act('dayo', { type: 'vote', target: 'ada' }),
+      act('bayo', { type: 'guessWord', text: 'not mine' }),
+      act('ada', { type: 'guessWord', text: '  pizza?  ' }, true),
+      act('ada', { type: 'imposterGuess', right: true }, true),
+      act('chi', { type: 'imposterGuess', right: true }),
+    ],
+  },
+  {
     name: 'room-imposter-joins-and-leaves', engine: 'room',
     init: { game: 'imposter', players: four, cards: words, seed: 5, options: {} },
     actions: [

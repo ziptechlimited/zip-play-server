@@ -1,25 +1,25 @@
 {
- "code": "XQQZ",
+ "code": "FLCQ",
  "me": {
-  "id": "e495fd8f",
+  "id": "e2a252c4",
   "name": "Bayo",
-  "avatar": "a:cat",
+  "avatar": "a:owl",
   "isHost": false
  },
  "group": "friends",
  "tier": "regular",
  "players": [
   {
-   "id": "c2730d45",
+   "id": "3d12fb39",
    "name": "Ada",
-   "avatar": "a:robot",
+   "avatar": "a:owl",
    "connected": true,
    "isHost": true
   },
   {
-   "id": "e495fd8f",
+   "id": "e2a252c4",
    "name": "Bayo",
-   "avatar": "a:cat",
+   "avatar": "a:owl",
    "connected": true,
    "isHost": false
   }
@@ -51,5 +51,5 @@
  "version": 5,
  "isPublic": false,
  "playId": null,
- "serverNow": 1796513333561
+ "serverNow": 1796570044517
 }
