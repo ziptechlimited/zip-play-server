@@ -1,0 +1,620 @@
+{
+ "name": "bots-joker-4p",
+ "engine": "roomBots",
+ "init": {
+  "game": "joker",
+  "players": [
+   {
+    "id": "ada",
+    "name": "Ada"
+   },
+   {
+    "id": "bayo",
+    "name": "Bayo"
+   },
+   {
+    "id": "chi",
+    "name": "Chi"
+   },
+   {
+    "id": "dayo",
+    "name": "Dayo"
+   }
+  ],
+  "seed": 5,
+  "limit": 3000
+ },
+ "expect": {
+  "state": {
+   "variant": "joker",
+   "phase": "over",
+   "roster": [
+    "ada",
+    "bayo",
+    "chi",
+    "dayo"
+   ],
+   "players": [
+    "chi",
+    "dayo",
+    "bayo",
+    "ada"
+   ],
+   "hands": {
+    "chi": [
+     "spade:4",
+     "heart:13",
+     "spade:7",
+     "spade:10",
+     "heart:6"
+    ],
+    "dayo": [
+     "spade:1",
+     "diamond:1",
+     "spade:5"
+    ],
+    "bayo": [],
+    "ada": [
+     "club:10",
+     "club:13",
+     "heart:11",
+     "spade:3",
+     "spade:12"
+    ]
+   },
+   "market": [
+    "heart:2",
+    "diamond:7",
+    "heart:10",
+    "club:5",
+    "club:8",
+    "spade:6",
+    "heart:1",
+    "heart:12",
+    "club:4",
+    "club:6",
+    "club:1",
+    "heart:4",
+    "club:2",
+    "heart:5",
+    "diamond:12",
+    "spade:13",
+    "joker:0",
+    "spade:8",
+    "club:7"
+   ],
+   "pile": [
+    "diamond:3",
+    "heart:3",
+    "club:3",
+    "club:11",
+    "club:12",
+    "club:9",
+    "spade:9",
+    "spade:11",
+    "spade:2",
+    "diamond:2",
+    "diamond:11",
+    "diamond:9",
+    "diamond:8",
+    "diamond:10",
+    "diamond:4",
+    "diamond:5",
+    "diamond:6",
+    "diamond:13",
+    "joker:0",
+    "heart:8",
+    "heart:7",
+    "heart:9"
+   ],
+   "turn": 2,
+   "pending": null,
+   "called": null,
+   "winner": "bayo",
+   "points": {
+    "chi": 37,
+    "dayo": 7,
+    "bayo": 0,
+    "ada": 43
+   },
+   "wins": {
+    "chi": 0,
+    "dayo": 0,
+    "bayo": 1,
+    "ada": 0
+   },
+   "last": {
+    "by": "bayo",
+    "type": "play",
+    "card": "heart:9"
+   },
+   "moves": 25,
+   "games": 1,
+   "rng": 3783437725
+  },
+  "moves": [
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "heart:3"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "play",
+     "card": "club:3"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "club:11"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "club:12"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "play",
+     "card": "club:9"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "spade:9"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "spade:11"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "spade:2"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "diamond:2"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "diamond:11"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "play",
+     "card": "diamond:9"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "diamond:8"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "diamond:10"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "play",
+     "card": "diamond:4"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "diamond:5"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "diamond:6"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "play",
+     "card": "diamond:13"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "joker:0",
+     "call": "heart"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "heart:8"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "play",
+     "card": "heart:7"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "heart:9"
+    }
+   ]
+  ],
+  "views": {
+   "ada": {
+    "variant": "joker",
+    "phase": "over",
+    "players": [
+     "chi",
+     "dayo",
+     "bayo",
+     "ada"
+    ],
+    "counts": {
+     "chi": 5,
+     "dayo": 3,
+     "bayo": 0,
+     "ada": 5
+    },
+    "hand": [
+     "club:10",
+     "club:13",
+     "heart:11",
+     "spade:3",
+     "spade:12"
+    ],
+    "playable": [],
+    "top": "heart:9",
+    "pileSize": 22,
+    "market": 19,
+    "turn": null,
+    "pending": null,
+    "called": null,
+    "winner": "bayo",
+    "points": {
+     "chi": 37,
+     "dayo": 7,
+     "bayo": 0,
+     "ada": 43
+    },
+    "hands": {
+     "chi": [
+      "spade:4",
+      "heart:13",
+      "spade:7",
+      "spade:10",
+      "heart:6"
+     ],
+     "dayo": [
+      "spade:1",
+      "diamond:1",
+      "spade:5"
+     ],
+     "bayo": [],
+     "ada": [
+      "club:10",
+      "club:13",
+      "heart:11",
+      "spade:3",
+      "spade:12"
+     ]
+    },
+    "wins": {
+     "chi": 0,
+     "dayo": 0,
+     "bayo": 1,
+     "ada": 0
+    },
+    "last": {
+     "by": "bayo",
+     "type": "play",
+     "card": "heart:9"
+    },
+    "moves": 25,
+    "games": 1,
+    "seated": true,
+    "suits": [
+     "spade",
+     "heart",
+     "diamond",
+     "club"
+    ]
+   },
+   "bayo": {
+    "variant": "joker",
+    "phase": "over",
+    "players": [
+     "chi",
+     "dayo",
+     "bayo",
+     "ada"
+    ],
+    "counts": {
+     "chi": 5,
+     "dayo": 3,
+     "bayo": 0,
+     "ada": 5
+    },
+    "hand": [],
+    "playable": [],
+    "top": "heart:9",
+    "pileSize": 22,
+    "market": 19,
+    "turn": null,
+    "pending": null,
+    "called": null,
+    "winner": "bayo",
+    "points": {
+     "chi": 37,
+     "dayo": 7,
+     "bayo": 0,
+     "ada": 43
+    },
+    "hands": {
+     "chi": [
+      "spade:4",
+      "heart:13",
+      "spade:7",
+      "spade:10",
+      "heart:6"
+     ],
+     "dayo": [
+      "spade:1",
+      "diamond:1",
+      "spade:5"
+     ],
+     "bayo": [],
+     "ada": [
+      "club:10",
+      "club:13",
+      "heart:11",
+      "spade:3",
+      "spade:12"
+     ]
+    },
+    "wins": {
+     "chi": 0,
+     "dayo": 0,
+     "bayo": 1,
+     "ada": 0
+    },
+    "last": {
+     "by": "bayo",
+     "type": "play",
+     "card": "heart:9"
+    },
+    "moves": 25,
+    "games": 1,
+    "seated": true,
+    "suits": [
+     "spade",
+     "heart",
+     "diamond",
+     "club"
+    ]
+   },
+   "chi": {
+    "variant": "joker",
+    "phase": "over",
+    "players": [
+     "chi",
+     "dayo",
+     "bayo",
+     "ada"
+    ],
+    "counts": {
+     "chi": 5,
+     "dayo": 3,
+     "bayo": 0,
+     "ada": 5
+    },
+    "hand": [
+     "spade:4",
+     "heart:13",
+     "spade:7",
+     "spade:10",
+     "heart:6"
+    ],
+    "playable": [],
+    "top": "heart:9",
+    "pileSize": 22,
+    "market": 19,
+    "turn": null,
+    "pending": null,
+    "called": null,
+    "winner": "bayo",
+    "points": {
+     "chi": 37,
+     "dayo": 7,
+     "bayo": 0,
+     "ada": 43
+    },
+    "hands": {
+     "chi": [
+      "spade:4",
+      "heart:13",
+      "spade:7",
+      "spade:10",
+      "heart:6"
+     ],
+     "dayo": [
+      "spade:1",
+      "diamond:1",
+      "spade:5"
+     ],
+     "bayo": [],
+     "ada": [
+      "club:10",
+      "club:13",
+      "heart:11",
+      "spade:3",
+      "spade:12"
+     ]
+    },
+    "wins": {
+     "chi": 0,
+     "dayo": 0,
+     "bayo": 1,
+     "ada": 0
+    },
+    "last": {
+     "by": "bayo",
+     "type": "play",
+     "card": "heart:9"
+    },
+    "moves": 25,
+    "games": 1,
+    "seated": true,
+    "suits": [
+     "spade",
+     "heart",
+     "diamond",
+     "club"
+    ]
+   },
+   "dayo": {
+    "variant": "joker",
+    "phase": "over",
+    "players": [
+     "chi",
+     "dayo",
+     "bayo",
+     "ada"
+    ],
+    "counts": {
+     "chi": 5,
+     "dayo": 3,
+     "bayo": 0,
+     "ada": 5
+    },
+    "hand": [
+     "spade:1",
+     "diamond:1",
+     "spade:5"
+    ],
+    "playable": [],
+    "top": "heart:9",
+    "pileSize": 22,
+    "market": 19,
+    "turn": null,
+    "pending": null,
+    "called": null,
+    "winner": "bayo",
+    "points": {
+     "chi": 37,
+     "dayo": 7,
+     "bayo": 0,
+     "ada": 43
+    },
+    "hands": {
+     "chi": [
+      "spade:4",
+      "heart:13",
+      "spade:7",
+      "spade:10",
+      "heart:6"
+     ],
+     "dayo": [
+      "spade:1",
+      "diamond:1",
+      "spade:5"
+     ],
+     "bayo": [],
+     "ada": [
+      "club:10",
+      "club:13",
+      "heart:11",
+      "spade:3",
+      "spade:12"
+     ]
+    },
+    "wins": {
+     "chi": 0,
+     "dayo": 0,
+     "bayo": 1,
+     "ada": 0
+    },
+    "last": {
+     "by": "bayo",
+     "type": "play",
+     "card": "heart:9"
+    },
+    "moves": 25,
+    "games": 1,
+    "seated": true,
+    "suits": [
+     "spade",
+     "heart",
+     "diamond",
+     "club"
+    ]
+   }
+  }
+ }
+}

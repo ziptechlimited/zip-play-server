@@ -11,6 +11,10 @@ export interface PlayerInfo {
   avatar: string;
   connected: boolean;
   isHost: boolean;
+  /** A computer player. */
+  bot?: boolean;
+  /** Pass and play: played on this player's device. */
+  owner?: string;
 }
 
 /** Read-only snapshot of a host game, for players watching the host's screen. */
@@ -32,7 +36,10 @@ export interface MirrorView {
 
 export interface RoomView {
   code: string;
+  /** The seat you're playing right now (with pass and play, whichever seat's turn it is). */
   me: { id: string; name: string; avatar: string; isHost: boolean };
+  /** Pass and play: this device plays several seats; send actions `as` me.id. */
+  seats?: { controller: string; owned: string[]; acting: string } | null;
   group: GroupType;
   tier: Tier;
   players: PlayerInfo[];
@@ -108,7 +115,8 @@ export interface ClientEvents {
   'room:makeHost': { playerId: string };
   'room:select': { gameId: string | null };
   'game:start': { gameId: string; options?: Record<string, unknown> };
-  'game:action': { action: { type: string; [k: string]: unknown } };
+  'game:action': { action: { type: string; [k: string]: unknown }; as?: string };
+  'room:addSeat': { kind: 'bot' | 'local'; name?: string; avatar?: string };
   'game:end': Record<string, never>;
   'mirror:update': { view: MirrorView };
   'mirror:stop': Record<string, never>;

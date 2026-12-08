@@ -1,25 +1,26 @@
 {
- "code": "FLCQ",
+ "code": "HNLS",
  "me": {
-  "id": "e2a252c4",
+  "id": "e8cc9972",
   "name": "Bayo",
-  "avatar": "a:owl",
+  "avatar": "a:lion",
   "isHost": false
  },
+ "seats": null,
  "group": "friends",
  "tier": "regular",
  "players": [
   {
-   "id": "3d12fb39",
+   "id": "aa46e6bb",
    "name": "Ada",
-   "avatar": "a:owl",
+   "avatar": "a:cool",
    "connected": true,
    "isHost": true
   },
   {
-   "id": "e2a252c4",
+   "id": "e8cc9972",
    "name": "Bayo",
-   "avatar": "a:owl",
+   "avatar": "a:lion",
    "connected": true,
    "isHost": false
   }
@@ -51,5 +52,5 @@
  "version": 5,
  "isPublic": false,
  "playId": null,
- "serverNow": 1796570044517
+ "serverNow": 1796753285202
 }

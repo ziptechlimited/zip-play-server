@@ -1,39 +1,40 @@
 {
- "code": "SZCF",
+ "code": "TJTT",
  "me": {
-  "id": "5731afe7",
-  "name": "Ada",
+  "id": "f8be35c1",
+  "name": "Chi",
   "avatar": "a:cat",
-  "isHost": true
+  "isHost": false
  },
+ "seats": null,
  "group": "friends",
  "tier": "regular",
  "players": [
   {
-   "id": "5731afe7",
+   "id": "7a81c532",
    "name": "Ada",
-   "avatar": "a:cat",
+   "avatar": "a:tiger",
    "connected": true,
    "isHost": true
   },
   {
-   "id": "d0482fb3",
+   "id": "4a005240",
    "name": "Bayo",
-   "avatar": "a:cool",
+   "avatar": "a:unicorn",
    "connected": true,
    "isHost": false
   },
   {
-   "id": "d6a96184",
+   "id": "f8be35c1",
    "name": "Chi",
-   "avatar": "a:fox",
+   "avatar": "a:cat",
    "connected": true,
    "isHost": false
   },
   {
-   "id": "709dae60",
+   "id": "5562fcec",
    "name": "Dayo",
-   "avatar": "a:dragon",
+   "avatar": "a:fox",
    "connected": true,
    "isHost": false
   }
@@ -44,25 +45,25 @@
   "phase": "reveal",
   "round": 1,
   "players": [
-   "5731afe7",
-   "d0482fb3",
-   "d6a96184",
-   "709dae60"
+   "7a81c532",
+   "4a005240",
+   "f8be35c1",
+   "5562fcec"
   ],
   "me": {
    "inRound": true,
    "role": "imposter",
    "word": null,
-   "category": "Transport",
+   "category": "Countries",
    "ready": false,
    "vote": null
   },
   "ready": [],
   "turnOrder": [
-   "709dae60",
-   "5731afe7",
-   "d6a96184",
-   "d0482fb3"
+   "5562fcec",
+   "4a005240",
+   "f8be35c1",
+   "7a81c532"
   ],
   "turn": 0,
   "clueRound": 1,
@@ -78,10 +79,10 @@
   "canJudge": false,
   "imposterLeft": false,
   "scores": {
-   "5731afe7": 0,
-   "d0482fb3": 0,
-   "d6a96184": 0,
-   "709dae60": 0
+   "7a81c532": 0,
+   "4a005240": 0,
+   "f8be35c1": 0,
+   "5562fcec": 0
   },
   "options": {
    "typedClues": false,
@@ -91,6 +92,6 @@
  "mirror": null,
  "version": 9,
  "isPublic": false,
- "playId": "6ce3a9fd-ad3a-4b90-a4ca-4913ec22f95c",
- "serverNow": 1796570044517
+ "playId": "c0e6dbe5-72ce-4edd-9d34-bf08269dcab2",
+ "serverNow": 1796753285202
 }

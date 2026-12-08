@@ -1,0 +1,1035 @@
+{
+ "name": "bots-shapes-6p",
+ "engine": "roomBots",
+ "init": {
+  "game": "shapes",
+  "players": [
+   {
+    "id": "ada",
+    "name": "Ada"
+   },
+   {
+    "id": "bayo",
+    "name": "Bayo"
+   },
+   {
+    "id": "chi",
+    "name": "Chi"
+   },
+   {
+    "id": "dayo",
+    "name": "Dayo"
+   },
+   {
+    "id": "efe",
+    "name": "Efe"
+   },
+   {
+    "id": "femi",
+    "name": "Femi"
+   }
+  ],
+  "seed": 3,
+  "limit": 3000
+ },
+ "expect": {
+  "state": {
+   "variant": "shapes",
+   "phase": "over",
+   "roster": [
+    "ada",
+    "bayo",
+    "chi",
+    "dayo",
+    "efe",
+    "femi"
+   ],
+   "players": [
+    "bayo",
+    "chi",
+    "dayo",
+    "femi",
+    "ada",
+    "efe"
+   ],
+   "hands": {
+    "bayo": [
+     "star:4",
+     "whot:20",
+     "whot:20",
+     "whot:20"
+    ],
+    "chi": [
+     "triangle:14",
+     "triangle:7",
+     "circle:7",
+     "triangle:3",
+     "square:3",
+     "star:7",
+     "circle:12",
+     "triangle:8",
+     "circle:1"
+    ],
+    "dayo": [
+     "circle:14",
+     "whot:20",
+     "circle:13",
+     "triangle:11",
+     "triangle:10",
+     "square:10",
+     "star:5"
+    ],
+    "femi": [
+     "circle:3",
+     "circle:11",
+     "square:14",
+     "cross:13",
+     "square:5",
+     "star:8",
+     "star:1",
+     "cross:10"
+    ],
+    "ada": [
+     "whot:20",
+     "circle:8",
+     "circle:10",
+     "circle:4"
+    ],
+    "efe": [
+     "triangle:4",
+     "triangle:12",
+     "triangle:1"
+    ]
+   },
+   "market": [],
+   "pile": [
+    "star:3",
+    "star:2",
+    "triangle:2",
+    "circle:2",
+    "circle:5",
+    "triangle:5",
+    "triangle:13",
+    "square:13",
+    "square:2",
+    "cross:2",
+    "cross:11",
+    "cross:5",
+    "cross:3",
+    "cross:7",
+    "square:7",
+    "square:11",
+    "square:1",
+    "cross:1",
+    "cross:14"
+   ],
+   "turn": 0,
+   "pending": null,
+   "called": null,
+   "winner": "efe",
+   "points": {
+    "bayo": 68,
+    "chi": 69,
+    "dayo": 88,
+    "femi": 74,
+    "ada": 42,
+    "efe": 17
+   },
+   "wins": {
+    "bayo": 0,
+    "chi": 0,
+    "dayo": 0,
+    "femi": 0,
+    "ada": 0,
+    "efe": 1
+   },
+   "last": {
+    "by": "bayo",
+    "type": "market",
+    "card": "cross:14"
+   },
+   "moves": 27,
+   "games": 1,
+   "rng": 3151602053
+  },
+  "moves": [
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "star:2"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "triangle:2"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "femi",
+    {
+     "type": "play",
+     "card": "circle:2"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "efe",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "circle:5"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "play",
+     "card": "triangle:5"
+    }
+   ],
+   [
+    "femi",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "triangle:13"
+    }
+   ],
+   [
+    "efe",
+    {
+     "type": "play",
+     "card": "square:13"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "square:2"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "play",
+     "card": "cross:2"
+    }
+   ],
+   [
+    "femi",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "cross:11"
+    }
+   ],
+   [
+    "efe",
+    {
+     "type": "play",
+     "card": "cross:5"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "cross:3"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "play",
+     "card": "cross:7"
+    }
+   ],
+   [
+    "femi",
+    {
+     "type": "play",
+     "card": "square:7"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "square:11"
+    }
+   ],
+   [
+    "efe",
+    {
+     "type": "play",
+     "card": "square:1"
+    }
+   ],
+   [
+    "efe",
+    {
+     "type": "play",
+     "card": "cross:1"
+    }
+   ],
+   [
+    "efe",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "cross:14"
+    }
+   ]
+  ],
+  "views": {
+   "ada": {
+    "variant": "shapes",
+    "phase": "over",
+    "players": [
+     "bayo",
+     "chi",
+     "dayo",
+     "femi",
+     "ada",
+     "efe"
+    ],
+    "counts": {
+     "bayo": 4,
+     "chi": 9,
+     "dayo": 7,
+     "femi": 8,
+     "ada": 4,
+     "efe": 3
+    },
+    "hand": [
+     "whot:20",
+     "circle:8",
+     "circle:10",
+     "circle:4"
+    ],
+    "playable": [],
+    "top": "cross:14",
+    "pileSize": 19,
+    "market": 0,
+    "turn": null,
+    "pending": null,
+    "called": null,
+    "winner": "efe",
+    "points": {
+     "bayo": 68,
+     "chi": 69,
+     "dayo": 88,
+     "femi": 74,
+     "ada": 42,
+     "efe": 17
+    },
+    "hands": {
+     "bayo": [
+      "star:4",
+      "whot:20",
+      "whot:20",
+      "whot:20"
+     ],
+     "chi": [
+      "triangle:14",
+      "triangle:7",
+      "circle:7",
+      "triangle:3",
+      "square:3",
+      "star:7",
+      "circle:12",
+      "triangle:8",
+      "circle:1"
+     ],
+     "dayo": [
+      "circle:14",
+      "whot:20",
+      "circle:13",
+      "triangle:11",
+      "triangle:10",
+      "square:10",
+      "star:5"
+     ],
+     "femi": [
+      "circle:3",
+      "circle:11",
+      "square:14",
+      "cross:13",
+      "square:5",
+      "star:8",
+      "star:1",
+      "cross:10"
+     ],
+     "ada": [
+      "whot:20",
+      "circle:8",
+      "circle:10",
+      "circle:4"
+     ],
+     "efe": [
+      "triangle:4",
+      "triangle:12",
+      "triangle:1"
+     ]
+    },
+    "wins": {
+     "bayo": 0,
+     "chi": 0,
+     "dayo": 0,
+     "femi": 0,
+     "ada": 0,
+     "efe": 1
+    },
+    "last": {
+     "by": "bayo",
+     "type": "market",
+     "card": "cross:14"
+    },
+    "moves": 27,
+    "games": 1,
+    "seated": true,
+    "suits": [
+     "circle",
+     "triangle",
+     "cross",
+     "square",
+     "star"
+    ]
+   },
+   "bayo": {
+    "variant": "shapes",
+    "phase": "over",
+    "players": [
+     "bayo",
+     "chi",
+     "dayo",
+     "femi",
+     "ada",
+     "efe"
+    ],
+    "counts": {
+     "bayo": 4,
+     "chi": 9,
+     "dayo": 7,
+     "femi": 8,
+     "ada": 4,
+     "efe": 3
+    },
+    "hand": [
+     "star:4",
+     "whot:20",
+     "whot:20",
+     "whot:20"
+    ],
+    "playable": [],
+    "top": "cross:14",
+    "pileSize": 19,
+    "market": 0,
+    "turn": null,
+    "pending": null,
+    "called": null,
+    "winner": "efe",
+    "points": {
+     "bayo": 68,
+     "chi": 69,
+     "dayo": 88,
+     "femi": 74,
+     "ada": 42,
+     "efe": 17
+    },
+    "hands": {
+     "bayo": [
+      "star:4",
+      "whot:20",
+      "whot:20",
+      "whot:20"
+     ],
+     "chi": [
+      "triangle:14",
+      "triangle:7",
+      "circle:7",
+      "triangle:3",
+      "square:3",
+      "star:7",
+      "circle:12",
+      "triangle:8",
+      "circle:1"
+     ],
+     "dayo": [
+      "circle:14",
+      "whot:20",
+      "circle:13",
+      "triangle:11",
+      "triangle:10",
+      "square:10",
+      "star:5"
+     ],
+     "femi": [
+      "circle:3",
+      "circle:11",
+      "square:14",
+      "cross:13",
+      "square:5",
+      "star:8",
+      "star:1",
+      "cross:10"
+     ],
+     "ada": [
+      "whot:20",
+      "circle:8",
+      "circle:10",
+      "circle:4"
+     ],
+     "efe": [
+      "triangle:4",
+      "triangle:12",
+      "triangle:1"
+     ]
+    },
+    "wins": {
+     "bayo": 0,
+     "chi": 0,
+     "dayo": 0,
+     "femi": 0,
+     "ada": 0,
+     "efe": 1
+    },
+    "last": {
+     "by": "bayo",
+     "type": "market",
+     "card": "cross:14"
+    },
+    "moves": 27,
+    "games": 1,
+    "seated": true,
+    "suits": [
+     "circle",
+     "triangle",
+     "cross",
+     "square",
+     "star"
+    ]
+   },
+   "chi": {
+    "variant": "shapes",
+    "phase": "over",
+    "players": [
+     "bayo",
+     "chi",
+     "dayo",
+     "femi",
+     "ada",
+     "efe"
+    ],
+    "counts": {
+     "bayo": 4,
+     "chi": 9,
+     "dayo": 7,
+     "femi": 8,
+     "ada": 4,
+     "efe": 3
+    },
+    "hand": [
+     "triangle:14",
+     "triangle:7",
+     "circle:7",
+     "triangle:3",
+     "square:3",
+     "star:7",
+     "circle:12",
+     "triangle:8",
+     "circle:1"
+    ],
+    "playable": [],
+    "top": "cross:14",
+    "pileSize": 19,
+    "market": 0,
+    "turn": null,
+    "pending": null,
+    "called": null,
+    "winner": "efe",
+    "points": {
+     "bayo": 68,
+     "chi": 69,
+     "dayo": 88,
+     "femi": 74,
+     "ada": 42,
+     "efe": 17
+    },
+    "hands": {
+     "bayo": [
+      "star:4",
+      "whot:20",
+      "whot:20",
+      "whot:20"
+     ],
+     "chi": [
+      "triangle:14",
+      "triangle:7",
+      "circle:7",
+      "triangle:3",
+      "square:3",
+      "star:7",
+      "circle:12",
+      "triangle:8",
+      "circle:1"
+     ],
+     "dayo": [
+      "circle:14",
+      "whot:20",
+      "circle:13",
+      "triangle:11",
+      "triangle:10",
+      "square:10",
+      "star:5"
+     ],
+     "femi": [
+      "circle:3",
+      "circle:11",
+      "square:14",
+      "cross:13",
+      "square:5",
+      "star:8",
+      "star:1",
+      "cross:10"
+     ],
+     "ada": [
+      "whot:20",
+      "circle:8",
+      "circle:10",
+      "circle:4"
+     ],
+     "efe": [
+      "triangle:4",
+      "triangle:12",
+      "triangle:1"
+     ]
+    },
+    "wins": {
+     "bayo": 0,
+     "chi": 0,
+     "dayo": 0,
+     "femi": 0,
+     "ada": 0,
+     "efe": 1
+    },
+    "last": {
+     "by": "bayo",
+     "type": "market",
+     "card": "cross:14"
+    },
+    "moves": 27,
+    "games": 1,
+    "seated": true,
+    "suits": [
+     "circle",
+     "triangle",
+     "cross",
+     "square",
+     "star"
+    ]
+   },
+   "dayo": {
+    "variant": "shapes",
+    "phase": "over",
+    "players": [
+     "bayo",
+     "chi",
+     "dayo",
+     "femi",
+     "ada",
+     "efe"
+    ],
+    "counts": {
+     "bayo": 4,
+     "chi": 9,
+     "dayo": 7,
+     "femi": 8,
+     "ada": 4,
+     "efe": 3
+    },
+    "hand": [
+     "circle:14",
+     "whot:20",
+     "circle:13",
+     "triangle:11",
+     "triangle:10",
+     "square:10",
+     "star:5"
+    ],
+    "playable": [],
+    "top": "cross:14",
+    "pileSize": 19,
+    "market": 0,
+    "turn": null,
+    "pending": null,
+    "called": null,
+    "winner": "efe",
+    "points": {
+     "bayo": 68,
+     "chi": 69,
+     "dayo": 88,
+     "femi": 74,
+     "ada": 42,
+     "efe": 17
+    },
+    "hands": {
+     "bayo": [
+      "star:4",
+      "whot:20",
+      "whot:20",
+      "whot:20"
+     ],
+     "chi": [
+      "triangle:14",
+      "triangle:7",
+      "circle:7",
+      "triangle:3",
+      "square:3",
+      "star:7",
+      "circle:12",
+      "triangle:8",
+      "circle:1"
+     ],
+     "dayo": [
+      "circle:14",
+      "whot:20",
+      "circle:13",
+      "triangle:11",
+      "triangle:10",
+      "square:10",
+      "star:5"
+     ],
+     "femi": [
+      "circle:3",
+      "circle:11",
+      "square:14",
+      "cross:13",
+      "square:5",
+      "star:8",
+      "star:1",
+      "cross:10"
+     ],
+     "ada": [
+      "whot:20",
+      "circle:8",
+      "circle:10",
+      "circle:4"
+     ],
+     "efe": [
+      "triangle:4",
+      "triangle:12",
+      "triangle:1"
+     ]
+    },
+    "wins": {
+     "bayo": 0,
+     "chi": 0,
+     "dayo": 0,
+     "femi": 0,
+     "ada": 0,
+     "efe": 1
+    },
+    "last": {
+     "by": "bayo",
+     "type": "market",
+     "card": "cross:14"
+    },
+    "moves": 27,
+    "games": 1,
+    "seated": true,
+    "suits": [
+     "circle",
+     "triangle",
+     "cross",
+     "square",
+     "star"
+    ]
+   },
+   "efe": {
+    "variant": "shapes",
+    "phase": "over",
+    "players": [
+     "bayo",
+     "chi",
+     "dayo",
+     "femi",
+     "ada",
+     "efe"
+    ],
+    "counts": {
+     "bayo": 4,
+     "chi": 9,
+     "dayo": 7,
+     "femi": 8,
+     "ada": 4,
+     "efe": 3
+    },
+    "hand": [
+     "triangle:4",
+     "triangle:12",
+     "triangle:1"
+    ],
+    "playable": [],
+    "top": "cross:14",
+    "pileSize": 19,
+    "market": 0,
+    "turn": null,
+    "pending": null,
+    "called": null,
+    "winner": "efe",
+    "points": {
+     "bayo": 68,
+     "chi": 69,
+     "dayo": 88,
+     "femi": 74,
+     "ada": 42,
+     "efe": 17
+    },
+    "hands": {
+     "bayo": [
+      "star:4",
+      "whot:20",
+      "whot:20",
+      "whot:20"
+     ],
+     "chi": [
+      "triangle:14",
+      "triangle:7",
+      "circle:7",
+      "triangle:3",
+      "square:3",
+      "star:7",
+      "circle:12",
+      "triangle:8",
+      "circle:1"
+     ],
+     "dayo": [
+      "circle:14",
+      "whot:20",
+      "circle:13",
+      "triangle:11",
+      "triangle:10",
+      "square:10",
+      "star:5"
+     ],
+     "femi": [
+      "circle:3",
+      "circle:11",
+      "square:14",
+      "cross:13",
+      "square:5",
+      "star:8",
+      "star:1",
+      "cross:10"
+     ],
+     "ada": [
+      "whot:20",
+      "circle:8",
+      "circle:10",
+      "circle:4"
+     ],
+     "efe": [
+      "triangle:4",
+      "triangle:12",
+      "triangle:1"
+     ]
+    },
+    "wins": {
+     "bayo": 0,
+     "chi": 0,
+     "dayo": 0,
+     "femi": 0,
+     "ada": 0,
+     "efe": 1
+    },
+    "last": {
+     "by": "bayo",
+     "type": "market",
+     "card": "cross:14"
+    },
+    "moves": 27,
+    "games": 1,
+    "seated": true,
+    "suits": [
+     "circle",
+     "triangle",
+     "cross",
+     "square",
+     "star"
+    ]
+   },
+   "femi": {
+    "variant": "shapes",
+    "phase": "over",
+    "players": [
+     "bayo",
+     "chi",
+     "dayo",
+     "femi",
+     "ada",
+     "efe"
+    ],
+    "counts": {
+     "bayo": 4,
+     "chi": 9,
+     "dayo": 7,
+     "femi": 8,
+     "ada": 4,
+     "efe": 3
+    },
+    "hand": [
+     "circle:3",
+     "circle:11",
+     "square:14",
+     "cross:13",
+     "square:5",
+     "star:8",
+     "star:1",
+     "cross:10"
+    ],
+    "playable": [],
+    "top": "cross:14",
+    "pileSize": 19,
+    "market": 0,
+    "turn": null,
+    "pending": null,
+    "called": null,
+    "winner": "efe",
+    "points": {
+     "bayo": 68,
+     "chi": 69,
+     "dayo": 88,
+     "femi": 74,
+     "ada": 42,
+     "efe": 17
+    },
+    "hands": {
+     "bayo": [
+      "star:4",
+      "whot:20",
+      "whot:20",
+      "whot:20"
+     ],
+     "chi": [
+      "triangle:14",
+      "triangle:7",
+      "circle:7",
+      "triangle:3",
+      "square:3",
+      "star:7",
+      "circle:12",
+      "triangle:8",
+      "circle:1"
+     ],
+     "dayo": [
+      "circle:14",
+      "whot:20",
+      "circle:13",
+      "triangle:11",
+      "triangle:10",
+      "square:10",
+      "star:5"
+     ],
+     "femi": [
+      "circle:3",
+      "circle:11",
+      "square:14",
+      "cross:13",
+      "square:5",
+      "star:8",
+      "star:1",
+      "cross:10"
+     ],
+     "ada": [
+      "whot:20",
+      "circle:8",
+      "circle:10",
+      "circle:4"
+     ],
+     "efe": [
+      "triangle:4",
+      "triangle:12",
+      "triangle:1"
+     ]
+    },
+    "wins": {
+     "bayo": 0,
+     "chi": 0,
+     "dayo": 0,
+     "femi": 0,
+     "ada": 0,
+     "efe": 1
+    },
+    "last": {
+     "by": "bayo",
+     "type": "market",
+     "card": "cross:14"
+    },
+    "moves": 27,
+    "games": 1,
+    "seated": true,
+    "suits": [
+     "circle",
+     "triangle",
+     "cross",
+     "square",
+     "star"
+    ]
+   }
+  }
+ }
+}

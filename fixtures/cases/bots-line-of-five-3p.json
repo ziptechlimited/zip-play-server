@@ -1,0 +1,1635 @@
+{
+ "name": "bots-line-of-five-3p",
+ "engine": "roomBots",
+ "init": {
+  "game": "line-of-five",
+  "players": [
+   {
+    "id": "ada",
+    "name": "Ada"
+   },
+   {
+    "id": "bayo",
+    "name": "Bayo"
+   },
+   {
+    "id": "chi",
+    "name": "Chi"
+   }
+  ],
+  "seed": 3,
+  "limit": 3000
+ },
+ "expect": {
+  "state": {
+   "phase": "over",
+   "roster": [
+    "ada",
+    "bayo",
+    "chi"
+   ],
+   "players": [
+    "ada",
+    "chi",
+    "bayo"
+   ],
+   "teamOf": {
+    "ada": 0,
+    "chi": 1,
+    "bayo": 2
+   },
+   "teams": 3,
+   "need": 1,
+   "chips": [
+    -1,
+    2,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    -1,
+    0,
+    1,
+    1,
+    1,
+    2,
+    2,
+    0,
+    2,
+    0,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    2,
+    2,
+    2,
+    2,
+    0,
+    2,
+    1,
+    0,
+    1,
+    0,
+    2,
+    1,
+    1,
+    0,
+    0,
+    2,
+    2,
+    2,
+    1,
+    1,
+    0,
+    1,
+    2,
+    1,
+    0,
+    1,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    0,
+    2,
+    0,
+    0,
+    2,
+    1,
+    2,
+    2,
+    1,
+    2,
+    2,
+    0,
+    0,
+    2,
+    1,
+    0,
+    1,
+    2,
+    1,
+    0,
+    0,
+    1,
+    1,
+    -1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0,
+    -1
+   ],
+   "lines": [],
+   "hands": {
+    "ada": [
+     "7S",
+     "7C",
+     "QH",
+     "3H",
+     "10D",
+     "2S"
+    ],
+    "chi": [
+     "JC",
+     "6C",
+     "QD",
+     "6S",
+     "KD",
+     "6S"
+    ],
+    "bayo": [
+     "JS",
+     "JS",
+     "2H",
+     "8D",
+     "5C",
+     "AC"
+    ]
+   },
+   "deck": [
+    "8S",
+    "5H",
+    "QC",
+    "9C",
+    "6H",
+    "9D",
+    "9S",
+    "3C",
+    "5C",
+    "4H",
+    "3D",
+    "3D",
+    "QC",
+    "7H",
+    "10C",
+    "3S",
+    "10S",
+    "8S",
+    "AD",
+    "AD",
+    "10S",
+    "QS",
+    "2H",
+    "6C",
+    "KC",
+    "4D",
+    "QD",
+    "5D",
+    "4C",
+    "3S",
+    "8C",
+    "JD",
+    "10D",
+    "5S",
+    "QH",
+    "7H",
+    "6D",
+    "8D",
+    "6D",
+    "9H",
+    "8C",
+    "AS",
+    "7C",
+    "AS",
+    "JD",
+    "10H",
+    "KH",
+    "7D",
+    "4S",
+    "2D",
+    "8H",
+    "4S",
+    "9H",
+    "5H",
+    "AH",
+    "5D",
+    "4C"
+   ],
+   "discard": [
+    "AH",
+    "KH",
+    "3H",
+    "KS",
+    "2C",
+    "2S",
+    "8H",
+    "3C",
+    "5S",
+    "10C",
+    "AC",
+    "KC",
+    "JH",
+    "9S",
+    "2D",
+    "KS",
+    "7D",
+    "4H",
+    "JC",
+    "KD",
+    "6H",
+    "QS",
+    "9C",
+    "10H",
+    "JH",
+    "4D",
+    "7S",
+    "2C",
+    "9D"
+   ],
+   "turn": 0,
+   "swapped": true,
+   "winner": null,
+   "ending": "full",
+   "passes": 0,
+   "last": {
+    "by": "ada",
+    "card": "9D",
+    "cell": 39,
+    "removed": false
+   },
+   "moves": 116,
+   "games": 1,
+   "rng": 1936719310
+  },
+  "moves": [
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "8D",
+     "cell": 69
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "QC",
+     "cell": 91
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "4C",
+     "cell": 19
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "7S",
+     "cell": 79
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "10S",
+     "cell": 11
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "10H",
+     "cell": 33
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "QD",
+     "cell": 58
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "10C",
+     "cell": 88
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "3C",
+     "cell": 97
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "7C",
+     "cell": 43
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "8S",
+     "cell": 12
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "AH",
+     "cell": 52
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "8H",
+     "cell": 61
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "6S",
+     "cell": 23
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "6H",
+     "cell": 21
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "AC",
+     "cell": 29
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "4H",
+     "cell": 24
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "6D",
+     "cell": 20
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "4S",
+     "cell": 10
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "6C",
+     "cell": 25
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "7S",
+     "cell": 30
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "2S",
+     "cell": 50
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "6C",
+     "cell": 26
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "JD",
+     "cell": 22
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "10C",
+     "cell": 27
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "9H",
+     "cell": 89
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "5S",
+     "cell": 47
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "5H",
+     "cell": 98
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "10S",
+     "cell": 28
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "9D",
+     "cell": 77
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "8S",
+     "cell": 37
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "KD",
+     "cell": 41
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "2H",
+     "cell": 76
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "5C",
+     "cell": 67
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "10D",
+     "cell": 49
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "QH",
+     "cell": 46
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "KH",
+     "cell": 59
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "AD",
+     "cell": 48
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "5H",
+     "cell": 45
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "3C",
+     "cell": 54
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "QH",
+     "cell": 81
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "9S",
+     "cell": 35
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "3H",
+     "cell": 34
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "8C",
+     "cell": 55
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "10D",
+     "cell": 66
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "2D",
+     "cell": 56
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "5C",
+     "cell": 75
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "7H",
+     "cell": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "4C",
+     "cell": 70
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "AD",
+     "cell": 85
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "QC",
+     "cell": 57
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "7D",
+     "cell": 86
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "KS",
+     "cell": 92
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "9C",
+     "cell": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "3D",
+     "cell": 78
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "2S",
+     "cell": 72
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "KC",
+     "cell": 40
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "KC",
+     "cell": 18
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "8C",
+     "cell": 63
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "7C",
+     "cell": 13
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "QS",
+     "cell": 93
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "5D",
+     "cell": 38
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "4H",
+     "cell": 14
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "AS",
+     "cell": 44
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "6D",
+     "cell": 65
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "3S",
+     "cell": 71
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "JD",
+     "cell": 95
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "KS",
+     "cell": 42
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "9H",
+     "cell": 80
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "AS",
+     "cell": 87
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "8D",
+     "cell": 96
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "2C",
+     "cell": 32
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "10H",
+     "cell": 60
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "9S",
+     "cell": 83
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "3S",
+     "cell": 74
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "QD",
+     "cell": 94
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "7H",
+     "cell": 53
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "6S",
+     "cell": 31
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "QS",
+     "cell": 4
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "4D",
+     "cell": 36
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "2H",
+     "cell": 73
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "4S",
+     "cell": 62
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "swap",
+     "card": "4D"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "JC",
+     "cell": 64
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "swap",
+     "card": "5D"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "KD",
+     "cell": 68
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "3D",
+     "cell": 3
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "swap",
+     "card": "AH"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "KH",
+     "cell": 51
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "3H",
+     "cell": 15
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "swap",
+     "card": "KS"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "2C",
+     "cell": 16
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "swap",
+     "card": "2S"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "8H",
+     "cell": 5
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "swap",
+     "card": "3C"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "5S",
+     "cell": 84
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "swap",
+     "card": "10C"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "AC",
+     "cell": 82
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "swap",
+     "card": "KC"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "JH",
+     "cell": 13
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "swap",
+     "card": "9S"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "2D",
+     "cell": 8
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "swap",
+     "card": "KS"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "7D",
+     "cell": 7
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "swap",
+     "card": "4H"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "JC",
+     "cell": 13
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "swap",
+     "card": "KD"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "6H",
+     "cell": 17
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "swap",
+     "card": "QS"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "9C",
+     "cell": 6
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "swap",
+     "card": "10H"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "JH",
+     "cell": 30
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "swap",
+     "card": "4D"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "7S",
+     "cell": 30
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "swap",
+     "card": "2C"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "9D",
+     "cell": 39
+    }
+   ]
+  ],
+  "views": {
+   "ada": {
+    "phase": "over",
+    "players": [
+     "ada",
+     "chi",
+     "bayo"
+    ],
+    "teamOf": {
+     "ada": 0,
+     "chi": 1,
+     "bayo": 2
+    },
+    "teams": 3,
+    "need": 1,
+    "chips": [
+     -1,
+     2,
+     2,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     -1,
+     0,
+     1,
+     1,
+     1,
+     2,
+     2,
+     0,
+     2,
+     0,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     2,
+     2,
+     2,
+     2,
+     0,
+     2,
+     1,
+     0,
+     1,
+     0,
+     2,
+     1,
+     1,
+     0,
+     0,
+     2,
+     2,
+     2,
+     1,
+     1,
+     0,
+     1,
+     2,
+     1,
+     0,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     2,
+     0,
+     2,
+     0,
+     0,
+     2,
+     1,
+     2,
+     2,
+     1,
+     2,
+     2,
+     0,
+     0,
+     2,
+     1,
+     0,
+     1,
+     2,
+     1,
+     0,
+     0,
+     1,
+     1,
+     -1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     2,
+     0,
+     -1
+    ],
+    "lines": [],
+    "hand": [
+     "7S",
+     "7C",
+     "QH",
+     "3H",
+     "10D",
+     "2S"
+    ],
+    "counts": {
+     "ada": 6,
+     "chi": 6,
+     "bayo": 6
+    },
+    "options": {},
+    "dead": [],
+    "stuck": false,
+    "turn": null,
+    "deck": 57,
+    "winner": null,
+    "ending": "full",
+    "last": {
+     "by": "ada",
+     "card": "9D",
+     "cell": 39,
+     "removed": false
+    },
+    "moves": 116,
+    "games": 1,
+    "seated": true
+   },
+   "bayo": {
+    "phase": "over",
+    "players": [
+     "ada",
+     "chi",
+     "bayo"
+    ],
+    "teamOf": {
+     "ada": 0,
+     "chi": 1,
+     "bayo": 2
+    },
+    "teams": 3,
+    "need": 1,
+    "chips": [
+     -1,
+     2,
+     2,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     -1,
+     0,
+     1,
+     1,
+     1,
+     2,
+     2,
+     0,
+     2,
+     0,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     2,
+     2,
+     2,
+     2,
+     0,
+     2,
+     1,
+     0,
+     1,
+     0,
+     2,
+     1,
+     1,
+     0,
+     0,
+     2,
+     2,
+     2,
+     1,
+     1,
+     0,
+     1,
+     2,
+     1,
+     0,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     2,
+     0,
+     2,
+     0,
+     0,
+     2,
+     1,
+     2,
+     2,
+     1,
+     2,
+     2,
+     0,
+     0,
+     2,
+     1,
+     0,
+     1,
+     2,
+     1,
+     0,
+     0,
+     1,
+     1,
+     -1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     2,
+     0,
+     -1
+    ],
+    "lines": [],
+    "hand": [
+     "JS",
+     "JS",
+     "2H",
+     "8D",
+     "5C",
+     "AC"
+    ],
+    "counts": {
+     "ada": 6,
+     "chi": 6,
+     "bayo": 6
+    },
+    "options": {},
+    "dead": [],
+    "stuck": false,
+    "turn": null,
+    "deck": 57,
+    "winner": null,
+    "ending": "full",
+    "last": {
+     "by": "ada",
+     "card": "9D",
+     "cell": 39,
+     "removed": false
+    },
+    "moves": 116,
+    "games": 1,
+    "seated": true
+   },
+   "chi": {
+    "phase": "over",
+    "players": [
+     "ada",
+     "chi",
+     "bayo"
+    ],
+    "teamOf": {
+     "ada": 0,
+     "chi": 1,
+     "bayo": 2
+    },
+    "teams": 3,
+    "need": 1,
+    "chips": [
+     -1,
+     2,
+     2,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     -1,
+     0,
+     1,
+     1,
+     1,
+     2,
+     2,
+     0,
+     2,
+     0,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     2,
+     2,
+     2,
+     2,
+     0,
+     2,
+     1,
+     0,
+     1,
+     0,
+     2,
+     1,
+     1,
+     0,
+     0,
+     2,
+     2,
+     2,
+     1,
+     1,
+     0,
+     1,
+     2,
+     1,
+     0,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     2,
+     0,
+     2,
+     0,
+     0,
+     2,
+     1,
+     2,
+     2,
+     1,
+     2,
+     2,
+     0,
+     0,
+     2,
+     1,
+     0,
+     1,
+     2,
+     1,
+     0,
+     0,
+     1,
+     1,
+     -1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     2,
+     0,
+     -1
+    ],
+    "lines": [],
+    "hand": [
+     "JC",
+     "6C",
+     "QD",
+     "6S",
+     "KD",
+     "6S"
+    ],
+    "counts": {
+     "ada": 6,
+     "chi": 6,
+     "bayo": 6
+    },
+    "options": {},
+    "dead": [],
+    "stuck": false,
+    "turn": null,
+    "deck": 57,
+    "winner": null,
+    "ending": "full",
+    "last": {
+     "by": "ada",
+     "card": "9D",
+     "cell": 39,
+     "removed": false
+    },
+    "moves": 116,
+    "games": 1,
+    "seated": true
+   }
+  }
+ }
+}

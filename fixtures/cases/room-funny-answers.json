@@ -1,0 +1,346 @@
+{
+ "name": "room-funny-answers",
+ "engine": "room",
+ "init": {
+  "game": "funny-answers",
+  "players": [
+   {
+    "id": "ada",
+    "name": "Ada"
+   },
+   {
+    "id": "bayo",
+    "name": "Bayo"
+   },
+   {
+    "id": "chi",
+    "name": "Chi"
+   },
+   {
+    "id": "dayo",
+    "name": "Dayo"
+   }
+  ],
+  "cards": [
+   {
+    "id": "Worst pilot announcement",
+    "text": "Worst pilot announcement",
+    "kind": "x",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   },
+   {
+    "id": "Bad restaurant name",
+    "text": "Bad restaurant name",
+    "kind": "x",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   },
+   {
+    "id": "Honest bank slogan",
+    "text": "Honest bank slogan",
+    "kind": "x",
+    "tier": "clean",
+    "groups": [
+     "*"
+    ]
+   }
+  ],
+  "seed": 12,
+  "options": {
+   "rounds": 2
+  }
+ },
+ "actions": [
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "text": "  Brace for impact, just kidding  "
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "text": "Who has the map?"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "text": ""
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "text": "Seatbelts optional"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "text": "I learnt on YouTube"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "choice": 0
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "choice": 1
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "choice": 2
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "choice": 3
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "choice": 0
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "choice": 1
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "next"
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "next"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "answer",
+    "text": "Mama put"
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "closeAnswers"
+   }
+  },
+  {
+   "sync": [
+    {
+     "id": "ada",
+     "name": "Ada"
+    },
+    {
+     "id": "bayo",
+     "name": "Bayo"
+    },
+    {
+     "id": "chi",
+     "name": "Chi"
+    }
+   ]
+  }
+ ],
+ "expect": {
+  "state": {
+   "phase": "reveal",
+   "round": 2,
+   "rounds": 2,
+   "roster": [
+    "ada",
+    "bayo",
+    "chi"
+   ],
+   "players": [
+    "ada",
+    "bayo",
+    "chi"
+   ],
+   "prompt": "Worst pilot announcement",
+   "prompts": [
+    "Worst pilot announcement",
+    "Bad restaurant name",
+    "Honest bank slogan"
+   ],
+   "order": [
+    1,
+    0,
+    2
+   ],
+   "cursor": 2,
+   "rng": 567894485,
+   "answers": {
+    "ada": "Mama put"
+   },
+   "shown": [
+    "ada"
+   ],
+   "votes": {},
+   "gained": {
+    "ada": 0
+   },
+   "scores": {
+    "ada": 0,
+    "bayo": 300,
+    "chi": 100,
+    "dayo": 100
+   }
+  },
+  "views": {
+   "ada": {
+    "phase": "reveal",
+    "round": 2,
+    "rounds": 2,
+    "prompt": "Worst pilot announcement",
+    "players": [
+     "ada",
+     "bayo",
+     "chi"
+    ],
+    "answered": [
+     "ada"
+    ],
+    "myAnswer": "Mama put",
+    "answers": [
+     {
+      "choice": 0,
+      "text": "Mama put",
+      "mine": true,
+      "author": "ada",
+      "voters": []
+     }
+    ],
+    "voted": [],
+    "myVote": null,
+    "gained": {
+     "ada": 0
+    },
+    "scores": {
+     "ada": 0,
+     "bayo": 300,
+     "chi": 100,
+     "dayo": 100
+    }
+   },
+   "bayo": {
+    "phase": "reveal",
+    "round": 2,
+    "rounds": 2,
+    "prompt": "Worst pilot announcement",
+    "players": [
+     "ada",
+     "bayo",
+     "chi"
+    ],
+    "answered": [
+     "ada"
+    ],
+    "myAnswer": null,
+    "answers": [
+     {
+      "choice": 0,
+      "text": "Mama put",
+      "mine": false,
+      "author": "ada",
+      "voters": []
+     }
+    ],
+    "voted": [],
+    "myVote": null,
+    "gained": {
+     "ada": 0
+    },
+    "scores": {
+     "ada": 0,
+     "bayo": 300,
+     "chi": 100,
+     "dayo": 100
+    }
+   },
+   "chi": {
+    "phase": "reveal",
+    "round": 2,
+    "rounds": 2,
+    "prompt": "Worst pilot announcement",
+    "players": [
+     "ada",
+     "bayo",
+     "chi"
+    ],
+    "answered": [
+     "ada"
+    ],
+    "myAnswer": null,
+    "answers": [
+     {
+      "choice": 0,
+      "text": "Mama put",
+      "mine": false,
+      "author": "ada",
+      "voters": []
+     }
+    ],
+    "voted": [],
+    "myVote": null,
+    "gained": {
+     "ada": 0
+    },
+    "scores": {
+     "ada": 0,
+     "bayo": 300,
+     "chi": 100,
+     "dayo": 100
+    }
+   }
+  }
+ }
+}

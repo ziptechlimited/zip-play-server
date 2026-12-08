@@ -1,0 +1,370 @@
+{
+ "name": "bots-shapes-2p",
+ "engine": "roomBots",
+ "init": {
+  "game": "shapes",
+  "players": [
+   {
+    "id": "ada",
+    "name": "Ada"
+   },
+   {
+    "id": "bayo",
+    "name": "Bayo"
+   }
+  ],
+  "seed": 1,
+  "limit": 3000
+ },
+ "expect": {
+  "state": {
+   "variant": "shapes",
+   "phase": "over",
+   "roster": [
+    "ada",
+    "bayo"
+   ],
+   "players": [
+    "ada",
+    "bayo"
+   ],
+   "hands": {
+    "ada": [],
+    "bayo": [
+     "star:8",
+     "square:7",
+     "triangle:14",
+     "square:1",
+     "triangle:4",
+     "circle:3",
+     "circle:10",
+     "cross:7",
+     "cross:10",
+     "star:1",
+     "cross:3",
+     "triangle:3",
+     "circle:1",
+     "whot:20"
+    ]
+   },
+   "market": [
+    "square:11",
+    "circle:11",
+    "star:4",
+    "cross:14",
+    "cross:11",
+    "square:14",
+    "whot:20",
+    "triangle:10",
+    "triangle:11",
+    "circle:14",
+    "star:3",
+    "circle:12",
+    "triangle:13",
+    "triangle:12",
+    "triangle:5",
+    "whot:20",
+    "triangle:8",
+    "circle:5",
+    "circle:8",
+    "square:3",
+    "square:10",
+    "circle:7",
+    "triangle:7",
+    "star:2",
+    "triangle:1",
+    "circle:2",
+    "star:7",
+    "circle:4"
+   ],
+   "pile": [
+    "circle:13",
+    "square:13",
+    "cross:13",
+    "cross:1",
+    "whot:20",
+    "whot:20",
+    "star:5",
+    "square:5",
+    "cross:5",
+    "cross:2",
+    "triangle:2",
+    "square:2"
+   ],
+   "turn": 0,
+   "pending": null,
+   "called": null,
+   "winner": "ada",
+   "points": {
+    "ada": 0,
+    "bayo": 101
+   },
+   "wins": {
+    "ada": 1,
+    "bayo": 0
+   },
+   "last": {
+    "by": "ada",
+    "type": "play",
+    "card": "square:2"
+   },
+   "moves": 16,
+   "games": 1,
+   "rng": 120306095
+  },
+  "moves": [
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "square:13"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "cross:13"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "cross:1"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "whot:20",
+     "call": "triangle"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "whot:20",
+     "call": "star"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "star:5"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "square:5"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "cross:5"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "cross:2"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "triangle:2"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "square:2"
+    }
+   ]
+  ],
+  "views": {
+   "ada": {
+    "variant": "shapes",
+    "phase": "over",
+    "players": [
+     "ada",
+     "bayo"
+    ],
+    "counts": {
+     "ada": 0,
+     "bayo": 14
+    },
+    "hand": [],
+    "playable": [],
+    "top": "square:2",
+    "pileSize": 12,
+    "market": 28,
+    "turn": null,
+    "pending": null,
+    "called": null,
+    "winner": "ada",
+    "points": {
+     "ada": 0,
+     "bayo": 101
+    },
+    "hands": {
+     "ada": [],
+     "bayo": [
+      "star:8",
+      "square:7",
+      "triangle:14",
+      "square:1",
+      "triangle:4",
+      "circle:3",
+      "circle:10",
+      "cross:7",
+      "cross:10",
+      "star:1",
+      "cross:3",
+      "triangle:3",
+      "circle:1",
+      "whot:20"
+     ]
+    },
+    "wins": {
+     "ada": 1,
+     "bayo": 0
+    },
+    "last": {
+     "by": "ada",
+     "type": "play",
+     "card": "square:2"
+    },
+    "moves": 16,
+    "games": 1,
+    "seated": true,
+    "suits": [
+     "circle",
+     "triangle",
+     "cross",
+     "square",
+     "star"
+    ]
+   },
+   "bayo": {
+    "variant": "shapes",
+    "phase": "over",
+    "players": [
+     "ada",
+     "bayo"
+    ],
+    "counts": {
+     "ada": 0,
+     "bayo": 14
+    },
+    "hand": [
+     "star:8",
+     "square:7",
+     "triangle:14",
+     "square:1",
+     "triangle:4",
+     "circle:3",
+     "circle:10",
+     "cross:7",
+     "cross:10",
+     "star:1",
+     "cross:3",
+     "triangle:3",
+     "circle:1",
+     "whot:20"
+    ],
+    "playable": [],
+    "top": "square:2",
+    "pileSize": 12,
+    "market": 28,
+    "turn": null,
+    "pending": null,
+    "called": null,
+    "winner": "ada",
+    "points": {
+     "ada": 0,
+     "bayo": 101
+    },
+    "hands": {
+     "ada": [],
+     "bayo": [
+      "star:8",
+      "square:7",
+      "triangle:14",
+      "square:1",
+      "triangle:4",
+      "circle:3",
+      "circle:10",
+      "cross:7",
+      "cross:10",
+      "star:1",
+      "cross:3",
+      "triangle:3",
+      "circle:1",
+      "whot:20"
+     ]
+    },
+    "wins": {
+     "ada": 1,
+     "bayo": 0
+    },
+    "last": {
+     "by": "ada",
+     "type": "play",
+     "card": "square:2"
+    },
+    "moves": 16,
+    "games": 1,
+    "seated": true,
+    "suits": [
+     "circle",
+     "triangle",
+     "cross",
+     "square",
+     "star"
+    ]
+   }
+  }
+ }
+}

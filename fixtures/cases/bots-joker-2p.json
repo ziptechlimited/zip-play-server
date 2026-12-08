@@ -1,0 +1,381 @@
+{
+ "name": "bots-joker-2p",
+ "engine": "roomBots",
+ "init": {
+  "game": "joker",
+  "players": [
+   {
+    "id": "ada",
+    "name": "Ada"
+   },
+   {
+    "id": "bayo",
+    "name": "Bayo"
+   }
+  ],
+  "seed": 4,
+  "limit": 3000
+ },
+ "expect": {
+  "state": {
+   "variant": "joker",
+   "phase": "over",
+   "roster": [
+    "ada",
+    "bayo"
+   ],
+   "players": [
+    "bayo",
+    "ada"
+   ],
+   "hands": {
+    "bayo": [],
+    "ada": [
+     "diamond:7",
+     "diamond:3",
+     "club:1",
+     "spade:4"
+    ]
+   },
+   "market": [
+    "diamond:11",
+    "club:4",
+    "diamond:6",
+    "club:13",
+    "joker:0",
+    "joker:0",
+    "spade:13",
+    "club:8",
+    "club:6",
+    "club:3",
+    "club:9",
+    "heart:8",
+    "heart:3",
+    "heart:1",
+    "diamond:13",
+    "club:11",
+    "diamond:4",
+    "heart:9",
+    "spade:3",
+    "diamond:12",
+    "spade:11",
+    "diamond:1",
+    "club:10",
+    "spade:7",
+    "diamond:5",
+    "spade:6",
+    "heart:10",
+    "club:7",
+    "heart:4",
+    "diamond:8"
+   ],
+   "pile": [
+    "club:5",
+    "club:12",
+    "heart:12",
+    "heart:6",
+    "heart:2",
+    "diamond:2",
+    "club:2",
+    "spade:2",
+    "spade:8",
+    "spade:9",
+    "spade:5",
+    "heart:5",
+    "heart:7",
+    "heart:11",
+    "heart:13",
+    "spade:1",
+    "spade:12",
+    "spade:10",
+    "diamond:10",
+    "diamond:9"
+   ],
+   "turn": 0,
+   "pending": null,
+   "called": null,
+   "winner": "bayo",
+   "points": {
+    "bayo": 0,
+    "ada": 15
+   },
+   "wins": {
+    "bayo": 1,
+    "ada": 0
+   },
+   "last": {
+    "by": "bayo",
+    "type": "play",
+    "card": "diamond:9"
+   },
+   "moves": 22,
+   "games": 1,
+   "rng": 120306098
+  },
+  "moves": [
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "club:12"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "heart:12"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "heart:6"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "heart:2"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "diamond:2"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "club:2"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "spade:2"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "spade:8"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "spade:9"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "spade:5"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "heart:5"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "heart:7"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "heart:11"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "heart:13"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "spade:1",
+     "call": "spade"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "spade:12"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "spade:10"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "diamond:10"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "diamond:9"
+    }
+   ]
+  ],
+  "views": {
+   "ada": {
+    "variant": "joker",
+    "phase": "over",
+    "players": [
+     "bayo",
+     "ada"
+    ],
+    "counts": {
+     "bayo": 0,
+     "ada": 4
+    },
+    "hand": [
+     "diamond:7",
+     "diamond:3",
+     "club:1",
+     "spade:4"
+    ],
+    "playable": [],
+    "top": "diamond:9",
+    "pileSize": 20,
+    "market": 30,
+    "turn": null,
+    "pending": null,
+    "called": null,
+    "winner": "bayo",
+    "points": {
+     "bayo": 0,
+     "ada": 15
+    },
+    "hands": {
+     "bayo": [],
+     "ada": [
+      "diamond:7",
+      "diamond:3",
+      "club:1",
+      "spade:4"
+     ]
+    },
+    "wins": {
+     "bayo": 1,
+     "ada": 0
+    },
+    "last": {
+     "by": "bayo",
+     "type": "play",
+     "card": "diamond:9"
+    },
+    "moves": 22,
+    "games": 1,
+    "seated": true,
+    "suits": [
+     "spade",
+     "heart",
+     "diamond",
+     "club"
+    ]
+   },
+   "bayo": {
+    "variant": "joker",
+    "phase": "over",
+    "players": [
+     "bayo",
+     "ada"
+    ],
+    "counts": {
+     "bayo": 0,
+     "ada": 4
+    },
+    "hand": [],
+    "playable": [],
+    "top": "diamond:9",
+    "pileSize": 20,
+    "market": 30,
+    "turn": null,
+    "pending": null,
+    "called": null,
+    "winner": "bayo",
+    "points": {
+     "bayo": 0,
+     "ada": 15
+    },
+    "hands": {
+     "bayo": [],
+     "ada": [
+      "diamond:7",
+      "diamond:3",
+      "club:1",
+      "spade:4"
+     ]
+    },
+    "wins": {
+     "bayo": 1,
+     "ada": 0
+    },
+    "last": {
+     "by": "bayo",
+     "type": "play",
+     "card": "diamond:9"
+    },
+    "moves": 22,
+    "games": 1,
+    "seated": true,
+    "suits": [
+     "spade",
+     "heart",
+     "diamond",
+     "club"
+    ]
+   }
+  }
+ }
+}

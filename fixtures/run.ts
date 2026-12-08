@@ -15,7 +15,7 @@ import type { Deck, Session } from '../src/shared/engine/types';
 
 export interface Fixture {
   name: string;
-  engine: 'rng' | 'timedTeams' | 'deck' | 'scoreboard' | 'splitTeams' | 'spin' | 'mirrorTimed' | 'mirrorDeck' | 'room' | 'mask' | 'decksFor' | 'roomSound' | 'avatar';
+  engine: 'rng' | 'timedTeams' | 'deck' | 'scoreboard' | 'splitTeams' | 'spin' | 'mirrorTimed' | 'mirrorDeck' | 'room' | 'mask' | 'decksFor' | 'roomSound' | 'avatar' | 'roomBots';
   init: any;
   actions?: any[];
   expect?: unknown;
@@ -63,6 +63,23 @@ export function runFixture(f: Fixture): unknown {
         } else state = def.reduce(state, step.action, step.by, step.host === true);
       }
       return { state, views: Object.fromEntries(roster.map((p) => [p.id, def.view(state, p.id)])) };
+    }
+    case 'roomBots': {
+      // init: { game, players, cards, seed, options, scripted?, limit }. Scripted steps run first,
+      // then computer players take every turn (up to `limit` moves). Checks the bots agree too.
+      const def = ROOM_GAMES[f.init.game];
+      let state = def.init({ players: f.init.players, cards: f.init.cards ?? [], seed: f.init.seed, options: f.init.options ?? {}, now: 0 });
+      for (const step of f.actions ?? []) state = def.reduce(state, step.action, step.by, step.host === true);
+      const moves: unknown[] = [];
+      for (let i = 0; i < f.init.limit; i++) {
+        const who = def.actors!(state);
+        if (!who.length) break;
+        const a = def.bot!(state, who[0]);
+        if (!a) break;
+        moves.push([who[0], a]);
+        state = def.reduce(state, a, who[0], false);
+      }
+      return { state, moves, views: Object.fromEntries((f.init.players as { id: string }[]).map((p) => [p.id, def.view(state, p.id)])) };
     }
     case 'avatar':
       // Default preset per seed, and what each ref resolves to.

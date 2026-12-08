@@ -1,0 +1,135 @@
+[
+  {
+    "id": "funny-answers-classic",
+    "game": "funny-answers",
+    "title": "Classic",
+    "groups": [
+      "friends",
+      "campus",
+      "office"
+    ],
+    "defaults": {
+      "tier": "clean",
+      "groups": [
+        "friends",
+        "campus",
+        "office"
+      ]
+    },
+    "sections": [
+      {
+        "cards": [
+          "The worst thing to hear from your pilot",
+          "A terrible name for a new restaurant",
+          "The real reason the chicken crossed the road",
+          "What your phone would say if it could talk",
+          "A rejected flavour of Indomie",
+          "The worst gift to bring to a wedding",
+          "Something you should never say at a job interview",
+          "A new rule for Lagos traffic",
+          "The worst superpower to have",
+          "What aliens think humans do all day",
+          "A bad excuse for being late",
+          "The title of your autobiography",
+          "A slogan for a very honest bank",
+          "The worst thing to find in your jollof rice",
+          "What the dog is really thinking",
+          "A terrible name for a boat",
+          "The most useless kitchen gadget",
+          "Something you should never shout in a library",
+          "A new holiday everyone should celebrate",
+          "The worst thing to say on a first video call",
+          "A ringtone that would get you fired",
+          "What your shoes would complain about",
+          "The real reason NEPA took the light",
+          "A new Olympic sport",
+          "What babies are secretly talking about",
+          "The worst thing to whisper at a funeral",
+          "A rejected name for the moon",
+          "The worst advice a grandparent could give",
+          "A fortune cookie you'd rather not open",
+          "What your fridge thinks of you",
+          "The worst theme for a birthday party",
+          "A new law that would make Mondays better",
+          "Something you'd never put on a CV",
+          "The worst thing to hear from your barber",
+          "A movie title that would empty the cinema",
+          "The secret ingredient in Mama's stew",
+          "What the mosquito says before it bites",
+          "An unhelpful sign to put in an office",
+          "The worst thing to text your boss by mistake",
+          "A product nobody asked for"
+        ]
+      },
+      {
+        "defaults": {
+          "groups": [
+            "office"
+          ]
+        },
+        "cards": [
+          "A new name for Monday's team meeting",
+          "The worst thing to say in a performance review",
+          "A meeting that should have been an email",
+          "An honest company motto",
+          "The real job of the person who never leaves the break room",
+          "What the office printer is planning",
+          "A rejected team-building activity",
+          "The worst out-of-office reply"
+        ]
+      },
+      {
+        "defaults": {
+          "tier": "regular",
+          "groups": [
+            "friends",
+            "campus"
+          ]
+        },
+        "cards": [
+          "What your ex is doing right now",
+          "The worst pickup line ever used at a party",
+          "A red flag on a first date",
+          "Something you should never do at your in-laws' house",
+          "The real reason you're single",
+          "A terrible thing to put in a group chat",
+          "What your mum would say if she saw your search history",
+          "The worst way to end a relationship",
+          "An app that should never exist",
+          "The worst name for a WhatsApp group",
+          "Something you'd only admit after midnight",
+          "The worst thing to say during a toast",
+          "A terrible thing to hear on your wedding night",
+          "What really happens at a sleepover",
+          "The worst lie you could tell your partner"
+        ]
+      },
+      {
+        "defaults": {
+          "tier": "afterDark",
+          "groups": [
+            "friends",
+            "campus"
+          ]
+        },
+        "cards": [
+          "The worst thing to whisper in bed",
+          "A terrible name for a dating app",
+          "Something you should never moan",
+          "The worst thing to find in your partner's phone",
+          "A safe word that would ruin the mood",
+          "What really happened at the after-party",
+          "The worst text to receive at 2am",
+          "A terrible thing to say on a one-night stand",
+          "The least sexy thing to wear to bed",
+          "Your most embarrassing bedroom confession",
+          "The worst thing to shout during a kiss",
+          "A terrible pet name for your partner",
+          "The worst flirting technique",
+          "What the neighbours heard last night",
+          "A rejected scent for a romantic candle"
+        ]
+      }
+    ]
+  }
+]

@@ -204,7 +204,7 @@ export async function createApp(config: Config, stores: Partial<Stores> = {}, no
 
   const httpServer = createServer(app);
   const io = new Server(httpServer, { cors: { origin: config.corsOrigins }, maxHttpBufferSize: 64_000 });
-  const { broadcast } = wireSockets(io, rooms, store, { auth, stats });
+  const { broadcast, stopBots } = wireSockets(io, rooms, store, { auth, stats }, config.botDelayMs);
 
   const sweeper = setInterval(() => {
     const { changed, removed } = rooms.sweep();
@@ -229,6 +229,7 @@ export async function createApp(config: Config, stores: Partial<Stores> = {}, no
     listen: (port: number) => new Promise<number>((resolve) => httpServer.listen(port, () => resolve((httpServer.address() as { port: number }).port))),
     close: async () => {
       clearInterval(sweeper);
+      stopBots();
       photoTimers.forEach((t) => clearTimeout(t));
       io.close();
       await store.close();

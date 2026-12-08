@@ -1,30 +1,31 @@
 {
- "code": "CLRG",
+ "code": "QCXS",
  "me": {
-  "id": "267b1cf3",
+  "id": "d23684c6",
   "name": "Chi",
   "avatar": "a:dragon",
   "isHost": false
  },
+ "seats": null,
  "group": "friends",
  "tier": "regular",
  "players": [
   {
-   "id": "f918991d",
+   "id": "ee1ffb39",
    "name": "Ada",
-   "avatar": "a:cool",
+   "avatar": "a:koala",
    "connected": true,
    "isHost": true
   },
   {
-   "id": "614cca8b",
+   "id": "bc55d85e",
    "name": "Bayo",
-   "avatar": "a:frog",
+   "avatar": "a:penguin",
    "connected": true,
    "isHost": false
   },
   {
-   "id": "267b1cf3",
+   "id": "d23684c6",
    "name": "Chi",
    "avatar": "a:dragon",
    "connected": true,
@@ -38,5 +39,5 @@
  "version": 6,
  "isPublic": false,
  "playId": null,
- "serverNow": 1796570044517
+ "serverNow": 1796753285202
 }

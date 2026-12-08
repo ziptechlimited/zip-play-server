@@ -35,6 +35,18 @@ export interface RoomGameDef<S = any, A extends { type: string } = any> {
   syncPlayers(s: S, players: RoomPlayer[]): S;
   /** Everything `playerId` is allowed to see. Never leak secrets here. */
   view(s: S, playerId: string): unknown;
+  /** Seats the game uses; anyone past this watches. */
+  maxPlayers?: number;
+  /**
+   * Who has to act right now (turn-based games). Used to show the right seat
+   * when several players share one phone, and to wake computer players.
+   */
+  actors?(s: S): string[];
+  /**
+   * A computer player's next move, or null when it has nothing to do.
+   * Must be deterministic (same state → same move) so the phone's port agrees.
+   */
+  bot?(s: S, playerId: string): A | null;
 }
 
 export const ids = (players: RoomPlayer[]) => players.map((p) => p.id);
@@ -52,4 +64,12 @@ export function withoutKeys<T>(rec: Record<string, T>, drop: (key: string, value
   const out: Record<string, T> = {};
   for (const [k, v] of Object.entries(rec)) if (!drop(k, v)) out[k] = v;
   return out;
+}
+
+/** Next index round a table of n seats, skipping none. */
+export const nextSeat = (i: number, n: number) => (n > 0 ? (i + 1) % n : 0);
+
+/** Integer option clamped to [lo, hi], or the default. */
+export function optInt(v: unknown, dflt: number, lo: number, hi: number): number {
+  return typeof v === 'number' && Number.isFinite(v) ? Math.min(hi, Math.max(lo, Math.floor(v))) : dflt;
 }

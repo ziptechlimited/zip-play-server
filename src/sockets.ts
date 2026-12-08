@@ -14,10 +14,24 @@ interface SocketData {
 
 const RATE = { perSecond: 15, burst: 40 };
 
-export function wireSockets(io: Server, rooms: RoomManager, store: RoomStore, deps: { auth: Auth; stats: StatsStore }) {
+/** Pause before a computer player moves, so people can follow along. */
+export const BOT_DELAY_MS = 900;
+
+export function wireSockets(io: Server, rooms: RoomManager, store: RoomStore, deps: { auth: Auth; stats: StatsStore }, botDelay = BOT_DELAY_MS) {
+  const botTimers = new Map<string, NodeJS.Timeout>();
   const broadcast = (room: Room) => {
     store.save(room);
     for (const p of room.players) if (p.socketId) io.to(p.socketId).emit(SERVER_EVENTS.state, rooms.viewFor(room, p.id));
+    scheduleBots(room);
+  };
+  /** Computer players take their turn after a short pause, one move at a time. */
+  const scheduleBots = (room: Room) => {
+    if (!rooms.hasBots(room) || room.mode !== 'game' || botTimers.has(room.code)) return;
+    botTimers.set(room.code, setTimeout(() => {
+      botTimers.delete(room.code);
+      const live = rooms.get(room.code);
+      if (live && rooms.botMove(live)) broadcast(live);
+    }, botDelay));
   };
 
   const closeSocket = (socketId: string, reason: RoomError | 'opened_elsewhere' | 'left') => {
@@ -125,6 +139,10 @@ export function wireSockets(io: Server, rooms: RoomManager, store: RoomStore, de
       return res.ok ? { ok: true } : res;
     });
     inRoom('room:makeHost', ({ room, player }, p) => rooms.makeHost(room, player.id, p.playerId));
+    inRoom('room:addSeat', ({ room, player }, p) => {
+      const res = rooms.addSeat(room, player.id, p);
+      return res.ok ? { ok: true, playerId: res.player.id } : res;
+    });
     inRoom('room:select', ({ room, player }, p) => rooms.select(room, player.id, p.gameId ?? null));
     inRoom('game:start', ({ room, player }, p) => rooms.start(room, player.id, p.gameId, p.options));
     inRoom('game:end', ({ room, player }) => rooms.end(room, player.id));
@@ -147,7 +165,7 @@ export function wireSockets(io: Server, rooms: RoomManager, store: RoomStore, de
     on('game:action', (p) => {
       const ctx = current();
       if (!ctx) return { ok: false, error: 'not_found' };
-      const res = rooms.action(ctx.room, ctx.player.id, p.action);
+      const res = rooms.action(ctx.room, ctx.player.id, p.action, p.as);
       if (res.ok && res.changed) broadcast(ctx.room);
       return res.ok ? { ok: true } : res;
     });
@@ -158,5 +176,12 @@ export function wireSockets(io: Server, rooms: RoomManager, store: RoomStore, de
     });
   });
 
-  return { broadcast };
+  return {
+    broadcast,
+    /** Cancel pending computer moves (shutdown). */
+    stopBots: () => {
+      for (const t of botTimers.values()) clearTimeout(t);
+      botTimers.clear();
+    },
+  };
 }

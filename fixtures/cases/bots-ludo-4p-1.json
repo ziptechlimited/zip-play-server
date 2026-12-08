@@ -1,0 +1,5757 @@
+{
+ "name": "bots-ludo-4p-1",
+ "engine": "roomBots",
+ "init": {
+  "game": "ludo",
+  "players": [
+   {
+    "id": "ada",
+    "name": "Ada"
+   },
+   {
+    "id": "bayo",
+    "name": "Bayo"
+   },
+   {
+    "id": "chi",
+    "name": "Chi"
+   },
+   {
+    "id": "dayo",
+    "name": "Dayo"
+   }
+  ],
+  "seed": 1,
+  "limit": 2000
+ },
+ "expect": {
+  "state": {
+   "phase": "over",
+   "roster": [
+    "ada",
+    "bayo",
+    "chi",
+    "dayo"
+   ],
+   "players": [
+    "chi",
+    "bayo",
+    "ada",
+    "dayo"
+   ],
+   "colors": {
+    "chi": 0,
+    "bayo": 1,
+    "ada": 2,
+    "dayo": 3
+   },
+   "tokens": {
+    "chi": [
+     56,
+     56,
+     56,
+     56
+    ],
+    "bayo": [
+     56,
+     56,
+     56,
+     55
+    ],
+    "ada": [
+     55,
+     56,
+     27,
+     13
+    ],
+    "dayo": [
+     56,
+     56,
+     56,
+     -1
+    ]
+   },
+   "rng": 1203060941,
+   "turn": 0,
+   "dice": null,
+   "sixes": 0,
+   "movable": [],
+   "winner": "chi",
+   "finished": [
+    "chi"
+   ],
+   "last": {
+    "by": "chi",
+    "token": 3,
+    "from": 55,
+    "to": 56,
+    "captured": []
+   },
+   "event": "home",
+   "rolls": 537
+  },
+  "moves": [
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "dayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "roll"
+    }
+   ]
+  ],
+  "views": {
+   "ada": {
+    "phase": "over",
+    "players": [
+     "chi",
+     "bayo",
+     "ada",
+     "dayo"
+    ],
+    "colors": {
+     "chi": 0,
+     "bayo": 1,
+     "ada": 2,
+     "dayo": 3
+    },
+    "tokens": {
+     "chi": [
+      56,
+      56,
+      56,
+      56
+     ],
+     "bayo": [
+      56,
+      56,
+      56,
+      55
+     ],
+     "ada": [
+      55,
+      56,
+      27,
+      13
+     ],
+     "dayo": [
+      56,
+      56,
+      56,
+      -1
+     ]
+    },
+    "turn": "chi",
+    "dice": null,
+    "movable": [],
+    "winner": "chi",
+    "finished": [
+     "chi"
+    ],
+    "last": {
+     "by": "chi",
+     "token": 3,
+     "from": 55,
+     "to": 56,
+     "captured": []
+    },
+    "event": "home",
+    "rolls": 537,
+    "seated": true
+   },
+   "bayo": {
+    "phase": "over",
+    "players": [
+     "chi",
+     "bayo",
+     "ada",
+     "dayo"
+    ],
+    "colors": {
+     "chi": 0,
+     "bayo": 1,
+     "ada": 2,
+     "dayo": 3
+    },
+    "tokens": {
+     "chi": [
+      56,
+      56,
+      56,
+      56
+     ],
+     "bayo": [
+      56,
+      56,
+      56,
+      55
+     ],
+     "ada": [
+      55,
+      56,
+      27,
+      13
+     ],
+     "dayo": [
+      56,
+      56,
+      56,
+      -1
+     ]
+    },
+    "turn": "chi",
+    "dice": null,
+    "movable": [],
+    "winner": "chi",
+    "finished": [
+     "chi"
+    ],
+    "last": {
+     "by": "chi",
+     "token": 3,
+     "from": 55,
+     "to": 56,
+     "captured": []
+    },
+    "event": "home",
+    "rolls": 537,
+    "seated": true
+   },
+   "chi": {
+    "phase": "over",
+    "players": [
+     "chi",
+     "bayo",
+     "ada",
+     "dayo"
+    ],
+    "colors": {
+     "chi": 0,
+     "bayo": 1,
+     "ada": 2,
+     "dayo": 3
+    },
+    "tokens": {
+     "chi": [
+      56,
+      56,
+      56,
+      56
+     ],
+     "bayo": [
+      56,
+      56,
+      56,
+      55
+     ],
+     "ada": [
+      55,
+      56,
+      27,
+      13
+     ],
+     "dayo": [
+      56,
+      56,
+      56,
+      -1
+     ]
+    },
+    "turn": "chi",
+    "dice": null,
+    "movable": [],
+    "winner": "chi",
+    "finished": [
+     "chi"
+    ],
+    "last": {
+     "by": "chi",
+     "token": 3,
+     "from": 55,
+     "to": 56,
+     "captured": []
+    },
+    "event": "home",
+    "rolls": 537,
+    "seated": true
+   },
+   "dayo": {
+    "phase": "over",
+    "players": [
+     "chi",
+     "bayo",
+     "ada",
+     "dayo"
+    ],
+    "colors": {
+     "chi": 0,
+     "bayo": 1,
+     "ada": 2,
+     "dayo": 3
+    },
+    "tokens": {
+     "chi": [
+      56,
+      56,
+      56,
+      56
+     ],
+     "bayo": [
+      56,
+      56,
+      56,
+      55
+     ],
+     "ada": [
+      55,
+      56,
+      27,
+      13
+     ],
+     "dayo": [
+      56,
+      56,
+      56,
+      -1
+     ]
+    },
+    "turn": "chi",
+    "dice": null,
+    "movable": [],
+    "winner": "chi",
+    "finished": [
+     "chi"
+    ],
+    "last": {
+     "by": "chi",
+     "token": 3,
+     "from": 55,
+     "to": 56,
+     "captured": []
+    },
+    "event": "home",
+    "rolls": 537,
+    "seated": true
+   }
+  }
+ }
+}

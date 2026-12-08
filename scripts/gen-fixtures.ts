@@ -1,6 +1,7 @@
 // Regenerates fixtures/cases/*.json from the scenarios below using the TS
 // engine as the reference. Run after an intentional engine change, then make
 // the Dart port pass `flutter test test/parity_test.dart`.
+import { chess } from '../src/shared/engine/room/chess';
 import { mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -303,6 +304,53 @@ const scenarios: Fixture[] = [
       ['twenty-questions', { phase: 'pick' }, { phase: 'ask' }], ['twenty-questions', { phase: 'ask' }, { phase: 'over' }],
       ['two-truths', { phase: 'write' }, { phase: 'guess' }], ['hot-takes', null, null], ['guess-the-colleague', { phase: 'guess' }, {}],
     ] },
+  },
+  // ── Table games: computer players play them out (checks the bots too) ──
+  ...[1, 2].map((seed): Fixture => ({ name: `bots-ludo-4p-${seed}`, engine: 'roomBots', init: { game: 'ludo', players: four, seed, limit: 2000 } })),
+  { name: 'bots-ludo-2p', engine: 'roomBots', init: { game: 'ludo', players: P('Ada', 'Bayo'), seed: 7, limit: 2000 } },
+  { name: 'bots-chess', engine: 'roomBots', init: { game: 'chess', players: P('Ada', 'Bayo'), seed: 3, limit: 120 } },
+  {
+    name: 'chess-specials', engine: 'roomBots',
+    // Ada is white with seed 4; castling, en passant, then the bots finish 20 more plies.
+    init: { game: 'chess', players: P('Ada', 'Bayo'), seed: 4, limit: 20 },
+    actions: (() => {
+      const { white, black } = chess.init({ players: P('Ada', 'Bayo'), cards: [], seed: 4, options: {} });
+      // e4 a6 Nf3 a5 Be2 a4 O-O h6 b4 axb3 (en passant), plus one illegal move that must be ignored.
+      return ([[12, 28], [48, 40], [6, 21], [40, 32], [5, 12], [32, 24], [4, 6], [55, 47], [9, 25], [24, 17]] as const)
+        .map(([from, to], i) => act(i % 2 === 0 ? white : black, { type: 'move', from, to }))
+        .concat([act(black, { type: 'move', from: 0, to: 0 })]);
+    })(),
+  },
+  ...[[2, 1], [3, 2], [6, 3]].map(([n, seed]): Fixture => ({ name: `bots-shapes-${n}p`, engine: 'roomBots', init: { game: 'shapes', players: P(...['Ada', 'Bayo', 'Chi', 'Dayo', 'Efe', 'Femi'].slice(0, n)), seed, limit: 3000 } })),
+  ...[[2, 4], [4, 5]].map(([n, seed]): Fixture => ({ name: `bots-joker-${n}p`, engine: 'roomBots', init: { game: 'joker', players: P(...['Ada', 'Bayo', 'Chi', 'Dayo'].slice(0, n)), seed, limit: 3000 } })),
+  ...[[2, 1], [3, 3], [4, 2]].map(([n, seed]): Fixture => ({ name: `bots-line-of-five-${n}p`, engine: 'roomBots', init: { game: 'line-of-five', players: P(...['Ada', 'Bayo', 'Chi', 'Dayo'].slice(0, n)), seed, limit: 3000 } })),
+  {
+    name: 'room-funny-answers', engine: 'room',
+    init: { game: 'funny-answers', players: four, cards: ['Worst pilot announcement', 'Bad restaurant name', 'Honest bank slogan'].map((t) => word(t, 'x')), seed: 12, options: { rounds: 2 } },
+    actions: [
+      act('ada', { type: 'answer', text: '  Brace for impact, just kidding  ' }), act('bayo', { type: 'answer', text: 'Who has the map?' }),
+      act('chi', { type: 'answer', text: '' }), act('chi', { type: 'answer', text: 'Seatbelts optional' }),
+      act('dayo', { type: 'answer', text: 'I learnt on YouTube' }),
+      act('ada', { type: 'vote', choice: 0 }), act('ada', { type: 'vote', choice: 1 }), act('bayo', { type: 'vote', choice: 2 }),
+      act('chi', { type: 'vote', choice: 3 }), act('dayo', { type: 'vote', choice: 0 }), act('dayo', { type: 'vote', choice: 1 }),
+      act('bayo', { type: 'next' }), act('ada', { type: 'next' }, true),
+      act('ada', { type: 'answer', text: 'Mama put' }), act('ada', { type: 'closeAnswers' }, true),
+      { sync: P('Ada', 'Bayo', 'Chi') },
+    ],
+  },
+  {
+    name: 'room-mafia', engine: 'room',
+    init: { game: 'mafia', players: P('Ada', 'Bayo', 'Chi', 'Dayo', 'Efe', 'Femi', 'Gozie'), cards: [], seed: 21, options: {} },
+    actions: [
+      ...['ada', 'bayo', 'chi', 'dayo', 'efe', 'femi', 'gozie'].map((p) => act(p, { type: 'ready' })),
+      // Everyone tries every night action on everyone; only valid ones count.
+      ...['ada', 'bayo', 'chi', 'dayo', 'efe', 'femi', 'gozie'].flatMap((p) => ['gozie', 'chi', 'ada'].map((t) => act(p, { type: 'night', target: t }))),
+      act('bayo', { type: 'next' }), act('ada', { type: 'next' }, true),
+      ...['ada', 'bayo', 'chi', 'dayo', 'efe', 'femi', 'gozie'].map((p) => act(p, { type: 'vote', target: p === 'bayo' ? 'dayo' : 'bayo' })),
+      act('ada', { type: 'next' }, true),
+      { sync: P('Ada', 'Bayo', 'Chi', 'Dayo', 'Efe', 'Gozie') },
+      act('ada', { type: 'endNight' }, true),
+    ],
   },
   {
     name: 'avatars', engine: 'avatar',

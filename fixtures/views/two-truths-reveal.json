@@ -1,32 +1,33 @@
 {
- "code": "WBGK",
+ "code": "GXZL",
  "me": {
-  "id": "f93af12b",
+  "id": "d4d64ab8",
   "name": "Ada",
-  "avatar": "a:lion",
+  "avatar": "a:panda",
   "isHost": true
  },
+ "seats": null,
  "group": "friends",
  "tier": "regular",
  "players": [
   {
-   "id": "f93af12b",
+   "id": "d4d64ab8",
    "name": "Ada",
-   "avatar": "a:lion",
+   "avatar": "a:panda",
    "connected": true,
    "isHost": true
   },
   {
-   "id": "8c9cc97b",
+   "id": "07f3d846",
    "name": "Bayo",
-   "avatar": "a:owl",
+   "avatar": "a:unicorn",
    "connected": true,
    "isHost": false
   },
   {
-   "id": "b0115a81",
+   "id": "d4c9a827",
    "name": "Chi",
-   "avatar": "a:octopus",
+   "avatar": "a:frog",
    "connected": true,
    "isHost": false
   }
@@ -36,14 +37,14 @@
  "game": {
   "phase": "reveal",
   "players": [
-   "f93af12b",
-   "8c9cc97b",
-   "b0115a81"
+   "d4d64ab8",
+   "07f3d846",
+   "d4c9a827"
   ],
   "submitted": [
-   "f93af12b",
-   "8c9cc97b",
-   "b0115a81"
+   "d4d64ab8",
+   "07f3d846",
+   "d4c9a827"
   ],
   "mine": {
    "statements": [
@@ -53,7 +54,7 @@
    ],
    "lie": 1
   },
-  "spotlight": "8c9cc97b",
+  "spotlight": "07f3d846",
   "spot": 0,
   "total": 3,
   "statements": [
@@ -64,22 +65,22 @@
   "lie": 1,
   "myGuess": 1,
   "guessed": [
-   "f93af12b",
-   "b0115a81"
+   "d4d64ab8",
+   "d4c9a827"
   ],
   "guesses": {
-   "f93af12b": 1,
-   "b0115a81": 1
+   "d4d64ab8": 1,
+   "d4c9a827": 1
   },
   "scores": {
-   "f93af12b": 1,
-   "8c9cc97b": 0,
-   "b0115a81": 1
+   "d4d64ab8": 1,
+   "07f3d846": 0,
+   "d4c9a827": 1
   }
  },
  "mirror": null,
  "version": 12,
  "isPublic": false,
- "playId": "b44c6651-4c25-4070-96ea-be02c79b5b97",
- "serverNow": 1796570044517
+ "playId": "de985a51-a726-493d-bef3-746ad57f055d",
+ "serverNow": 1796753285202
 }

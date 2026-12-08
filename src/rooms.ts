@@ -2,7 +2,7 @@
 // these methods and broadcasts `viewFor` to every connected player afterwards.
 import { randomBytes, randomInt, randomUUID } from 'node:crypto';
 import {
-  GROUP_POLICY, REPORT_REASONS, avatarPreset, defaultAvatar, ROOM_CODE_ALPHABET, ROOM_CODE_LENGTH, ROOM_GAMES, effectiveTier, maskStrings, maskText, normalizeCode,
+  GROUP_POLICY, REPORT_REASONS, TABLE_GAMES, avatarPreset, defaultAvatar, ROOM_CODE_ALPHABET, ROOM_CODE_LENGTH, ROOM_GAMES, effectiveTier, maskStrings, maskText, normalizeCode,
   type GroupType, type MirrorView, type PublicRoomInfo, type RoomError, type RoomMode, type RoomView, type Session, type Tier,
 } from './shared/engine';
 import type { Config } from './config';
@@ -18,7 +18,17 @@ export interface Player {
   connected: boolean;
   socketId: string | null;
   joinedAt: number;
+  /** A computer player (table games). Played by the room itself. */
+  bot?: boolean;
+  /** A seat played on another player's device (pass and play): that player's id. */
+  owner?: string | null;
 }
+
+/** Real people with their own connection (not computer or pass-and-play seats). */
+export const isPerson = (p: Player) => !p.bot && !p.owner;
+
+const BOT_NAMES = ['Kemi', 'Tobi', 'Zara', 'Femi', 'Ngozi', 'Bola', 'Dami', 'Ife'];
+const BOT_AVATARS = ['a:robot', 'a:alien', 'a:ghost', 'a:dragon', 'a:shark', 'a:octopus', 'a:owl', 'a:cool'];
 
 export interface Room {
   code: string;
@@ -43,6 +53,8 @@ export interface Room {
   playId: string | null;
   /** target player id → ids of players who reported them. */
   reports: Record<string, string[]>;
+  /** Pass and play: the seat each device last showed (device owner → seat id). */
+  focus?: Record<string, string>;
 }
 
 /** A game started online; recorded by the stats store. */
@@ -177,11 +189,97 @@ export class RoomManager {
   makeHost(room: Room, by: string, target: unknown): Result {
     if (by !== room.hostId) return fail('not_host');
     const player = room.players.find((p) => p.id === target);
-    if (!player) return fail('bad_request');
+    if (!player || !isPerson(player)) return fail('bad_request');
     room.hostId = player.id;
     room.hostAwaySince = player.connected ? null : this.now();
     this.touch(room);
     return { ok: true };
+  }
+
+  // ── Computer and pass-and-play seats ──────────────────────────────────────
+
+  /**
+   * The host adds a seat for a table game (Ludo, Chess, cards…): a computer
+   * player, or a player sharing the host's device (pass and play).
+   */
+  addSeat(room: Room, by: string, input: { kind?: unknown; name?: unknown; avatar?: unknown }): Result<{ player: Player }> {
+    if (by !== room.hostId) return fail('not_host');
+    if (room.mode !== 'lobby' || !room.gameId || !TABLE_GAMES.includes(room.gameId)) return fail('bad_game');
+    const cap = Math.min(this.maxPlayers(room), ROOM_GAMES[room.gameId].maxPlayers ?? this.maxPlayers(room));
+    if (room.players.length >= cap) return fail('room_full');
+    if (input.kind === 'bot') {
+      const used = new Set(room.players.map((p) => p.name.toLowerCase()));
+      const i = BOT_NAMES.findIndex((n) => !used.has(n.toLowerCase()));
+      const player = this.newPlayer(i >= 0 ? BOT_NAMES[i] : `Computer ${room.players.length + 1}`);
+      player.bot = true;
+      player.connected = true;
+      player.avatar = BOT_AVATARS[Math.max(0, i) % BOT_AVATARS.length];
+      room.players.push(player);
+      this.touch(room);
+      return { ok: true, player };
+    }
+    if (input.kind === 'local') {
+      const cleaned = cleanName(input.name);
+      if (!cleaned) return fail('bad_name');
+      const name = room.isPublic || room.tier === 'clean' ? maskText(cleaned) : cleaned;
+      if (room.players.some((p) => p.name.toLowerCase() === name.toLowerCase())) return fail('name_taken');
+      const player = this.newPlayer(name);
+      player.owner = by;
+      player.connected = true;
+      player.avatar = this.avatarFor(input.avatar, player, room.isPublic);
+      room.players.push(player);
+      this.touch(room);
+      return { ok: true, player };
+    }
+    return fail('bad_request');
+  }
+
+  /** Who sends moves for a seat: the seat itself, or the device that owns it. */
+  private controls(room: Room, by: string, seat: string): boolean {
+    if (seat === by) return true;
+    return room.players.find((p) => p.id === seat)?.owner === by;
+  }
+
+  /** Seats this player plays from their device (themselves first). */
+  ownedSeats(room: Room, playerId: string): string[] {
+    return [playerId, ...room.players.filter((p) => p.owner === playerId).map((p) => p.id)];
+  }
+
+  /** The seat a device should show now: whichever of its seats has to act. */
+  actingSeat(room: Room, owner: string): string {
+    const owned = this.ownedSeats(room, owner);
+    if (owned.length === 1 || room.mode !== 'game' || !room.game) return owner;
+    const def = ROOM_GAMES[room.game.id];
+    const actors = def.actors?.(room.game.state) ?? [];
+    const acting = actors.find((a) => owned.includes(a));
+    room.focus ??= {};
+    if (acting) room.focus[owner] = acting;
+    const kept = room.focus[owner];
+    return kept && owned.includes(kept) ? kept : owner;
+  }
+
+  /**
+   * Let one computer player move, if it's their turn. Returns true when the
+   * game changed (the caller broadcasts and asks again after a pause).
+   */
+  botMove(room: Room): boolean {
+    if (room.mode !== 'game' || !room.game) return false;
+    const def = ROOM_GAMES[room.game.id];
+    if (!def.bot) return false;
+    const bots = room.players.filter((p) => p.bot);
+    const actors = def.actors?.(room.game.state) ?? bots.map((b) => b.id);
+    for (const id of actors) {
+      if (!bots.some((b) => b.id === id)) continue;
+      const action = def.bot(room.game.state, id);
+      if (!action) continue;
+      const res = this.action(room, id, action);
+      if (res.ok && res.changed) return true;
+    }
+    return false;
+  }
+
+  hasBots(room: Room): boolean {
+    return room.players.some((p) => p.bot);
   }
 
   // ── Games ────────────────────────────────────────────────────────────────
@@ -198,6 +296,8 @@ export class RoomManager {
     if (by !== room.hostId) return fail('not_host');
     if (typeof gameId !== 'string' || !roomGameAllowed(gameId, this.session(room))) return fail('bad_game');
     const def = ROOM_GAMES[gameId];
+    // Computer and pass-and-play seats only work in table games.
+    if (!TABLE_GAMES.includes(gameId) && room.players.some((p) => !isPerson(p))) return fail('bad_game');
     if (room.players.length < def.minPlayers) return fail('not_enough_players');
     const opts = options && typeof options === 'object' ? (options as Record<string, unknown>) : {};
     const t = this.now();
@@ -218,15 +318,19 @@ export class RoomManager {
     return { ok: true };
   }
 
-  action(room: Room, by: string, action: unknown): Result<{ changed: boolean }> {
+  action(room: Room, by: string, action: unknown, as?: unknown): Result<{ changed: boolean }> {
     if (room.mode !== 'game' || !room.game) return fail('bad_request');
+    // Pass and play: a device sends moves for the seat it's showing.
+    const seat = typeof as === 'string' && as !== by ? as : by;
+    if (!this.controls(room, by, seat)) return fail('bad_request');
+    const isHost = by === room.hostId;
     if (!action || typeof action !== 'object' || typeof (action as { type?: unknown }).type !== 'string') return fail('bad_request');
     const def = ROOM_GAMES[room.game.id];
     // The server's clock, never the phone's: trivia speed and deadlines rely on it.
     let stamped = { ...(action as { type: string }), at: this.now() };
     // Clean rooms (Office, Church, public, or Clean chosen) mask profanity in anything typed.
     if (this.session(room).isPublic || room.tier === 'clean') stamped = maskStrings(stamped);
-    const next = def.reduce(room.game.state, stamped, by, by === room.hostId);
+    const next = def.reduce(room.game.state, stamped, seat, isHost);
     if (next === room.game.state) return { ok: true, changed: false };
     room.game = { id: room.game.id, state: next };
     this.touch(room);
@@ -249,7 +353,7 @@ export class RoomManager {
    */
   report(room: Room, by: string, target: unknown, reason: unknown): Result<{ target: Player; autoKick: boolean }> {
     const player = room.players.find((p) => p.id === target);
-    if (!player || player.id === by || !(REPORT_REASONS as readonly string[]).includes(reason as string)) return fail('bad_request');
+    if (!player || player.id === by || !isPerson(player) || !(REPORT_REASONS as readonly string[]).includes(reason as string)) return fail('bad_request');
     const reporters = new Set([...(room.reports[player.id] ?? []), by]);
     room.reports[player.id] = [...reporters];
     const others = room.players.filter((p) => p.id !== player.id).length;
@@ -295,16 +399,22 @@ export class RoomManager {
   // ── Views & housekeeping ─────────────────────────────────────────────────
 
   viewFor(room: Room, playerId: string): RoomView {
-    const me = room.players.find((p) => p.id === playerId)!;
+    const owned = this.ownedSeats(room, playerId);
+    const seatId = this.actingSeat(room, playerId);
+    const me = room.players.find((p) => p.id === seatId)!;
     return {
       code: room.code,
-      me: { id: me.id, name: me.name, avatar: me.avatar, isHost: me.id === room.hostId },
+      me: { id: me.id, name: me.name, avatar: me.avatar, isHost: playerId === room.hostId },
+      seats: owned.length > 1 ? { controller: playerId, owned, acting: seatId } : null,
       group: room.group,
       tier: room.tier,
-      players: room.players.map((p) => ({ id: p.id, name: p.name, avatar: p.avatar, connected: p.connected, isHost: p.id === room.hostId })),
+      players: room.players.map((p) => ({
+        id: p.id, name: p.name, avatar: p.avatar, connected: p.connected, isHost: p.id === room.hostId,
+        ...(p.bot ? { bot: true } : {}), ...(p.owner ? { owner: p.owner } : {}),
+      })),
       mode: room.mode,
       gameId: room.gameId,
-      game: room.game ? ROOM_GAMES[room.game.id].view(room.game.state, playerId) : null,
+      game: room.game ? ROOM_GAMES[room.game.id].view(room.game.state, seatId) : null,
       mirror: room.mirror,
       version: room.version,
       isPublic: room.isPublic,
@@ -319,14 +429,14 @@ export class RoomManager {
     const changed: Room[] = [];
     const removed: Room[] = [];
     for (const room of this.rooms.values()) {
-      const anyone = room.players.some((p) => p.connected);
+      const anyone = room.players.some((p) => p.connected && isPerson(p));
       if (!anyone && t - room.activeAt > this.config.idleRoomMs) {
         this.rooms.delete(room.code);
         removed.push(room);
         continue;
       }
       if (room.hostAwaySince !== null && t - room.hostAwaySince > this.config.hostGraceMs) {
-        const next = room.players.find((p) => p.connected && p.id !== room.hostId);
+        const next = room.players.find((p) => p.connected && isPerson(p) && p.id !== room.hostId);
         if (next) {
           room.hostId = next.id;
           room.hostAwaySince = null;
@@ -355,7 +465,7 @@ export class RoomManager {
     room.reports ??= {};
     for (const p of room.players) {
       p.avatar ??= defaultAvatar(p.id);
-      p.connected = false;
+      p.connected = !isPerson(p);
       p.socketId = null;
     }
     room.hostAwaySince ??= this.now();
@@ -367,9 +477,10 @@ export class RoomManager {
   }
 
   private remove(room: Room, playerId: string) {
-    room.players = room.players.filter((p) => p.id !== playerId);
+    // A device's pass-and-play seats go with it.
+    room.players = room.players.filter((p) => p.id !== playerId && p.owner !== playerId);
     if (room.hostId === playerId) {
-      const next = room.players.find((p) => p.connected) ?? room.players[0];
+      const next = room.players.find((p) => p.connected && isPerson(p)) ?? room.players.find(isPerson);
       if (next) {
         room.hostId = next.id;
         room.hostAwaySince = next.connected ? null : this.now();
@@ -379,7 +490,7 @@ export class RoomManager {
         room.mirror = null;
       }
     }
-    if (room.players.length === 0) {
+    if (!room.players.some(isPerson)) {
       this.rooms.delete(room.code);
       return;
     }

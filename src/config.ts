@@ -29,6 +29,8 @@ export interface Config {
   cloudinary: CloudinaryConfig | null;
   /** OAuth client ids whose Google ID tokens we accept; empty = Google sign-in off. */
   googleClientIds: string[];
+  /** Pause before a computer player moves. */
+  botDelayMs: number;
 }
 
 export function loadConfig(env = process.env): Config {
@@ -53,5 +55,6 @@ export function loadConfig(env = process.env): Config {
     adminEmails: (env.ADMIN_EMAILS ?? '').split(',').map((e) => e.trim().toLowerCase()).filter(Boolean),
     cloudinary: parseCloudinaryUrl(env.CLOUDINARY_URL),
     googleClientIds: (env.GOOGLE_CLIENT_IDS ?? '').split(',').map((e) => e.trim()).filter(Boolean),
+    botDelayMs: 900,
   };
 }

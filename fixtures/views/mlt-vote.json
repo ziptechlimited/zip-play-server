@@ -1,32 +1,33 @@
 {
- "code": "RGPR",
+ "code": "WFFT",
  "me": {
-  "id": "ab2dea8a",
+  "id": "88fd8060",
   "name": "Ada",
-  "avatar": "a:lion",
+  "avatar": "a:owl",
   "isHost": true
  },
+ "seats": null,
  "group": "church",
  "tier": "clean",
  "players": [
   {
-   "id": "ab2dea8a",
+   "id": "88fd8060",
    "name": "Ada",
-   "avatar": "a:lion",
+   "avatar": "a:owl",
    "connected": true,
    "isHost": true
   },
   {
-   "id": "b0e2a401",
+   "id": "995be8c9",
    "name": "Bayo",
-   "avatar": "a:cool",
+   "avatar": "a:unicorn",
    "connected": true,
    "isHost": false
   },
   {
-   "id": "e30bd5fd",
+   "id": "862df6f0",
    "name": "Chi",
-   "avatar": "a:panda",
+   "avatar": "a:frog",
    "connected": true,
    "isHost": false
   }
@@ -38,23 +39,23 @@
   "round": 1,
   "rounds": 3,
   "players": [
-   "ab2dea8a",
-   "b0e2a401",
-   "e30bd5fd"
+   "88fd8060",
+   "995be8c9",
+   "862df6f0"
   ],
-  "prompt": "Who is most likely to cry at a movie?",
+  "prompt": "Who is most likely to become a millionaire?",
   "myVote": null,
   "voted": [],
   "tally": null,
   "titles": {
-   "ab2dea8a": 0,
-   "b0e2a401": 0,
-   "e30bd5fd": 0
+   "88fd8060": 0,
+   "995be8c9": 0,
+   "862df6f0": 0
   }
  },
  "mirror": null,
  "version": 7,
  "isPublic": false,
- "playId": "772277f6-30ad-41df-a5eb-4bb3fe31b0e3",
- "serverNow": 1796570044517
+ "playId": "dc24f19c-d35e-43a1-9f62-3c78d4d2a788",
+ "serverNow": 1796753285202
 }

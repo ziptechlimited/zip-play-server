@@ -1,0 +1,1299 @@
+{
+ "name": "bots-ludo-2p",
+ "engine": "roomBots",
+ "init": {
+  "game": "ludo",
+  "players": [
+   {
+    "id": "ada",
+    "name": "Ada"
+   },
+   {
+    "id": "bayo",
+    "name": "Bayo"
+   }
+  ],
+  "seed": 7,
+  "limit": 2000
+ },
+ "expect": {
+  "state": {
+   "phase": "over",
+   "roster": [
+    "ada",
+    "bayo"
+   ],
+   "players": [
+    "bayo",
+    "ada"
+   ],
+   "colors": {
+    "bayo": 0,
+    "ada": 2
+   },
+   "tokens": {
+    "bayo": [
+     56,
+     56,
+     56,
+     56
+    ],
+    "ada": [
+     56,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   "rng": 1184577550,
+   "turn": 0,
+   "dice": null,
+   "sixes": 0,
+   "movable": [],
+   "winner": "bayo",
+   "finished": [
+    "bayo"
+   ],
+   "last": {
+    "by": "bayo",
+    "token": 3,
+    "from": 55,
+    "to": 56,
+    "captured": []
+   },
+   "event": "home",
+   "rolls": 138
+  },
+  "moves": [
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 0
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 1
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 3
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "token": 2
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "roll"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "roll"
+    }
+   ]
+  ],
+  "views": {
+   "ada": {
+    "phase": "over",
+    "players": [
+     "bayo",
+     "ada"
+    ],
+    "colors": {
+     "bayo": 0,
+     "ada": 2
+    },
+    "tokens": {
+     "bayo": [
+      56,
+      56,
+      56,
+      56
+     ],
+     "ada": [
+      56,
+      -1,
+      -1,
+      -1
+     ]
+    },
+    "turn": "bayo",
+    "dice": null,
+    "movable": [],
+    "winner": "bayo",
+    "finished": [
+     "bayo"
+    ],
+    "last": {
+     "by": "bayo",
+     "token": 3,
+     "from": 55,
+     "to": 56,
+     "captured": []
+    },
+    "event": "home",
+    "rolls": 138,
+    "seated": true
+   },
+   "bayo": {
+    "phase": "over",
+    "players": [
+     "bayo",
+     "ada"
+    ],
+    "colors": {
+     "bayo": 0,
+     "ada": 2
+    },
+    "tokens": {
+     "bayo": [
+      56,
+      56,
+      56,
+      56
+     ],
+     "ada": [
+      56,
+      -1,
+      -1,
+      -1
+     ]
+    },
+    "turn": "bayo",
+    "dice": null,
+    "movable": [],
+    "winner": "bayo",
+    "finished": [
+     "bayo"
+    ],
+    "last": {
+     "by": "bayo",
+     "token": 3,
+     "from": 55,
+     "to": 56,
+     "captured": []
+    },
+    "event": "home",
+    "rolls": 138,
+    "seated": true
+   }
+  }
+ }
+}

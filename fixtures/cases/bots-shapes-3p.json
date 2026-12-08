@@ -1,0 +1,725 @@
+{
+ "name": "bots-shapes-3p",
+ "engine": "roomBots",
+ "init": {
+  "game": "shapes",
+  "players": [
+   {
+    "id": "ada",
+    "name": "Ada"
+   },
+   {
+    "id": "bayo",
+    "name": "Bayo"
+   },
+   {
+    "id": "chi",
+    "name": "Chi"
+   }
+  ],
+  "seed": 2,
+  "limit": 3000
+ },
+ "expect": {
+  "state": {
+   "variant": "shapes",
+   "phase": "over",
+   "roster": [
+    "ada",
+    "bayo",
+    "chi"
+   ],
+   "players": [
+    "bayo",
+    "ada",
+    "chi"
+   ],
+   "hands": {
+    "bayo": [
+     "square:2",
+     "whot:20",
+     "cross:1"
+    ],
+    "ada": [
+     "triangle:4",
+     "cross:3",
+     "circle:11",
+     "square:7",
+     "star:3",
+     "square:5",
+     "cross:11",
+     "whot:20",
+     "star:2"
+    ],
+    "chi": [
+     "circle:10",
+     "cross:13",
+     "square:14",
+     "cross:10",
+     "star:4",
+     "whot:20",
+     "star:1",
+     "square:3",
+     "circle:8"
+    ]
+   },
+   "market": [],
+   "pile": [
+    "circle:4",
+    "circle:3",
+    "whot:20",
+    "whot:20",
+    "triangle:13",
+    "square:13",
+    "square:10",
+    "square:11",
+    "square:1",
+    "triangle:1",
+    "triangle:5",
+    "cross:5",
+    "star:5",
+    "star:8",
+    "star:7",
+    "cross:7",
+    "cross:14",
+    "cross:2",
+    "circle:2",
+    "triangle:2",
+    "triangle:11",
+    "triangle:14",
+    "triangle:8",
+    "triangle:10",
+    "triangle:12",
+    "triangle:3",
+    "triangle:7",
+    "circle:7",
+    "circle:5",
+    "circle:1",
+    "circle:12",
+    "circle:13",
+    "circle:14"
+   ],
+   "turn": 2,
+   "pending": null,
+   "called": null,
+   "winner": "bayo",
+   "points": {
+    "bayo": 23,
+    "ada": 71,
+    "chi": 88
+   },
+   "wins": {
+    "bayo": 1,
+    "ada": 0,
+    "chi": 0
+   },
+   "last": {
+    "by": "chi",
+    "type": "market",
+    "card": "circle:14"
+   },
+   "moves": 51,
+   "games": 1,
+   "rng": 1951871909
+  },
+  "moves": [
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "circle:3"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "whot:20",
+     "call": "cross"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "whot:20",
+     "call": "triangle"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "triangle:13"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "square:13"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "square:10"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "square:11"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "square:1"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "triangle:1"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "triangle:5"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "cross:5"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "star:5"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "star:8"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "star:7"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "cross:7"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "cross:14"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "cross:2"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "circle:2"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "triangle:2"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "triangle:11"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "triangle:14"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "triangle:8"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "triangle:10"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "triangle:12"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "triangle:3"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "triangle:7"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "circle:7"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "circle:5"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "draw"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "circle:1"
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "play",
+     "card": "circle:12"
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "play",
+     "card": "circle:13"
+    }
+   ],
+   [
+    "chi",
+    {
+     "type": "play",
+     "card": "circle:14"
+    }
+   ]
+  ],
+  "views": {
+   "ada": {
+    "variant": "shapes",
+    "phase": "over",
+    "players": [
+     "bayo",
+     "ada",
+     "chi"
+    ],
+    "counts": {
+     "bayo": 3,
+     "ada": 9,
+     "chi": 9
+    },
+    "hand": [
+     "triangle:4",
+     "cross:3",
+     "circle:11",
+     "square:7",
+     "star:3",
+     "square:5",
+     "cross:11",
+     "whot:20",
+     "star:2"
+    ],
+    "playable": [],
+    "top": "circle:14",
+    "pileSize": 33,
+    "market": 0,
+    "turn": null,
+    "pending": null,
+    "called": null,
+    "winner": "bayo",
+    "points": {
+     "bayo": 23,
+     "ada": 71,
+     "chi": 88
+    },
+    "hands": {
+     "bayo": [
+      "square:2",
+      "whot:20",
+      "cross:1"
+     ],
+     "ada": [
+      "triangle:4",
+      "cross:3",
+      "circle:11",
+      "square:7",
+      "star:3",
+      "square:5",
+      "cross:11",
+      "whot:20",
+      "star:2"
+     ],
+     "chi": [
+      "circle:10",
+      "cross:13",
+      "square:14",
+      "cross:10",
+      "star:4",
+      "whot:20",
+      "star:1",
+      "square:3",
+      "circle:8"
+     ]
+    },
+    "wins": {
+     "bayo": 1,
+     "ada": 0,
+     "chi": 0
+    },
+    "last": {
+     "by": "chi",
+     "type": "market",
+     "card": "circle:14"
+    },
+    "moves": 51,
+    "games": 1,
+    "seated": true,
+    "suits": [
+     "circle",
+     "triangle",
+     "cross",
+     "square",
+     "star"
+    ]
+   },
+   "bayo": {
+    "variant": "shapes",
+    "phase": "over",
+    "players": [
+     "bayo",
+     "ada",
+     "chi"
+    ],
+    "counts": {
+     "bayo": 3,
+     "ada": 9,
+     "chi": 9
+    },
+    "hand": [
+     "square:2",
+     "whot:20",
+     "cross:1"
+    ],
+    "playable": [],
+    "top": "circle:14",
+    "pileSize": 33,
+    "market": 0,
+    "turn": null,
+    "pending": null,
+    "called": null,
+    "winner": "bayo",
+    "points": {
+     "bayo": 23,
+     "ada": 71,
+     "chi": 88
+    },
+    "hands": {
+     "bayo": [
+      "square:2",
+      "whot:20",
+      "cross:1"
+     ],
+     "ada": [
+      "triangle:4",
+      "cross:3",
+      "circle:11",
+      "square:7",
+      "star:3",
+      "square:5",
+      "cross:11",
+      "whot:20",
+      "star:2"
+     ],
+     "chi": [
+      "circle:10",
+      "cross:13",
+      "square:14",
+      "cross:10",
+      "star:4",
+      "whot:20",
+      "star:1",
+      "square:3",
+      "circle:8"
+     ]
+    },
+    "wins": {
+     "bayo": 1,
+     "ada": 0,
+     "chi": 0
+    },
+    "last": {
+     "by": "chi",
+     "type": "market",
+     "card": "circle:14"
+    },
+    "moves": 51,
+    "games": 1,
+    "seated": true,
+    "suits": [
+     "circle",
+     "triangle",
+     "cross",
+     "square",
+     "star"
+    ]
+   },
+   "chi": {
+    "variant": "shapes",
+    "phase": "over",
+    "players": [
+     "bayo",
+     "ada",
+     "chi"
+    ],
+    "counts": {
+     "bayo": 3,
+     "ada": 9,
+     "chi": 9
+    },
+    "hand": [
+     "circle:10",
+     "cross:13",
+     "square:14",
+     "cross:10",
+     "star:4",
+     "whot:20",
+     "star:1",
+     "square:3",
+     "circle:8"
+    ],
+    "playable": [],
+    "top": "circle:14",
+    "pileSize": 33,
+    "market": 0,
+    "turn": null,
+    "pending": null,
+    "called": null,
+    "winner": "bayo",
+    "points": {
+     "bayo": 23,
+     "ada": 71,
+     "chi": 88
+    },
+    "hands": {
+     "bayo": [
+      "square:2",
+      "whot:20",
+      "cross:1"
+     ],
+     "ada": [
+      "triangle:4",
+      "cross:3",
+      "circle:11",
+      "square:7",
+      "star:3",
+      "square:5",
+      "cross:11",
+      "whot:20",
+      "star:2"
+     ],
+     "chi": [
+      "circle:10",
+      "cross:13",
+      "square:14",
+      "cross:10",
+      "star:4",
+      "whot:20",
+      "star:1",
+      "square:3",
+      "circle:8"
+     ]
+    },
+    "wins": {
+     "bayo": 1,
+     "ada": 0,
+     "chi": 0
+    },
+    "last": {
+     "by": "chi",
+     "type": "market",
+     "card": "circle:14"
+    },
+    "moves": 51,
+    "games": 1,
+    "seated": true,
+    "suits": [
+     "circle",
+     "triangle",
+     "cross",
+     "square",
+     "star"
+    ]
+   }
+  }
+ }
+}

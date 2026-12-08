@@ -1,0 +1,720 @@
+{
+ "name": "room-mafia",
+ "engine": "room",
+ "init": {
+  "game": "mafia",
+  "players": [
+   {
+    "id": "ada",
+    "name": "Ada"
+   },
+   {
+    "id": "bayo",
+    "name": "Bayo"
+   },
+   {
+    "id": "chi",
+    "name": "Chi"
+   },
+   {
+    "id": "dayo",
+    "name": "Dayo"
+   },
+   {
+    "id": "efe",
+    "name": "Efe"
+   },
+   {
+    "id": "femi",
+    "name": "Femi"
+   },
+   {
+    "id": "gozie",
+    "name": "Gozie"
+   }
+  ],
+  "cards": [],
+  "seed": 21,
+  "options": {}
+ },
+ "actions": [
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "ready"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "ready"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "ready"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "ready"
+   }
+  },
+  {
+   "by": "efe",
+   "host": false,
+   "action": {
+    "type": "ready"
+   }
+  },
+  {
+   "by": "femi",
+   "host": false,
+   "action": {
+    "type": "ready"
+   }
+  },
+  {
+   "by": "gozie",
+   "host": false,
+   "action": {
+    "type": "ready"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "night",
+    "target": "gozie"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "night",
+    "target": "chi"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "night",
+    "target": "ada"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "night",
+    "target": "gozie"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "night",
+    "target": "chi"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "night",
+    "target": "ada"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "night",
+    "target": "gozie"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "night",
+    "target": "chi"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "night",
+    "target": "ada"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "night",
+    "target": "gozie"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "night",
+    "target": "chi"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "night",
+    "target": "ada"
+   }
+  },
+  {
+   "by": "efe",
+   "host": false,
+   "action": {
+    "type": "night",
+    "target": "gozie"
+   }
+  },
+  {
+   "by": "efe",
+   "host": false,
+   "action": {
+    "type": "night",
+    "target": "chi"
+   }
+  },
+  {
+   "by": "efe",
+   "host": false,
+   "action": {
+    "type": "night",
+    "target": "ada"
+   }
+  },
+  {
+   "by": "femi",
+   "host": false,
+   "action": {
+    "type": "night",
+    "target": "gozie"
+   }
+  },
+  {
+   "by": "femi",
+   "host": false,
+   "action": {
+    "type": "night",
+    "target": "chi"
+   }
+  },
+  {
+   "by": "femi",
+   "host": false,
+   "action": {
+    "type": "night",
+    "target": "ada"
+   }
+  },
+  {
+   "by": "gozie",
+   "host": false,
+   "action": {
+    "type": "night",
+    "target": "gozie"
+   }
+  },
+  {
+   "by": "gozie",
+   "host": false,
+   "action": {
+    "type": "night",
+    "target": "chi"
+   }
+  },
+  {
+   "by": "gozie",
+   "host": false,
+   "action": {
+    "type": "night",
+    "target": "ada"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "next"
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "next"
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "bayo"
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "dayo"
+   }
+  },
+  {
+   "by": "chi",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "bayo"
+   }
+  },
+  {
+   "by": "dayo",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "bayo"
+   }
+  },
+  {
+   "by": "efe",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "bayo"
+   }
+  },
+  {
+   "by": "femi",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "bayo"
+   }
+  },
+  {
+   "by": "gozie",
+   "host": false,
+   "action": {
+    "type": "vote",
+    "target": "bayo"
+   }
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "next"
+   }
+  },
+  {
+   "sync": [
+    {
+     "id": "ada",
+     "name": "Ada"
+    },
+    {
+     "id": "bayo",
+     "name": "Bayo"
+    },
+    {
+     "id": "chi",
+     "name": "Chi"
+    },
+    {
+     "id": "dayo",
+     "name": "Dayo"
+    },
+    {
+     "id": "efe",
+     "name": "Efe"
+    },
+    {
+     "id": "gozie",
+     "name": "Gozie"
+    }
+   ]
+  },
+  {
+   "by": "ada",
+   "host": true,
+   "action": {
+    "type": "endNight"
+   }
+  }
+ ],
+ "expect": {
+  "state": {
+   "phase": "morning",
+   "night": 2,
+   "roster": [
+    "ada",
+    "bayo",
+    "chi",
+    "dayo",
+    "efe",
+    "gozie"
+   ],
+   "players": [
+    "ada",
+    "bayo",
+    "chi",
+    "dayo",
+    "efe",
+    "femi",
+    "gozie"
+   ],
+   "roles": {
+    "ada": "villager",
+    "bayo": "doctor",
+    "chi": "detective",
+    "dayo": "villager",
+    "efe": "mafia",
+    "femi": "mafia",
+    "gozie": "villager"
+   },
+   "alive": [
+    "chi",
+    "dayo",
+    "efe",
+    "gozie"
+   ],
+   "ready": [
+    "ada",
+    "bayo",
+    "chi",
+    "dayo",
+    "efe",
+    "gozie"
+   ],
+   "kills": {},
+   "save": null,
+   "check": null,
+   "lastSave": null,
+   "checks": [
+    {
+     "target": "gozie",
+     "mafia": false
+    }
+   ],
+   "killed": null,
+   "saved": false,
+   "votes": {},
+   "eliminated": null,
+   "winner": null,
+   "rng": 2399460307
+  },
+  "views": {
+   "ada": {
+    "phase": "morning",
+    "night": 2,
+    "players": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo",
+     "efe",
+     "femi",
+     "gozie"
+    ],
+    "alive": [
+     "chi",
+     "dayo",
+     "efe",
+     "gozie"
+    ],
+    "myRole": "villager",
+    "roles": {
+     "ada": "villager",
+     "bayo": "doctor",
+     "chi": "detective",
+     "dayo": "villager",
+     "efe": "mafia",
+     "femi": "mafia",
+     "gozie": "villager"
+    },
+    "ready": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo",
+     "efe",
+     "gozie"
+    ],
+    "myTarget": null,
+    "mafiaVotes": null,
+    "lastSave": null,
+    "checks": [
+     {
+      "target": "gozie",
+      "mafia": false
+     }
+    ],
+    "waiting": 0,
+    "killed": null,
+    "saved": false,
+    "votes": {},
+    "eliminated": null,
+    "winner": null
+   },
+   "bayo": {
+    "phase": "morning",
+    "night": 2,
+    "players": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo",
+     "efe",
+     "femi",
+     "gozie"
+    ],
+    "alive": [
+     "chi",
+     "dayo",
+     "efe",
+     "gozie"
+    ],
+    "myRole": "doctor",
+    "roles": {
+     "ada": "villager",
+     "bayo": "doctor",
+     "chi": "detective",
+     "dayo": "villager",
+     "efe": "mafia",
+     "femi": "mafia",
+     "gozie": "villager"
+    },
+    "ready": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo",
+     "efe",
+     "gozie"
+    ],
+    "myTarget": null,
+    "mafiaVotes": null,
+    "lastSave": null,
+    "checks": [
+     {
+      "target": "gozie",
+      "mafia": false
+     }
+    ],
+    "waiting": 0,
+    "killed": null,
+    "saved": false,
+    "votes": {},
+    "eliminated": null,
+    "winner": null
+   },
+   "chi": {
+    "phase": "morning",
+    "night": 2,
+    "players": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo",
+     "efe",
+     "femi",
+     "gozie"
+    ],
+    "alive": [
+     "chi",
+     "dayo",
+     "efe",
+     "gozie"
+    ],
+    "myRole": "detective",
+    "roles": {
+     "ada": "villager",
+     "bayo": "doctor",
+     "chi": "detective",
+     "femi": "mafia"
+    },
+    "ready": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo",
+     "efe",
+     "gozie"
+    ],
+    "myTarget": null,
+    "mafiaVotes": null,
+    "lastSave": null,
+    "checks": [
+     {
+      "target": "gozie",
+      "mafia": false
+     }
+    ],
+    "waiting": 0,
+    "killed": null,
+    "saved": false,
+    "votes": {},
+    "eliminated": null,
+    "winner": null
+   },
+   "dayo": {
+    "phase": "morning",
+    "night": 2,
+    "players": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo",
+     "efe",
+     "femi",
+     "gozie"
+    ],
+    "alive": [
+     "chi",
+     "dayo",
+     "efe",
+     "gozie"
+    ],
+    "myRole": "villager",
+    "roles": {
+     "ada": "villager",
+     "bayo": "doctor",
+     "dayo": "villager",
+     "femi": "mafia"
+    },
+    "ready": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo",
+     "efe",
+     "gozie"
+    ],
+    "myTarget": null,
+    "mafiaVotes": null,
+    "lastSave": null,
+    "checks": [],
+    "waiting": 0,
+    "killed": null,
+    "saved": false,
+    "votes": {},
+    "eliminated": null,
+    "winner": null
+   },
+   "efe": {
+    "phase": "morning",
+    "night": 2,
+    "players": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo",
+     "efe",
+     "femi",
+     "gozie"
+    ],
+    "alive": [
+     "chi",
+     "dayo",
+     "efe",
+     "gozie"
+    ],
+    "myRole": "mafia",
+    "roles": {
+     "ada": "villager",
+     "bayo": "doctor",
+     "efe": "mafia",
+     "femi": "mafia"
+    },
+    "ready": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo",
+     "efe",
+     "gozie"
+    ],
+    "myTarget": null,
+    "mafiaVotes": null,
+    "lastSave": null,
+    "checks": [],
+    "waiting": 0,
+    "killed": null,
+    "saved": false,
+    "votes": {},
+    "eliminated": null,
+    "winner": null
+   },
+   "gozie": {
+    "phase": "morning",
+    "night": 2,
+    "players": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo",
+     "efe",
+     "femi",
+     "gozie"
+    ],
+    "alive": [
+     "chi",
+     "dayo",
+     "efe",
+     "gozie"
+    ],
+    "myRole": "villager",
+    "roles": {
+     "ada": "villager",
+     "bayo": "doctor",
+     "femi": "mafia",
+     "gozie": "villager"
+    },
+    "ready": [
+     "ada",
+     "bayo",
+     "chi",
+     "dayo",
+     "efe",
+     "gozie"
+    ],
+    "myTarget": null,
+    "mafiaVotes": null,
+    "lastSave": null,
+    "checks": [],
+    "waiting": 0,
+    "killed": null,
+    "saved": false,
+    "votes": {},
+    "eliminated": null,
+    "winner": null
+   }
+  }
+ }
+}

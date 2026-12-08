@@ -1,0 +1,790 @@
+{
+ "name": "chess-specials",
+ "engine": "roomBots",
+ "init": {
+  "game": "chess",
+  "players": [
+   {
+    "id": "ada",
+    "name": "Ada"
+   },
+   {
+    "id": "bayo",
+    "name": "Bayo"
+   }
+  ],
+  "seed": 4,
+  "limit": 20
+ },
+ "actions": [
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "move",
+    "from": 12,
+    "to": 28
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "move",
+    "from": 48,
+    "to": 40
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "move",
+    "from": 6,
+    "to": 21
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "move",
+    "from": 40,
+    "to": 32
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "move",
+    "from": 5,
+    "to": 12
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "move",
+    "from": 32,
+    "to": 24
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "move",
+    "from": 4,
+    "to": 6
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "move",
+    "from": 55,
+    "to": 47
+   }
+  },
+  {
+   "by": "bayo",
+   "host": false,
+   "action": {
+    "type": "move",
+    "from": 9,
+    "to": 25
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "move",
+    "from": 24,
+    "to": 17
+   }
+  },
+  {
+   "by": "ada",
+   "host": false,
+   "action": {
+    "type": "move",
+    "from": 0,
+    "to": 0
+   }
+  }
+ ],
+ "expect": {
+  "state": {
+   "roster": [
+    "ada",
+    "bayo"
+   ],
+   "games": 1,
+   "rng": 943965359,
+   "white": "bayo",
+   "black": "ada",
+   "board": [
+    "wR",
+    "",
+    "wB",
+    "",
+    "",
+    "wR",
+    "wK",
+    "",
+    "wP",
+    "",
+    "wQ",
+    "wP",
+    "wB",
+    "wP",
+    "",
+    "",
+    "",
+    "wP",
+    "",
+    "wN",
+    "",
+    "wN",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "wP",
+    "",
+    "bN",
+    "",
+    "",
+    "bP",
+    "bP",
+    "",
+    "",
+    "",
+    "",
+    "bP",
+    "",
+    "",
+    "bN",
+    "bB",
+    "bP",
+    "",
+    "bP",
+    "",
+    "",
+    "",
+    "",
+    "bP",
+    "",
+    "",
+    "",
+    "",
+    "bR",
+    "",
+    "bB",
+    "bQ",
+    "bK",
+    "",
+    "",
+    "bR"
+   ],
+   "turn": "w",
+   "castling": "kq",
+   "ep": -1,
+   "halfmove": 0,
+   "status": "playing",
+   "winner": null,
+   "drawReason": null,
+   "drawOffer": null,
+   "history": [
+    "e4",
+    "a6",
+    "Nf3",
+    "a5",
+    "Be2",
+    "a4",
+    "O-O",
+    "h6",
+    "b4",
+    "axb3",
+    "cxb3",
+    "c5",
+    "g4",
+    "Nc6",
+    "Nc3",
+    "Nf6",
+    "h4",
+    "Nxg4",
+    "Nd5",
+    "e6",
+    "Nf4",
+    "Bd6",
+    "Nd3",
+    "b5",
+    "h5",
+    "g5",
+    "hxg6",
+    "fxg6",
+    "Qc2",
+    "h5"
+   ],
+   "positions": [
+    "wR,wN,wB,wQ,wK,wB,wN,wR,wP,wP,wP,wP,wP,wP,wP,wP,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,bP,bP,bP,bP,bP,bP,bP,bP,bR,bN,bB,bQ,bK,bB,bN,bR|w|KQkq|-1",
+    "wR,wN,wB,wQ,wK,wB,wN,wR,wP,wP,wP,wP,,wP,wP,wP,,,,,,,,,,,,,wP,,,,,,,,,,,,,,,,,,,,bP,bP,bP,bP,bP,bP,bP,bP,bR,bN,bB,bQ,bK,bB,bN,bR|b|KQkq|20",
+    "wR,wN,wB,wQ,wK,wB,wN,wR,wP,wP,wP,wP,,wP,wP,wP,,,,,,,,,,,,,wP,,,,,,,,,,,,bP,,,,,,,,,bP,bP,bP,bP,bP,bP,bP,bR,bN,bB,bQ,bK,bB,bN,bR|w|KQkq|-1",
+    "wR,wN,wB,wQ,wK,wB,,wR,wP,wP,wP,wP,,wP,wP,wP,,,,,,wN,,,,,,,wP,,,,,,,,,,,,bP,,,,,,,,,bP,bP,bP,bP,bP,bP,bP,bR,bN,bB,bQ,bK,bB,bN,bR|b|KQkq|-1",
+    "wR,wN,wB,wQ,wK,wB,,wR,wP,wP,wP,wP,,wP,wP,wP,,,,,,wN,,,,,,,wP,,,,bP,,,,,,,,,,,,,,,,,bP,bP,bP,bP,bP,bP,bP,bR,bN,bB,bQ,bK,bB,bN,bR|w|KQkq|-1",
+    "wR,wN,wB,wQ,wK,,,wR,wP,wP,wP,wP,wB,wP,wP,wP,,,,,,wN,,,,,,,wP,,,,bP,,,,,,,,,,,,,,,,,bP,bP,bP,bP,bP,bP,bP,bR,bN,bB,bQ,bK,bB,bN,bR|b|KQkq|-1",
+    "wR,wN,wB,wQ,wK,,,wR,wP,wP,wP,wP,wB,wP,wP,wP,,,,,,wN,,,bP,,,,wP,,,,,,,,,,,,,,,,,,,,,bP,bP,bP,bP,bP,bP,bP,bR,bN,bB,bQ,bK,bB,bN,bR|w|KQkq|-1",
+    "wR,wN,wB,wQ,,wR,wK,,wP,wP,wP,wP,wB,wP,wP,wP,,,,,,wN,,,bP,,,,wP,,,,,,,,,,,,,,,,,,,,,bP,bP,bP,bP,bP,bP,bP,bR,bN,bB,bQ,bK,bB,bN,bR|b|kq|-1",
+    "wR,wN,wB,wQ,,wR,wK,,wP,wP,wP,wP,wB,wP,wP,wP,,,,,,wN,,,bP,,,,wP,,,,,,,,,,,,,,,,,,,bP,,bP,bP,bP,bP,bP,bP,,bR,bN,bB,bQ,bK,bB,bN,bR|w|kq|-1",
+    "wR,wN,wB,wQ,,wR,wK,,wP,,wP,wP,wB,wP,wP,wP,,,,,,wN,,,bP,wP,,,wP,,,,,,,,,,,,,,,,,,,bP,,bP,bP,bP,bP,bP,bP,,bR,bN,bB,bQ,bK,bB,bN,bR|b|kq|17",
+    "wR,wN,wB,wQ,,wR,wK,,wP,,wP,wP,wB,wP,wP,wP,,bP,,,,wN,,,,,,,wP,,,,,,,,,,,,,,,,,,,bP,,bP,bP,bP,bP,bP,bP,,bR,bN,bB,bQ,bK,bB,bN,bR|w|kq|-1",
+    "wR,wN,wB,wQ,,wR,wK,,wP,,,wP,wB,wP,wP,wP,,wP,,,,wN,,,,,,,wP,,,,,,,,,,,,,,,,,,,bP,,bP,bP,bP,bP,bP,bP,,bR,bN,bB,bQ,bK,bB,bN,bR|b|kq|-1",
+    "wR,wN,wB,wQ,,wR,wK,,wP,,,wP,wB,wP,wP,wP,,wP,,,,wN,,,,,,,wP,,,,,,bP,,,,,,,,,,,,,bP,,bP,,bP,bP,bP,bP,,bR,bN,bB,bQ,bK,bB,bN,bR|w|kq|42",
+    "wR,wN,wB,wQ,,wR,wK,,wP,,,wP,wB,wP,,wP,,wP,,,,wN,,,,,,,wP,,wP,,,,bP,,,,,,,,,,,,,bP,,bP,,bP,bP,bP,bP,,bR,bN,bB,bQ,bK,bB,bN,bR|b|kq|22",
+    "wR,wN,wB,wQ,,wR,wK,,wP,,,wP,wB,wP,,wP,,wP,,,,wN,,,,,,,wP,,wP,,,,bP,,,,,,,,bN,,,,,bP,,bP,,bP,bP,bP,bP,,bR,,bB,bQ,bK,bB,bN,bR|w|kq|-1",
+    "wR,,wB,wQ,,wR,wK,,wP,,,wP,wB,wP,,wP,,wP,wN,,,wN,,,,,,,wP,,wP,,,,bP,,,,,,,,bN,,,,,bP,,bP,,bP,bP,bP,bP,,bR,,bB,bQ,bK,bB,bN,bR|b|kq|-1",
+    "wR,,wB,wQ,,wR,wK,,wP,,,wP,wB,wP,,wP,,wP,wN,,,wN,,,,,,,wP,,wP,,,,bP,,,,,,,,bN,,,bN,,bP,,bP,,bP,bP,bP,bP,,bR,,bB,bQ,bK,bB,,bR|w|kq|-1",
+    "wR,,wB,wQ,,wR,wK,,wP,,,wP,wB,wP,,,,wP,wN,,,wN,,,,,,,wP,,wP,wP,,,bP,,,,,,,,bN,,,bN,,bP,,bP,,bP,bP,bP,bP,,bR,,bB,bQ,bK,bB,,bR|b|kq|23",
+    "wR,,wB,wQ,,wR,wK,,wP,,,wP,wB,wP,,,,wP,wN,,,wN,,,,,,,wP,,bN,wP,,,bP,,,,,,,,bN,,,,,bP,,bP,,bP,bP,bP,bP,,bR,,bB,bQ,bK,bB,,bR|w|kq|-1",
+    "wR,,wB,wQ,,wR,wK,,wP,,,wP,wB,wP,,,,wP,,,,wN,,,,,,,wP,,bN,wP,,,bP,wN,,,,,,,bN,,,,,bP,,bP,,bP,bP,bP,bP,,bR,,bB,bQ,bK,bB,,bR|b|kq|-1",
+    "wR,,wB,wQ,,wR,wK,,wP,,,wP,wB,wP,,,,wP,,,,wN,,,,,,,wP,,bN,wP,,,bP,wN,,,,,,,bN,,bP,,,bP,,bP,,bP,,bP,bP,,bR,,bB,bQ,bK,bB,,bR|w|kq|-1",
+    "wR,,wB,wQ,,wR,wK,,wP,,,wP,wB,wP,,,,wP,,,,wN,,,,,,,wP,wN,bN,wP,,,bP,,,,,,,,bN,,bP,,,bP,,bP,,bP,,bP,bP,,bR,,bB,bQ,bK,bB,,bR|b|kq|-1",
+    "wR,,wB,wQ,,wR,wK,,wP,,,wP,wB,wP,,,,wP,,,,wN,,,,,,,wP,wN,bN,wP,,,bP,,,,,,,,bN,bB,bP,,,bP,,bP,,bP,,bP,bP,,bR,,bB,bQ,bK,,,bR|w|kq|-1",
+    "wR,,wB,wQ,,wR,wK,,wP,,,wP,wB,wP,,,,wP,,wN,,wN,,,,,,,wP,,bN,wP,,,bP,,,,,,,,bN,bB,bP,,,bP,,bP,,bP,,bP,bP,,bR,,bB,bQ,bK,,,bR|b|kq|-1",
+    "wR,,wB,wQ,,wR,wK,,wP,,,wP,wB,wP,,,,wP,,wN,,wN,,,,,,,wP,,bN,wP,,bP,bP,,,,,,,,bN,bB,bP,,,bP,,,,bP,,bP,bP,,bR,,bB,bQ,bK,,,bR|w|kq|41",
+    "wR,,wB,wQ,,wR,wK,,wP,,,wP,wB,wP,,,,wP,,wN,,wN,,,,,,,wP,,bN,,,bP,bP,,,,,wP,,,bN,bB,bP,,,bP,,,,bP,,bP,bP,,bR,,bB,bQ,bK,,,bR|b|kq|-1",
+    "wR,,wB,wQ,,wR,wK,,wP,,,wP,wB,wP,,,,wP,,wN,,wN,,,,,,,wP,,bN,,,bP,bP,,,,bP,wP,,,bN,bB,bP,,,bP,,,,bP,,bP,,,bR,,bB,bQ,bK,,,bR|w|kq|46",
+    "wR,,wB,wQ,,wR,wK,,wP,,,wP,wB,wP,,,,wP,,wN,,wN,,,,,,,wP,,bN,,,bP,bP,,,,,,,,bN,bB,bP,,wP,bP,,,,bP,,bP,,,bR,,bB,bQ,bK,,,bR|b|kq|-1",
+    "wR,,wB,wQ,,wR,wK,,wP,,,wP,wB,wP,,,,wP,,wN,,wN,,,,,,,wP,,bN,,,bP,bP,,,,,,,,bN,bB,bP,,bP,bP,,,,bP,,,,,bR,,bB,bQ,bK,,,bR|w|kq|-1",
+    "wR,,wB,,,wR,wK,,wP,,wQ,wP,wB,wP,,,,wP,,wN,,wN,,,,,,,wP,,bN,,,bP,bP,,,,,,,,bN,bB,bP,,bP,bP,,,,bP,,,,,bR,,bB,bQ,bK,,,bR|b|kq|-1",
+    "wR,,wB,,,wR,wK,,wP,,wQ,wP,wB,wP,,,,wP,,wN,,wN,,,,,,,wP,,bN,,,bP,bP,,,,,bP,,,bN,bB,bP,,bP,,,,,bP,,,,,bR,,bB,bQ,bK,,,bR|w|kq|-1"
+   ],
+   "last": {
+    "from": 47,
+    "to": 39
+   }
+  },
+  "moves": [
+   [
+    "bayo",
+    {
+     "type": "move",
+     "from": 10,
+     "to": 17
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "from": 50,
+     "to": 34
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "from": 14,
+     "to": 30
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "from": 57,
+     "to": 42
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "from": 1,
+     "to": 18
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "from": 62,
+     "to": 45
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "from": 15,
+     "to": 31
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "from": 45,
+     "to": 30
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "from": 18,
+     "to": 35
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "from": 52,
+     "to": 44
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "from": 35,
+     "to": 29
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "from": 61,
+     "to": 43
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "from": 29,
+     "to": 19
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "from": 49,
+     "to": 33
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "from": 31,
+     "to": 39
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "from": 54,
+     "to": 38
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "from": 39,
+     "to": 46
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "from": 53,
+     "to": 46
+    }
+   ],
+   [
+    "bayo",
+    {
+     "type": "move",
+     "from": 3,
+     "to": 10
+    }
+   ],
+   [
+    "ada",
+    {
+     "type": "move",
+     "from": 47,
+     "to": 39
+    }
+   ]
+  ],
+  "views": {
+   "ada": {
+    "board": [
+     "wR",
+     "",
+     "wB",
+     "",
+     "",
+     "wR",
+     "wK",
+     "",
+     "wP",
+     "",
+     "wQ",
+     "wP",
+     "wB",
+     "wP",
+     "",
+     "",
+     "",
+     "wP",
+     "",
+     "wN",
+     "",
+     "wN",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "wP",
+     "",
+     "bN",
+     "",
+     "",
+     "bP",
+     "bP",
+     "",
+     "",
+     "",
+     "",
+     "bP",
+     "",
+     "",
+     "bN",
+     "bB",
+     "bP",
+     "",
+     "bP",
+     "",
+     "",
+     "",
+     "",
+     "bP",
+     "",
+     "",
+     "",
+     "",
+     "bR",
+     "",
+     "bB",
+     "bQ",
+     "bK",
+     "",
+     "",
+     "bR"
+    ],
+    "turn": "w",
+    "white": "bayo",
+    "black": "ada",
+    "myColor": "b",
+    "moves": [],
+    "check": false,
+    "status": "playing",
+    "winner": null,
+    "drawReason": null,
+    "drawOffer": null,
+    "history": [
+     "e4",
+     "a6",
+     "Nf3",
+     "a5",
+     "Be2",
+     "a4",
+     "O-O",
+     "h6",
+     "b4",
+     "axb3",
+     "cxb3",
+     "c5",
+     "g4",
+     "Nc6",
+     "Nc3",
+     "Nf6",
+     "h4",
+     "Nxg4",
+     "Nd5",
+     "e6",
+     "Nf4",
+     "Bd6",
+     "Nd3",
+     "b5",
+     "h5",
+     "g5",
+     "hxg6",
+     "fxg6",
+     "Qc2",
+     "h5"
+    ],
+    "last": {
+     "from": 47,
+     "to": 39
+    },
+    "games": 1
+   },
+   "bayo": {
+    "board": [
+     "wR",
+     "",
+     "wB",
+     "",
+     "",
+     "wR",
+     "wK",
+     "",
+     "wP",
+     "",
+     "wQ",
+     "wP",
+     "wB",
+     "wP",
+     "",
+     "",
+     "",
+     "wP",
+     "",
+     "wN",
+     "",
+     "wN",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "wP",
+     "",
+     "bN",
+     "",
+     "",
+     "bP",
+     "bP",
+     "",
+     "",
+     "",
+     "",
+     "bP",
+     "",
+     "",
+     "bN",
+     "bB",
+     "bP",
+     "",
+     "bP",
+     "",
+     "",
+     "",
+     "",
+     "bP",
+     "",
+     "",
+     "",
+     "",
+     "bR",
+     "",
+     "bB",
+     "bQ",
+     "bK",
+     "",
+     "",
+     "bR"
+    ],
+    "turn": "w",
+    "white": "bayo",
+    "black": "ada",
+    "myColor": "w",
+    "moves": [
+     {
+      "from": 0,
+      "to": 1
+     },
+     {
+      "from": 2,
+      "to": 9
+     },
+     {
+      "from": 2,
+      "to": 16
+     },
+     {
+      "from": 5,
+      "to": 4
+     },
+     {
+      "from": 5,
+      "to": 3
+     },
+     {
+      "from": 6,
+      "to": 7
+     },
+     {
+      "from": 6,
+      "to": 14
+     },
+     {
+      "from": 8,
+      "to": 16
+     },
+     {
+      "from": 8,
+      "to": 24
+     },
+     {
+      "from": 10,
+      "to": 18
+     },
+     {
+      "from": 10,
+      "to": 26
+     },
+     {
+      "from": 10,
+      "to": 34
+     },
+     {
+      "from": 10,
+      "to": 9
+     },
+     {
+      "from": 10,
+      "to": 1
+     },
+     {
+      "from": 10,
+      "to": 3
+     },
+     {
+      "from": 12,
+      "to": 3
+     },
+     {
+      "from": 17,
+      "to": 25
+     },
+     {
+      "from": 19,
+      "to": 36
+     },
+     {
+      "from": 19,
+      "to": 29
+     },
+     {
+      "from": 19,
+      "to": 4
+     },
+     {
+      "from": 19,
+      "to": 9
+     },
+     {
+      "from": 19,
+      "to": 25
+     },
+     {
+      "from": 19,
+      "to": 34
+     },
+     {
+      "from": 21,
+      "to": 38
+     },
+     {
+      "from": 21,
+      "to": 31
+     },
+     {
+      "from": 21,
+      "to": 15
+     },
+     {
+      "from": 21,
+      "to": 4
+     },
+     {
+      "from": 21,
+      "to": 27
+     },
+     {
+      "from": 21,
+      "to": 36
+     },
+     {
+      "from": 28,
+      "to": 36
+     }
+    ],
+    "check": false,
+    "status": "playing",
+    "winner": null,
+    "drawReason": null,
+    "drawOffer": null,
+    "history": [
+     "e4",
+     "a6",
+     "Nf3",
+     "a5",
+     "Be2",
+     "a4",
+     "O-O",
+     "h6",
+     "b4",
+     "axb3",
+     "cxb3",
+     "c5",
+     "g4",
+     "Nc6",
+     "Nc3",
+     "Nf6",
+     "h4",
+     "Nxg4",
+     "Nd5",
+     "e6",
+     "Nf4",
+     "Bd6",
+     "Nd3",
+     "b5",
+     "h5",
+     "g5",
+     "hxg6",
+     "fxg6",
+     "Qc2",
+     "h5"
+    ],
+    "last": {
+     "from": 47,
+     "to": 39
+    },
+    "games": 1
+   }
+  }
+ }
+}

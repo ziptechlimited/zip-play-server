@@ -474,18 +474,28 @@
    "id": "funny-answers",
    "name": "Funny Answers",
    "tagline": "Funniest answer wins the vote.",
-   "howToPlay": [],
+   "howToPlay": [
+    "A prompt appears on everyone's phone.",
+    "Type the funniest answer you can think of.",
+    "Answers are shown without names. Vote for your favourite (not your own!).",
+    "100 points per vote, plus 100 for the round's top answer."
+   ],
    "kind": "room",
-   "engine": null,
+   "engine": "room",
    "groups": [
     "friends",
-    "campus"
+    "campus",
+    "office"
    ],
    "modes": [
     "party",
     "remote"
    ],
-   "phase": 5
+   "phase": 4,
+   "config": {
+    "minPlayers": 3,
+    "needsDeck": true
+   }
   },
   {
    "id": "mafia",
@@ -495,16 +505,169 @@
     "office": "Village & Spies"
    },
    "tagline": "The app narrates. Trust no one.",
-   "howToPlay": [],
+   "howToPlay": [
+    "Everyone secretly gets a role: Mafia, Doctor, Detective or Villager (Spies, Healer, Watchman and Villager in clean groups).",
+    "Night: the Mafia pick someone to remove, the Doctor protects someone, the Detective checks one person.",
+    "Morning: the app reveals what happened. Then everyone argues and votes on who to throw out.",
+    "The village wins when every Mafia member is out. The Mafia win once they match the village in number.",
+    "Out of the game? Stay quiet: you can now see everyone's roles."
+   ],
    "kind": "room",
-   "engine": null,
+   "engine": "room",
    "groups": [
     "*"
    ],
    "modes": [
     "party"
    ],
-   "phase": 5
+   "phase": 4,
+   "config": {
+    "minPlayers": 5
+   }
+  },
+  {
+   "id": "ludo",
+   "name": "Ludo",
+   "tagline": "Roll, race and send them back home.",
+   "howToPlay": [
+    "Each player has four tokens in their yard. Roll a 6 to bring one out.",
+    "Move a token by the number you roll. Tap the token you want to move.",
+    "Land on an opponent to send them back to their yard. Stars and start squares are safe.",
+    "A 6, a capture or reaching home gives you another roll. Three 6s in a row and your turn ends.",
+    "First to get all four tokens home wins."
+   ],
+   "kind": "room",
+   "engine": "room",
+   "groups": [
+    "*"
+   ],
+   "modes": [
+    "solo",
+    "party",
+    "remote"
+   ],
+   "phase": 4,
+   "config": {
+    "minPlayers": 2,
+    "maxPlayers": 4,
+    "table": true,
+    "hiddenHands": false
+   }
+  },
+  {
+   "id": "chess",
+   "name": "Chess",
+   "tagline": "The classic battle of wits.",
+   "howToPlay": [
+    "White moves first. Tap a piece, then tap where it should go.",
+    "Put the enemy king in check with no way out (checkmate) to win.",
+    "Castling, en passant and promotion all work. Pawns reaching the end become any piece you choose.",
+    "No legal move but not in check is stalemate: a draw. You can also offer a draw or resign."
+   ],
+   "kind": "room",
+   "engine": "room",
+   "groups": [
+    "*"
+   ],
+   "modes": [
+    "solo",
+    "party",
+    "remote"
+   ],
+   "phase": 4,
+   "config": {
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "table": true,
+    "hiddenHands": false
+   }
+  },
+  {
+   "id": "shapes",
+   "name": "Shapes",
+   "tagline": "Match the shape or number. Last card wins.",
+   "howToPlay": [
+    "Everyone gets five cards. Play one that matches the top card's shape or number.",
+    "Can't play? Go to market: pick a card and your turn ends.",
+    "1 Hold on: play again. 2 Pick two. 5 Pick three. 8 Suspension: the next player misses a turn. 14 General market: everyone else picks one.",
+    "20 is wild: play it on anything and call the shape everyone must follow. Answer a pick card with the same number to pass it on.",
+    "First to empty their hand wins. If the market runs out, the lowest hand wins (stars count double)."
+   ],
+   "kind": "room",
+   "engine": "room",
+   "groups": [
+    "*"
+   ],
+   "modes": [
+    "solo",
+    "party",
+    "remote"
+   ],
+   "phase": 4,
+   "config": {
+    "minPlayers": 2,
+    "maxPlayers": 6,
+    "table": true,
+    "hiddenHands": true
+   }
+  },
+  {
+   "id": "joker",
+   "name": "Joker",
+   "tagline": "Crazy-eights race with two wild Jokers.",
+   "howToPlay": [
+    "Everyone gets seven cards from a normal pack with two Jokers.",
+    "Play a card matching the top card's suit or number, or draw one and pass.",
+    "Jokers and Aces are wild: play them on anything and call the next suit.",
+    "2 makes the next player pick two (answer with another 2 to pass it on). 8 skips the next player.",
+    "First to play all their cards wins."
+   ],
+   "kind": "room",
+   "engine": "room",
+   "groups": [
+    "*"
+   ],
+   "modes": [
+    "solo",
+    "party",
+    "remote"
+   ],
+   "phase": 4,
+   "config": {
+    "minPlayers": 2,
+    "maxPlayers": 6,
+    "table": true,
+    "hiddenHands": true
+   }
+  },
+  {
+   "id": "line-of-five",
+   "name": "Line of Five",
+   "tagline": "Play cards, place chips, get five in a row.",
+   "howToPlay": [
+    "Play a card from your hand and put your chip on a matching square. You then draw a new card.",
+    "Two-eyed jacks (♦ ♣) are wild: place a chip anywhere. One-eyed jacks (♥ ♠) remove an opponent's chip.",
+    "Five chips in a row (across, down or diagonal) make a line. The corners count for everyone.",
+    "Two players or two teams need two lines; three players or teams need one.",
+    "If both squares for a card are taken, swap it for a new card (once per turn)."
+   ],
+   "kind": "room",
+   "engine": "room",
+   "groups": [
+    "*"
+   ],
+   "modes": [
+    "solo",
+    "party",
+    "remote"
+   ],
+   "phase": 4,
+   "config": {
+    "minPlayers": 2,
+    "maxPlayers": 6,
+    "table": true,
+    "hiddenHands": true
+   }
   }
  ],
  "decks": [
@@ -8787,6 +8950,752 @@
       "home",
       "after"
      ]
+    }
+   ]
+  },
+  {
+   "id": "funny-answers-classic",
+   "game": "funny-answers",
+   "title": "Classic",
+   "groups": [
+    "friends",
+    "campus",
+    "office"
+   ],
+   "cards": [
+    {
+     "id": "funny-answers-classic-6dba1359",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "The worst thing to hear from your pilot"
+    },
+    {
+     "id": "funny-answers-classic-1010e387",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "A terrible name for a new restaurant"
+    },
+    {
+     "id": "funny-answers-classic-75d16944",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "The real reason the chicken crossed the road"
+    },
+    {
+     "id": "funny-answers-classic-ab1d1245",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "What your phone would say if it could talk"
+    },
+    {
+     "id": "funny-answers-classic-b8de7093",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "A rejected flavour of Indomie"
+    },
+    {
+     "id": "funny-answers-classic-147be7b2",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "The worst gift to bring to a wedding"
+    },
+    {
+     "id": "funny-answers-classic-30d69940",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "Something you should never say at a job interview"
+    },
+    {
+     "id": "funny-answers-classic-efbcfcbc",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "A new rule for Lagos traffic"
+    },
+    {
+     "id": "funny-answers-classic-7c999b00",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "The worst superpower to have"
+    },
+    {
+     "id": "funny-answers-classic-397e7fd7",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "What aliens think humans do all day"
+    },
+    {
+     "id": "funny-answers-classic-99f3f944",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "A bad excuse for being late"
+    },
+    {
+     "id": "funny-answers-classic-1af59292",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "The title of your autobiography"
+    },
+    {
+     "id": "funny-answers-classic-f1723a8d",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "A slogan for a very honest bank"
+    },
+    {
+     "id": "funny-answers-classic-3bcf321e",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "The worst thing to find in your jollof rice"
+    },
+    {
+     "id": "funny-answers-classic-a62229b3",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "What the dog is really thinking"
+    },
+    {
+     "id": "funny-answers-classic-145a4774",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "A terrible name for a boat"
+    },
+    {
+     "id": "funny-answers-classic-fb8a82e7",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "The most useless kitchen gadget"
+    },
+    {
+     "id": "funny-answers-classic-492586b7",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "Something you should never shout in a library"
+    },
+    {
+     "id": "funny-answers-classic-21058e4b",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "A new holiday everyone should celebrate"
+    },
+    {
+     "id": "funny-answers-classic-551a547a",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "The worst thing to say on a first video call"
+    },
+    {
+     "id": "funny-answers-classic-d679f165",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "A ringtone that would get you fired"
+    },
+    {
+     "id": "funny-answers-classic-664b2b57",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "What your shoes would complain about"
+    },
+    {
+     "id": "funny-answers-classic-03a160ee",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "The real reason NEPA took the light"
+    },
+    {
+     "id": "funny-answers-classic-efb8448b",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "A new Olympic sport"
+    },
+    {
+     "id": "funny-answers-classic-2bd0890d",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "What babies are secretly talking about"
+    },
+    {
+     "id": "funny-answers-classic-ef1a58cb",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "The worst thing to whisper at a funeral"
+    },
+    {
+     "id": "funny-answers-classic-1131952a",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "A rejected name for the moon"
+    },
+    {
+     "id": "funny-answers-classic-d646bcf6",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "The worst advice a grandparent could give"
+    },
+    {
+     "id": "funny-answers-classic-c5e86e50",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "A fortune cookie you'd rather not open"
+    },
+    {
+     "id": "funny-answers-classic-d4dbfdf6",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "What your fridge thinks of you"
+    },
+    {
+     "id": "funny-answers-classic-646d1b9f",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "The worst theme for a birthday party"
+    },
+    {
+     "id": "funny-answers-classic-9fe6fe35",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "A new law that would make Mondays better"
+    },
+    {
+     "id": "funny-answers-classic-67c419b3",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "Something you'd never put on a CV"
+    },
+    {
+     "id": "funny-answers-classic-50a263b7",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "The worst thing to hear from your barber"
+    },
+    {
+     "id": "funny-answers-classic-f0159497",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "A movie title that would empty the cinema"
+    },
+    {
+     "id": "funny-answers-classic-f0c03873",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "The secret ingredient in Mama's stew"
+    },
+    {
+     "id": "funny-answers-classic-db0192ea",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "What the mosquito says before it bites"
+    },
+    {
+     "id": "funny-answers-classic-cc2911c4",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "An unhelpful sign to put in an office"
+    },
+    {
+     "id": "funny-answers-classic-3c45f080",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "The worst thing to text your boss by mistake"
+    },
+    {
+     "id": "funny-answers-classic-0088b59d",
+     "tier": "clean",
+     "groups": [
+      "friends",
+      "campus",
+      "office"
+     ],
+     "text": "A product nobody asked for"
+    },
+    {
+     "id": "funny-answers-classic-b726cad4",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "A new name for Monday's team meeting"
+    },
+    {
+     "id": "funny-answers-classic-16701221",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "The worst thing to say in a performance review"
+    },
+    {
+     "id": "funny-answers-classic-a1dfef60",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "A meeting that should have been an email"
+    },
+    {
+     "id": "funny-answers-classic-caab96c7",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "An honest company motto"
+    },
+    {
+     "id": "funny-answers-classic-b6a3e0d5",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "The real job of the person who never leaves the break room"
+    },
+    {
+     "id": "funny-answers-classic-3dec0769",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "What the office printer is planning"
+    },
+    {
+     "id": "funny-answers-classic-56b050cf",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "A rejected team-building activity"
+    },
+    {
+     "id": "funny-answers-classic-de0788f6",
+     "tier": "clean",
+     "groups": [
+      "office"
+     ],
+     "text": "The worst out-of-office reply"
+    },
+    {
+     "id": "funny-answers-classic-b11c2654",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What your ex is doing right now"
+    },
+    {
+     "id": "funny-answers-classic-c70b263a",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "The worst pickup line ever used at a party"
+    },
+    {
+     "id": "funny-answers-classic-f9b88767",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "A red flag on a first date"
+    },
+    {
+     "id": "funny-answers-classic-ee12d42e",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Something you should never do at your in-laws' house"
+    },
+    {
+     "id": "funny-answers-classic-41607c83",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "The real reason you're single"
+    },
+    {
+     "id": "funny-answers-classic-b2162a5e",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "A terrible thing to put in a group chat"
+    },
+    {
+     "id": "funny-answers-classic-160790a6",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What your mum would say if she saw your search history"
+    },
+    {
+     "id": "funny-answers-classic-4262f4f3",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "The worst way to end a relationship"
+    },
+    {
+     "id": "funny-answers-classic-591dca54",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "An app that should never exist"
+    },
+    {
+     "id": "funny-answers-classic-8c47cbf3",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "The worst name for a WhatsApp group"
+    },
+    {
+     "id": "funny-answers-classic-291a15c4",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Something you'd only admit after midnight"
+    },
+    {
+     "id": "funny-answers-classic-530b1264",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "The worst thing to say during a toast"
+    },
+    {
+     "id": "funny-answers-classic-8f5b1aa6",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "A terrible thing to hear on your wedding night"
+    },
+    {
+     "id": "funny-answers-classic-52e11eba",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What really happens at a sleepover"
+    },
+    {
+     "id": "funny-answers-classic-5371d1df",
+     "tier": "regular",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "The worst lie you could tell your partner"
+    },
+    {
+     "id": "funny-answers-classic-2cec524e",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "The worst thing to whisper in bed"
+    },
+    {
+     "id": "funny-answers-classic-f862081a",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "A terrible name for a dating app"
+    },
+    {
+     "id": "funny-answers-classic-05e09618",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Something you should never moan"
+    },
+    {
+     "id": "funny-answers-classic-65a3d8f5",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "The worst thing to find in your partner's phone"
+    },
+    {
+     "id": "funny-answers-classic-8cf8baf5",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "A safe word that would ruin the mood"
+    },
+    {
+     "id": "funny-answers-classic-d7b120a0",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What really happened at the after-party"
+    },
+    {
+     "id": "funny-answers-classic-dfd089bf",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "The worst text to receive at 2am"
+    },
+    {
+     "id": "funny-answers-classic-e54dc150",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "A terrible thing to say on a one-night stand"
+    },
+    {
+     "id": "funny-answers-classic-c559979a",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "The least sexy thing to wear to bed"
+    },
+    {
+     "id": "funny-answers-classic-8b552a4e",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "Your most embarrassing bedroom confession"
+    },
+    {
+     "id": "funny-answers-classic-01b9ffd5",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "The worst thing to shout during a kiss"
+    },
+    {
+     "id": "funny-answers-classic-02178277",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "A terrible pet name for your partner"
+    },
+    {
+     "id": "funny-answers-classic-2588f29a",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "The worst flirting technique"
+    },
+    {
+     "id": "funny-answers-classic-152c22ce",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "What the neighbours heard last night"
+    },
+    {
+     "id": "funny-answers-classic-1a309ffd",
+     "tier": "afterDark",
+     "groups": [
+      "friends",
+      "campus"
+     ],
+     "text": "A rejected scent for a romantic candle"
     }
    ]
   },
