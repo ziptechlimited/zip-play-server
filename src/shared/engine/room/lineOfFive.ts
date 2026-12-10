@@ -196,6 +196,7 @@ function drawOne(s: LineOfFiveState, who: string, hand: string[]): Pick<LineOfFi
 export const lineOfFive: RoomGameDef<LineOfFiveState, LineOfFiveAction> = {
   id: 'line-of-five',
   minPlayers: 2,
+  participants: (s) => s.players,
   maxPlayers: 6,
 
   init(ctx: RoomCtx) {

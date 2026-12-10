@@ -203,14 +203,16 @@ export async function createApp(config: Config, stores: Partial<Stores> = {}, no
   });
 
   const httpServer = createServer(app);
-  const io = new Server(httpServer, { cors: { origin: config.corsOrigins }, maxHttpBufferSize: 64_000 });
+  // Short heartbeat: a phone that drops off the network is noticed in ~18s (default ~45s),
+  // so its seat frees up quickly for the same player coming back.
+  const io = new Server(httpServer, { cors: { origin: config.corsOrigins }, maxHttpBufferSize: 64_000, pingInterval: 10_000, pingTimeout: 8_000 });
   const { broadcast, stopBots } = wireSockets(io, rooms, store, { auth, stats }, config.botDelayMs);
 
   const sweeper = setInterval(() => {
     const { changed, removed } = rooms.sweep();
     changed.forEach(broadcast);
     removed.forEach((r) => store.remove(r.code));
-  }, 15_000);
+  }, 5_000);
   // Old guest photos: shortly after boot, then daily.
   const photoSweep = () =>
     photos

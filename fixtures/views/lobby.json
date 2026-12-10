@@ -1,31 +1,33 @@
 {
- "code": "QCXS",
+ "code": "XLGM",
  "me": {
-  "id": "d23684c6",
+  "id": "72b1f277",
   "name": "Chi",
   "avatar": "a:dragon",
-  "isHost": false
+  "isHost": false,
+  "inRound": true,
+  "muted": false
  },
  "seats": null,
  "group": "friends",
  "tier": "regular",
  "players": [
   {
-   "id": "ee1ffb39",
+   "id": "c35f0309",
    "name": "Ada",
-   "avatar": "a:koala",
+   "avatar": "a:panda",
    "connected": true,
    "isHost": true
   },
   {
-   "id": "bc55d85e",
+   "id": "c0a2112c",
    "name": "Bayo",
-   "avatar": "a:penguin",
+   "avatar": "a:koala",
    "connected": true,
    "isHost": false
   },
   {
-   "id": "d23684c6",
+   "id": "72b1f277",
    "name": "Chi",
    "avatar": "a:dragon",
    "connected": true,
@@ -39,5 +41,9 @@
  "version": 6,
  "isPublic": false,
  "playId": null,
- "serverNow": 1796753285202
+ "serverNow": 1796942458443,
+ "callLink": null,
+ "chatOn": true,
+ "lateJoin": "auto",
+ "muteOut": null
 }

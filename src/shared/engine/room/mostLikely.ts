@@ -55,6 +55,9 @@ const settle = (s: MostLikelyState) =>
 export const mostLikely: RoomGameDef<MostLikelyState, MostLikelyAction> = {
   id: 'most-likely-to',
   minPlayers: 3,
+  participants: (s) => s.players,
+  waitingOn: (s) => (s.phase === 'vote' ? s.players.filter((p) => !(p in s.votes)) : []),
+  unstick: (s) => (s.phase === 'vote' ? { type: 'closeVote' } : null),
 
   init(ctx: RoomCtx) {
     const prompts = ctx.cards.map((c) => c.text);

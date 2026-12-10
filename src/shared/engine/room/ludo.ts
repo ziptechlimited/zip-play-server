@@ -122,6 +122,7 @@ function applyMove(s: LudoState, token: number): LudoState {
 export const ludo: RoomGameDef<LudoState, LudoAction> = {
   id: 'ludo',
   minPlayers: 2,
+  participants: (s) => s.players,
   maxPlayers: 4,
 
   init(ctx: RoomCtx): LudoState {

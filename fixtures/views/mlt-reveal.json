@@ -1,33 +1,35 @@
 {
- "code": "WFFT",
+ "code": "WMDC",
  "me": {
-  "id": "88fd8060",
+  "id": "3dc04125",
   "name": "Ada",
-  "avatar": "a:owl",
-  "isHost": true
+  "avatar": "a:dog",
+  "isHost": true,
+  "inRound": true,
+  "muted": false
  },
  "seats": null,
  "group": "church",
  "tier": "clean",
  "players": [
   {
-   "id": "88fd8060",
+   "id": "3dc04125",
    "name": "Ada",
-   "avatar": "a:owl",
+   "avatar": "a:dog",
    "connected": true,
    "isHost": true
   },
   {
-   "id": "995be8c9",
+   "id": "2a06b353",
    "name": "Bayo",
-   "avatar": "a:unicorn",
+   "avatar": "a:owl",
    "connected": true,
    "isHost": false
   },
   {
-   "id": "862df6f0",
+   "id": "10ac4196",
    "name": "Chi",
-   "avatar": "a:frog",
+   "avatar": "a:monkey",
    "connected": true,
    "isHost": false
   }
@@ -39,32 +41,36 @@
   "round": 1,
   "rounds": 3,
   "players": [
-   "88fd8060",
-   "995be8c9",
-   "862df6f0"
+   "3dc04125",
+   "2a06b353",
+   "10ac4196"
   ],
-  "prompt": "Who is most likely to become a millionaire?",
-  "myVote": "995be8c9",
+  "prompt": "Who is most likely to know all the gossip first?",
+  "myVote": "2a06b353",
   "voted": [
-   "88fd8060",
-   "995be8c9",
-   "862df6f0"
+   "3dc04125",
+   "2a06b353",
+   "10ac4196"
   ],
   "tally": [
    {
-    "id": "995be8c9",
+    "id": "2a06b353",
     "count": 3
    }
   ],
   "titles": {
-   "88fd8060": 0,
-   "995be8c9": 1,
-   "862df6f0": 0
+   "3dc04125": 0,
+   "2a06b353": 1,
+   "10ac4196": 0
   }
  },
  "mirror": null,
  "version": 10,
  "isPublic": false,
- "playId": "dc24f19c-d35e-43a1-9f62-3c78d4d2a788",
- "serverNow": 1796753285202
+ "playId": "949ac4ca-b434-4427-8d0f-90cc0b8d605c",
+ "serverNow": 1796942458443,
+ "callLink": null,
+ "chatOn": true,
+ "lateJoin": "auto",
+ "muteOut": null
 }

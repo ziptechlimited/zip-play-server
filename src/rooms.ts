@@ -2,8 +2,8 @@
 // these methods and broadcasts `viewFor` to every connected player afterwards.
 import { randomBytes, randomInt, randomUUID } from 'node:crypto';
 import {
-  GROUP_POLICY, REPORT_REASONS, TABLE_GAMES, avatarPreset, defaultAvatar, ROOM_CODE_ALPHABET, ROOM_CODE_LENGTH, ROOM_GAMES, effectiveTier, maskStrings, maskText, normalizeCode,
-  type GroupType, type MirrorView, type PublicRoomInfo, type RoomError, type RoomMode, type RoomView, type Session, type Tier,
+  AWAY_MS, CHAT_HISTORY, CHAT_MAX_LENGTH, GROUP_POLICY, REACTIONS, REPORT_REASONS, parseCallLink, TABLE_GAMES, avatarPreset, defaultAvatar, ROOM_CODE_ALPHABET, ROOM_CODE_LENGTH, ROOM_GAMES, effectiveTier, maskStrings, maskText, normalizeCode,
+  type ChatMessage, type GroupType, type LateJoin, type MirrorView, type PublicRoomInfo, type RoomError, type RoomMode, type RoomView, type Session, type Tier,
 } from './shared/engine';
 import type { Config } from './config';
 import { cardsFor, roomGameAllowed } from './content';
@@ -22,6 +22,16 @@ export interface Player {
   bot?: boolean;
   /** A seat played on another player's device (pass and play): that player's id. */
   owner?: string | null;
+  /** Signed-in account: gets this seat back on any device. */
+  userId?: string | null;
+  /** Joined mid-game; not dealt in until the host lets them (lateJoin 'host'). */
+  watching?: boolean;
+  /** When they lost their connection (null while connected). */
+  awaySince?: number | null;
+  /** Whether views currently show them as away (so the sweep knows when to tell everyone). */
+  awayShown?: boolean;
+  /** The host asked a computer to play their turns while they're offline. */
+  standIn?: boolean;
 }
 
 /** Real people with their own connection (not computer or pass-and-play seats). */
@@ -55,6 +65,16 @@ export interface Room {
   reports: Record<string, string[]>;
   /** Pass and play: the seat each device last showed (device owner → seat id). */
   focus?: Record<string, string>;
+  /** Recent chat, oldest first (at most CHAT_HISTORY). */
+  chat: ChatMessage[];
+  /** Call link the host shared (private rooms only). */
+  callLink: string | null;
+  chatOn: boolean;
+  lateJoin: LateJoin;
+  /** Host muted players who are out of the game (dead in Mafia) until it ends. */
+  muteOut: boolean;
+  /** Signed-in accounts the host removed. */
+  kickedUsers: string[];
 }
 
 /** A game started online; recorded by the stats store. */
@@ -97,7 +117,9 @@ export class RoomManager {
 
   // ── Seats ────────────────────────────────────────────────────────────────
 
-  create(input: { name: unknown; avatar?: unknown; group: unknown; tier: unknown; gameId?: unknown; isPublic?: boolean; hostUserId?: string | null }): Result<{ room: Room; player: Player }> {
+  create(input: {
+    name: unknown; avatar?: unknown; group: unknown; tier: unknown; gameId?: unknown; isPublic?: boolean; hostUserId?: string | null; userId?: string | null;
+  }): Result<{ room: Room; player: Player }> {
     const name = cleanName(input.name);
     if (!name) return fail('bad_name');
     if (typeof input.group !== 'string' || !(input.group in GROUP_POLICY)) return fail('bad_request');
@@ -107,39 +129,65 @@ export class RoomManager {
     const tier = effectiveTier({ group, tier: requested, isPublic });
     const player = this.newPlayer(isPublic || tier === 'clean' ? maskText(name) : name);
     player.avatar = this.avatarFor(input.avatar, player, isPublic);
+    player.userId = input.userId ?? input.hostUserId ?? null;
     const t = this.now();
     const room: Room = {
       code: this.newCode(), group, tier, hostId: player.id, players: [player], mode: 'lobby',
       gameId: typeof input.gameId === 'string' && roomGameAllowed(input.gameId, { group, tier, isPublic }) ? input.gameId : null,
       game: null, mirror: null, kickedTokens: [], createdAt: t, activeAt: t, hostAwaySince: null, version: 1,
-      isPublic, hostUserId: input.hostUserId ?? null, playId: null, reports: {},
+      isPublic, hostUserId: input.hostUserId ?? null, playId: null, reports: {}, chat: [], callLink: null, chatOn: true,
+      lateJoin: 'auto', muteOut: false, kickedUsers: [],
     };
     this.rooms.set(room.code, room);
     return { ok: true, room, player };
   }
 
-  join(codeInput: unknown, nameInput: unknown, avatarInput?: unknown): Result<{ room: Room; player: Player }> {
+  /**
+   * Join by code. Comes back to an existing seat when it can: the signed-in
+   * account's seat, this device's previous seat (`prevToken`), or (private
+   * rooms) a disconnected seat with the same name.
+   */
+  join(codeInput: unknown, nameInput: unknown, avatarInput?: unknown, opts: { prevToken?: unknown; userId?: string | null } = {}): Result<{ room: Room; player: Player }> {
     const room = this.get(codeInput);
     if (!room) return fail('not_found');
+    const userId = opts.userId ?? null;
+    const prevToken = typeof opts.prevToken === 'string' && opts.prevToken ? opts.prevToken : null;
+    if ((userId && room.kickedUsers.includes(userId)) || (prevToken && room.kickedTokens.includes(prevToken))) return fail('kicked');
+    const back =
+      (userId ? room.players.find((p) => isPerson(p) && p.userId === userId) : undefined) ??
+      (prevToken ? room.players.find((p) => isPerson(p) && p.token === prevToken) : undefined);
+    if (back) return { ok: true, room, player: this.reclaim(room, back, avatarInput, userId) };
+
     const cleaned = cleanName(nameInput);
     if (!cleaned) return fail('bad_name');
     // Nicknames are shown to everyone, so they're masked like game text.
     const name = room.isPublic || room.tier === 'clean' ? maskText(cleaned) : cleaned;
     const same = room.players.find((p) => p.name.toLowerCase() === name.toLowerCase());
-    if (same?.connected) return fail('name_taken');
     if (same) {
-      // Someone rejoining from a new device: give them their old seat back.
-      same.token = randomBytes(18).toString('base64url');
-      if (avatarInput !== undefined) same.avatar = this.avatarFor(avatarInput, same, room.isPublic);
-      return { ok: true, room, player: same };
+      // Strangers can't take a seat by typing its name: not in public rooms, and not a signed-in player's seat.
+      if (!isPerson(same) || room.isPublic || (same.userId && same.userId !== userId)) return fail('name_taken');
+      // Probably the same person whose old connection hasn't timed out yet.
+      if (same.connected) return fail('seat_busy');
+      return { ok: true, room, player: this.reclaim(room, same, avatarInput, userId) };
     }
     if (room.players.length >= this.maxPlayers(room)) return fail('room_full');
     const player = this.newPlayer(name);
     player.avatar = this.avatarFor(avatarInput, player, room.isPublic);
+    player.userId = userId;
+    // Mid-game: watch until the next round, or until the host lets them in.
+    if (room.mode === 'game' && room.lateJoin === 'host') player.watching = true;
     room.players.push(player);
     this.syncGame(room);
     this.touch(room);
     return { ok: true, room, player };
+  }
+
+  /** Hand an existing seat to whoever proved it's theirs; the old token stops working. */
+  private reclaim(room: Room, player: Player, avatarInput: unknown, userId: string | null): Player {
+    player.token = randomBytes(18).toString('base64url');
+    if (avatarInput !== undefined) player.avatar = this.avatarFor(avatarInput, player, room.isPublic);
+    if (userId && !player.userId) player.userId = userId;
+    return player;
   }
 
   resume(codeInput: unknown, token: unknown): Result<{ room: Room; player: Player }> {
@@ -156,6 +204,10 @@ export class RoomManager {
     const previous = player.socketId && player.socketId !== socketId ? player.socketId : null;
     player.socketId = socketId;
     player.connected = true;
+    player.awaySince = null;
+    player.awayShown = false;
+    // Back in control: the computer stops playing for them.
+    player.standIn = false;
     if (player.id === room.hostId) room.hostAwaySince = null;
     room.activeAt = this.now();
     this.touch(room);
@@ -167,6 +219,7 @@ export class RoomManager {
     if (!player) return false;
     player.socketId = null;
     player.connected = false;
+    player.awaySince = this.now();
     if (player.id === room.hostId) room.hostAwaySince = this.now();
     room.activeAt = this.now();
     this.touch(room);
@@ -182,6 +235,7 @@ export class RoomManager {
     const player = room.players.find((p) => p.id === target);
     if (!player || player.id === by) return fail('bad_request');
     room.kickedTokens.push(player.token);
+    if (player.userId) room.kickedUsers.push(player.userId);
     this.remove(room, player.id);
     return { ok: true, player };
   }
@@ -266,7 +320,7 @@ export class RoomManager {
     if (room.mode !== 'game' || !room.game) return false;
     const def = ROOM_GAMES[room.game.id];
     if (!def.bot) return false;
-    const bots = room.players.filter((p) => p.bot);
+    const bots = room.players.filter((p) => this.computerPlays(p));
     const actors = def.actors?.(room.game.state) ?? bots.map((b) => b.id);
     for (const id of actors) {
       if (!bots.some((b) => b.id === id)) continue;
@@ -279,7 +333,12 @@ export class RoomManager {
   }
 
   hasBots(room: Room): boolean {
-    return room.players.some((p) => p.bot);
+    return room.players.some((p) => this.computerPlays(p));
+  }
+
+  /** Computer players, and offline players the host handed to the computer. */
+  private computerPlays(p: Player): boolean {
+    return !!p.bot || (!!p.standIn && !p.connected);
   }
 
   // ── Games ────────────────────────────────────────────────────────────────
@@ -301,6 +360,8 @@ export class RoomManager {
     if (room.players.length < def.minPlayers) return fail('not_enough_players');
     const opts = options && typeof options === 'object' ? (options as Record<string, unknown>) : {};
     const t = this.now();
+    for (const p of room.players) p.watching = false;
+    room.muteOut = false;
     const state = def.init({
       players: room.players.map(({ id, name }) => ({ id, name })),
       cards: cardsFor(gameId, this.session(room)),
@@ -339,6 +400,8 @@ export class RoomManager {
 
   end(room: Room, by: string): Result {
     if (by !== room.hostId) return fail('not_host');
+    for (const p of room.players) p.watching = false;
+    room.muteOut = false;
     room.mode = 'lobby';
     room.game = null;
     room.mirror = null;
@@ -361,9 +424,142 @@ export class RoomManager {
     const autoKick = room.isPublic && player.id !== room.hostId && reporters.size >= needed;
     if (autoKick) {
       room.kickedTokens.push(player.token);
+      if (player.userId) room.kickedUsers.push(player.userId);
       this.remove(room, player.id);
     }
     return { ok: true, target: player, autoKick };
+  }
+
+  // ── Late joiners and offline players ─────────────────────────────────────
+
+  setLateJoin(room: Room, by: string, mode: unknown): Result {
+    if (by !== room.hostId) return fail('not_host');
+    if (mode !== 'auto' && mode !== 'host') return fail('bad_request');
+    room.lateJoin = mode;
+    // Back to automatic: whoever was waiting comes in.
+    if (mode === 'auto' && room.players.some((p) => p.watching)) {
+      for (const p of room.players) p.watching = false;
+      this.syncGame(room);
+    }
+    this.touch(room);
+    return { ok: true };
+  }
+
+  /** Host lets a watching late joiner play (from the game's next round or rematch). */
+  admit(room: Room, by: string, target: unknown): Result {
+    if (by !== room.hostId) return fail('not_host');
+    const player = room.players.find((p) => p.id === target);
+    if (!player?.watching) return fail('bad_request');
+    player.watching = false;
+    this.syncGame(room);
+    this.touch(room);
+    return { ok: true };
+  }
+
+  /** Host: a computer plays this offline player's turns (table games) until they come back. */
+  standIn(room: Room, by: string, target: unknown, on: unknown): Result {
+    if (by !== room.hostId) return fail('not_host');
+    const player = room.players.find((p) => p.id === target);
+    if (!player || player.id === by || !isPerson(player) || typeof on !== 'boolean') return fail('bad_request');
+    if (on && (player.connected || room.mode !== 'game' || !room.game || !ROOM_GAMES[room.game.id].bot)) return fail('bad_request');
+    player.standIn = on;
+    this.touch(room);
+    return { ok: true };
+  }
+
+  /** Offline long enough to stop waiting for (a pass-and-play seat is away when its phone is). */
+  private isAway(room: Room, p: Player, t: number): boolean {
+    if (p.bot) return false;
+    const holder = p.owner ? room.players.find((o) => o.id === p.owner) : p;
+    return !!holder && !holder.connected && holder.awaySince != null && t - holder.awaySince >= AWAY_MS;
+  }
+
+  /**
+   * If the game is only waiting on players who are away, take the host's
+   * "move on" action for them (close the vote, skip their clue…).
+   */
+  private unstick(room: Room, t: number): boolean {
+    if (room.mode !== 'game' || !room.game) return false;
+    const def = ROOM_GAMES[room.game.id];
+    if (!def.waitingOn || !def.unstick) return false;
+    const waiting = def.waitingOn(room.game.state);
+    if (waiting.length === 0) return false;
+    if (!waiting.every((id) => { const p = room.players.find((x) => x.id === id); return !p || this.isAway(room, p, t); })) return false;
+    const move = def.unstick(room.game.state);
+    if (!move) return false;
+    const res = this.action(room, room.hostId, move);
+    return res.ok && res.changed;
+  }
+
+  // ── Chat, reactions and calls ───────────────────────────────────────────
+
+  /** Add a chat message. Masked like game text in clean rooms. Doesn't change the room view. */
+  chat(room: Room, by: string, text: unknown): Result<{ message: ChatMessage }> {
+    if (!room.chatOn) return fail('bad_request');
+    const player = room.players.find((p) => p.id === by);
+    if (!player || typeof text !== 'string') return fail('bad_request');
+    if (this.isMuted(room, by)) return fail('muted');
+    let clean = text.replace(/\s+/g, ' ').trim();
+    if (!clean) return fail('bad_request');
+    if (clean.length > CHAT_MAX_LENGTH) clean = clean.slice(0, CHAT_MAX_LENGTH);
+    if (this.session(room).isPublic || room.tier === 'clean') clean = maskText(clean);
+    const message: ChatMessage = { id: randomUUID().slice(0, 8), from: player.id, name: player.name, avatar: player.avatar, text: clean, at: this.now() };
+    room.chat.push(message);
+    if (room.chat.length > CHAT_HISTORY) room.chat.splice(0, room.chat.length - CHAT_HISTORY);
+    room.activeAt = this.now();
+    return { ok: true, message };
+  }
+
+  react(room: Room, emoji: unknown): Result<{ emoji: string }> {
+    if (!(REACTIONS as readonly unknown[]).includes(emoji)) return fail('bad_request');
+    return { ok: true, emoji: emoji as string };
+  }
+
+  /** Host shares (or removes) a voice call link. Public rooms can't: joining a call can show your phone number. */
+  setCall(room: Room, by: string, link: unknown): Result {
+    if (by !== room.hostId) return fail('not_host');
+    if (link === null || link === '') {
+      room.callLink = null;
+    } else {
+      const parsed = parseCallLink(link);
+      if (!parsed || room.isPublic) return fail('bad_request');
+      room.callLink = parsed;
+    }
+    this.touch(room);
+    return { ok: true };
+  }
+
+  setChat(room: Room, by: string, on: unknown): Result {
+    if (by !== room.hostId) return fail('not_host');
+    if (typeof on !== 'boolean') return fail('bad_request');
+    room.chatOn = on;
+    this.touch(room);
+    return { ok: true };
+  }
+
+  /** Host: mute chat from players who are out of the game (dead in Mafia) until it ends. */
+  setMuteOut(room: Room, by: string, on: unknown): Result {
+    if (by !== room.hostId) return fail('not_host');
+    if (typeof on !== 'boolean' || !this.outOf(room)) return fail('bad_request');
+    room.muteOut = on;
+    this.touch(room);
+    return { ok: true };
+  }
+
+  /** Who is out of the running game, or null when the game has no such idea. */
+  private outOf(room: Room): string[] | null {
+    if (room.mode !== 'game' || !room.game) return null;
+    const def = ROOM_GAMES[room.game.id];
+    return def.out ? def.out(room.game.state) : null;
+  }
+
+  private isMuted(room: Room, playerId: string): boolean {
+    return room.muteOut && !!this.outOf(room)?.includes(playerId);
+  }
+
+  /** A player's last few chat messages, kept with a report so it can be reviewed. */
+  recentChat(room: Room, playerId: string, count = 5): string[] {
+    return room.chat.filter((m) => m.from === playerId).slice(-count).map((m) => m.text);
   }
 
   /** Open public rooms for the lobby, busiest first. */
@@ -402,15 +598,23 @@ export class RoomManager {
     const owned = this.ownedSeats(room, playerId);
     const seatId = this.actingSeat(room, playerId);
     const me = room.players.find((p) => p.id === seatId)!;
+    const t = this.now();
+    let inRound = !me.watching;
+    if (inRound && room.mode === 'game' && room.game) {
+      const def = ROOM_GAMES[room.game.id];
+      if (def.participants) inRound = def.participants(room.game.state).includes(seatId);
+    }
     return {
       code: room.code,
-      me: { id: me.id, name: me.name, avatar: me.avatar, isHost: playerId === room.hostId },
+      me: { id: me.id, name: me.name, avatar: me.avatar, isHost: playerId === room.hostId, inRound, muted: this.isMuted(room, playerId) },
       seats: owned.length > 1 ? { controller: playerId, owned, acting: seatId } : null,
       group: room.group,
       tier: room.tier,
       players: room.players.map((p) => ({
         id: p.id, name: p.name, avatar: p.avatar, connected: p.connected, isHost: p.id === room.hostId,
         ...(p.bot ? { bot: true } : {}), ...(p.owner ? { owner: p.owner } : {}),
+        ...(p.watching ? { watching: true } : {}), ...(isPerson(p) && this.isAway(room, p, t) ? { away: true } : {}),
+        ...(p.standIn ? { standIn: true } : {}),
       })),
       mode: room.mode,
       gameId: room.gameId,
@@ -420,6 +624,10 @@ export class RoomManager {
       isPublic: room.isPublic,
       playId: room.playId,
       serverNow: this.now(),
+      callLink: room.callLink,
+      chatOn: room.chatOn,
+      lateJoin: room.lateJoin,
+      muteOut: this.outOf(room) ? room.muteOut : null,
     };
   }
 
@@ -435,6 +643,21 @@ export class RoomManager {
         removed.push(room);
         continue;
       }
+      // Tell everyone when someone has been gone long enough to count as away,
+      // and stop the game waiting on them.
+      let dirty = false;
+      for (const p of room.players) {
+        const away = isPerson(p) && this.isAway(room, p, t);
+        if (!!p.awayShown !== away) {
+          p.awayShown = away;
+          dirty = true;
+        }
+      }
+      if (this.unstick(room, t)) dirty = true;
+      if (dirty) {
+        this.touch(room);
+        changed.push(room);
+      }
       if (room.hostAwaySince !== null && t - room.hostAwaySince > this.config.hostGraceMs) {
         const next = room.players.find((p) => p.connected && isPerson(p) && p.id !== room.hostId);
         if (next) {
@@ -446,7 +669,7 @@ export class RoomManager {
             room.mirror = null;
           }
           this.touch(room);
-          changed.push(room);
+          if (!changed.includes(room)) changed.push(room);
         }
       }
     }
@@ -463,10 +686,19 @@ export class RoomManager {
     room.hostUserId ??= null;
     room.playId ??= null;
     room.reports ??= {};
+    room.chat ??= [];
+    room.callLink ??= null;
+    room.chatOn ??= true;
+    room.lateJoin ??= 'auto';
+    room.muteOut ??= false;
+    room.kickedUsers ??= [];
     for (const p of room.players) {
       p.avatar ??= defaultAvatar(p.id);
       p.connected = !isPerson(p);
       p.socketId = null;
+      // The restart was the server's fault: count their time away from now.
+      if (isPerson(p)) p.awaySince = this.now();
+      p.awayShown = false;
     }
     room.hostAwaySince ??= this.now();
     this.rooms.set(room.code, room);
@@ -498,10 +730,12 @@ export class RoomManager {
     this.touch(room);
   }
 
+  /** Seats in the game's roster: everyone except late joiners still waiting to be let in. */
   private syncGame(room: Room) {
     if (!room.game) return;
     const def = ROOM_GAMES[room.game.id];
-    room.game = { id: room.game.id, state: def.syncPlayers(room.game.state, room.players.map(({ id, name }) => ({ id, name }))) };
+    const roster = room.players.filter((p) => !p.watching).map(({ id, name }) => ({ id, name }));
+    room.game = { id: room.game.id, state: def.syncPlayers(room.game.state, roster) };
   }
 
   private touch(room: Room) {

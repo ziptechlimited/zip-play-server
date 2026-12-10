@@ -65,6 +65,13 @@ function settle(s: TwoTruthsState): TwoTruthsState {
 export const twoTruths: RoomGameDef<TwoTruthsState, TwoTruthsAction> = {
   id: 'two-truths',
   minPlayers: 3,
+  participants: (s) => s.players,
+  waitingOn(s) {
+    if (s.phase === 'write') return s.players.filter((p) => !(p in s.entries));
+    if (s.phase === 'guess') return guessers(s).filter((p) => !(p in s.guesses));
+    return [];
+  },
+  unstick: (s) => (s.phase === 'write' ? { type: 'startGuessing' } : s.phase === 'guess' ? { type: 'closeGuess' } : null),
 
   init(ctx: RoomCtx) {
     const players = ids(ctx.players);

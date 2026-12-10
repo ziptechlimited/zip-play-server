@@ -74,14 +74,15 @@ describe('rooms', () => {
     expect(res).toMatchObject({ exists: true, players: 3 });
   });
 
-  it('rejects bad codes, bad names and duplicate names', async () => {
+  it('rejects bad codes, bad names and names of connected seats', async () => {
     const { code } = await roomWith(['Ada']);
     const c = await client();
     expect(await c.emit('room:join', { code: 'ZZZZ', name: 'X' })).toEqual({ ok: false, error: 'not_found' });
     expect(await c.emit('room:join', { code, name: '' })).toEqual({ ok: false, error: 'bad_name' });
     expect(await c.emit('room:join', { code, name: 'x'.repeat(30) })).toEqual({ ok: false, error: 'bad_name' });
     expect(await c.emit('room:join', { code, name: 'shithead' })).toEqual({ ok: false, error: 'bad_name' });
-    expect(await c.emit('room:join', { code, name: 'ada' })).toEqual({ ok: false, error: 'name_taken' });
+    // Same name as a seat that's still connected: probably them, reconnecting.
+    expect(await c.emit('room:join', { code, name: 'ada' })).toEqual({ ok: false, error: 'seat_busy' });
   });
 
   it('tells outdated apps to update', async () => {

@@ -1,33 +1,35 @@
 {
- "code": "GXZL",
+ "code": "WTBL",
  "me": {
-  "id": "d4d64ab8",
+  "id": "689af28a",
   "name": "Ada",
-  "avatar": "a:panda",
-  "isHost": true
+  "avatar": "a:bear",
+  "isHost": true,
+  "inRound": true,
+  "muted": false
  },
  "seats": null,
  "group": "friends",
  "tier": "regular",
  "players": [
   {
-   "id": "d4d64ab8",
+   "id": "689af28a",
    "name": "Ada",
-   "avatar": "a:panda",
+   "avatar": "a:bear",
    "connected": true,
    "isHost": true
   },
   {
-   "id": "07f3d846",
+   "id": "e8044689",
    "name": "Bayo",
-   "avatar": "a:unicorn",
+   "avatar": "a:butterfly",
    "connected": true,
    "isHost": false
   },
   {
-   "id": "d4c9a827",
+   "id": "3933fe70",
    "name": "Chi",
-   "avatar": "a:frog",
+   "avatar": "a:chick",
    "connected": true,
    "isHost": false
   }
@@ -37,14 +39,14 @@
  "game": {
   "phase": "guess",
   "players": [
-   "d4d64ab8",
-   "07f3d846",
-   "d4c9a827"
+   "689af28a",
+   "e8044689",
+   "3933fe70"
   ],
   "submitted": [
-   "d4d64ab8",
-   "07f3d846",
-   "d4c9a827"
+   "689af28a",
+   "e8044689",
+   "3933fe70"
   ],
   "mine": {
    "statements": [
@@ -54,7 +56,7 @@
    ],
    "lie": 1
   },
-  "spotlight": "07f3d846",
+  "spotlight": "3933fe70",
   "spot": 0,
   "total": 3,
   "statements": [
@@ -67,14 +69,18 @@
   "guessed": [],
   "guesses": null,
   "scores": {
-   "d4d64ab8": 0,
-   "07f3d846": 0,
-   "d4c9a827": 0
+   "689af28a": 0,
+   "e8044689": 0,
+   "3933fe70": 0
   }
  },
  "mirror": null,
  "version": 10,
  "isPublic": false,
- "playId": "de985a51-a726-493d-bef3-746ad57f055d",
- "serverNow": 1796753285202
+ "playId": "ed3714ea-c541-42dc-a7fd-f5e6629c6fb3",
+ "serverNow": 1796942458443,
+ "callLink": null,
+ "chatOn": true,
+ "lateJoin": "auto",
+ "muteOut": null
 }

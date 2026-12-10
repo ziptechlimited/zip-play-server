@@ -47,6 +47,20 @@ export interface RoomGameDef<S = any, A extends { type: string } = any> {
    * Must be deterministic (same state → same move) so the phone's port agrees.
    */
   bot?(s: S, playerId: string): A | null;
+  /** Who is playing the current round or match (others watch until the next one). Defaults to everyone. */
+  participants?(s: S): string[];
+  /** Players the game is waiting on right now (votes, answers, a clue turn). */
+  waitingOn?(s: S): string[];
+  /**
+   * The host action that moves the game on without them (close the vote, skip the turn…).
+   * The room applies it when everyone it's waiting on has been offline for a while.
+   */
+  unstick?(s: S): { type: string } | null;
+  /**
+   * Players out of the game who can still see its secrets (dead in Mafia), so the host
+   * can mute their chat until it ends. Empty once the game is over.
+   */
+  out?(s: S): string[];
 }
 
 export const ids = (players: RoomPlayer[]) => players.map((p) => p.id);

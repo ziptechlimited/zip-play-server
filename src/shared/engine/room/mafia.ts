@@ -114,6 +114,14 @@ function settle(s: MafiaState): MafiaState {
 export const mafia: RoomGameDef<MafiaState, MafiaAction> = {
   id: 'mafia',
   minPlayers: 5,
+  participants: (s) => s.players,
+  waitingOn(s) {
+    if (s.phase === 'roles') return s.alive.filter((p) => !s.ready.includes(p));
+    if (s.phase === 'night') return nightWaiting(s);
+    if (s.phase === 'day') return s.alive.filter((p) => !(p in s.votes));
+    return [];
+  },
+  unstick: (s) => (s.phase === 'roles' ? { type: 'next' } : s.phase === 'night' ? { type: 'endNight' } : s.phase === 'day' ? { type: 'closeVote' } : null),
 
   init(ctx: RoomCtx) {
     const players = ids(ctx.players);
@@ -191,10 +199,14 @@ export const mafia: RoomGameDef<MafiaState, MafiaAction> = {
     return [];
   },
 
+  // The dead see every role, so the host can stop them telling the living.
+  out: (s) => (s.phase === 'over' ? [] : s.players.filter((p) => !s.alive.includes(p))),
+
   view(s, me): MafiaView {
     const role = s.roles[me] ?? null;
     const alive = s.alive.includes(me);
-    const everything = s.phase === 'over' || (!alive && s.players.includes(me)) || !s.players.includes(me);
+    // Late joiners watching from outside the game see only what's public until it's over.
+    const everything = s.phase === 'over' || (!alive && s.players.includes(me));
     const mafiaTeam = role === 'mafia' || everything ? s.players.filter((p) => s.roles[p] === 'mafia') : [];
     const revealed: Record<string, MafiaRole> = {};
     // Roles everyone may see: the dead's (once out), plus your own; the dead and the finished game see all.

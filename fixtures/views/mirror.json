@@ -1,26 +1,28 @@
 {
- "code": "HNLS",
+ "code": "BJNW",
  "me": {
-  "id": "e8cc9972",
+  "id": "5eb5e522",
   "name": "Bayo",
-  "avatar": "a:lion",
-  "isHost": false
+  "avatar": "a:monkey",
+  "isHost": false,
+  "inRound": true,
+  "muted": false
  },
  "seats": null,
  "group": "friends",
  "tier": "regular",
  "players": [
   {
-   "id": "aa46e6bb",
+   "id": "8271f4c7",
    "name": "Ada",
-   "avatar": "a:cool",
+   "avatar": "a:dragon",
    "connected": true,
    "isHost": true
   },
   {
-   "id": "e8cc9972",
+   "id": "5eb5e522",
    "name": "Bayo",
-   "avatar": "a:lion",
+   "avatar": "a:monkey",
    "connected": true,
    "isHost": false
   }
@@ -52,5 +54,9 @@
  "version": 5,
  "isPublic": false,
  "playId": null,
- "serverNow": 1796753285202
+ "serverNow": 1796942458443,
+ "callLink": null,
+ "chatOn": true,
+ "lateJoin": "auto",
+ "muteOut": null
 }

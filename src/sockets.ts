@@ -10,9 +10,12 @@ interface SocketData {
   code?: string;
   playerId?: string;
   bucket: { tokens: number; at: number };
+  chatBucket: { tokens: number; at: number };
 }
 
 const RATE = { perSecond: 15, burst: 40 };
+/** Chat and reactions: a short burst, then about one a second. */
+const CHAT_RATE = { perSecond: 1, burst: 6 };
 
 /** Pause before a computer player moves, so people can follow along. */
 export const BOT_DELAY_MS = 900;
@@ -45,15 +48,17 @@ export function wireSockets(io: Server, rooms: RoomManager, store: RoomStore, de
   io.on('connection', (socket: Socket) => {
     const data = socket.data as SocketData;
     data.bucket = { tokens: RATE.burst, at: Date.now() };
+    data.chatBucket = { tokens: CHAT_RATE.burst, at: Date.now() };
 
-    const allowed = () => {
+    const take = (bucket: { tokens: number; at: number }, rate: { perSecond: number; burst: number }) => {
       const t = Date.now();
-      data.bucket.tokens = Math.min(RATE.burst, data.bucket.tokens + ((t - data.bucket.at) / 1000) * RATE.perSecond);
-      data.bucket.at = t;
-      if (data.bucket.tokens < 1) return false;
-      data.bucket.tokens -= 1;
+      bucket.tokens = Math.min(rate.burst, bucket.tokens + ((t - bucket.at) / 1000) * rate.perSecond);
+      bucket.at = t;
+      if (bucket.tokens < 1) return false;
+      bucket.tokens -= 1;
       return true;
     };
+    const allowed = () => take(data.bucket, RATE);
 
     const current = (): { room: Room; player: Player } | null => {
       const room = data.code ? rooms.get(data.code) : undefined;
@@ -72,6 +77,8 @@ export function wireSockets(io: Server, rooms: RoomManager, store: RoomStore, de
       data.code = room.code;
       data.playerId = player.id;
       broadcast(room);
+      // Catch up on the conversation (also after a reconnect).
+      socket.emit(SERVER_EVENTS.chat, { messages: room.chat, replace: true });
       return { code: room.code, playerId: player.id, token: player.token };
     };
 
@@ -104,16 +111,20 @@ export function wireSockets(io: Server, rooms: RoomManager, store: RoomStore, de
 
     on('room:create', async (p) => {
       if (tooOld(p)) return { ok: false, error: 'update_required' };
-      // Public rooms need a signed-in host; private rooms never do.
-      const user = p.public === true ? await deps.auth.verify(p.auth) : null;
+      // Public rooms need a signed-in host; private rooms never do (signing in just keeps your seat across devices).
+      const user = p.auth ? await deps.auth.verify(p.auth) : null;
       if (p.public === true && !user) return { ok: false, error: 'auth_required' };
-      const res = rooms.create({ name: p.name, avatar: p.avatar, group: p.group, tier: p.tier, gameId: p.gameId, isPublic: !!user, hostUserId: user?.id ?? null });
+      const isPublic = p.public === true && !!user;
+      const res = rooms.create({
+        name: p.name, avatar: p.avatar, group: p.group, tier: p.tier, gameId: p.gameId, isPublic, hostUserId: isPublic ? user!.id : null, userId: user?.id ?? null,
+      });
       return res.ok ? { ok: true, ...seat(res.room, res.player) } : res;
     });
 
-    on('room:join', (p) => {
+    on('room:join', async (p) => {
       if (tooOld(p)) return { ok: false, error: 'update_required' };
-      const res = rooms.join(p.code, p.name, p.avatar);
+      const user = p.auth ? await deps.auth.verify(p.auth) : null;
+      const res = rooms.join(p.code, p.name, p.avatar, { prevToken: p.prevToken, userId: user?.id ?? null });
       return res.ok ? { ok: true, ...seat(res.room, res.player) } : res;
     });
 
@@ -156,8 +167,42 @@ export function wireSockets(io: Server, rooms: RoomManager, store: RoomStore, de
         .addReport({
           roomCode: room.code, isPublic: room.isPublic, group: room.group, gameId: room.gameId, reporterName: player.name,
           targetName: res.target.name, reason: String(p.reason), autoKicked: res.autoKick, at: Date.now(),
+          ...(room.chat.some((m) => m.from === res.target.id) ? { chat: rooms.recentChat(room, res.target.id) } : {}),
         })
         .catch((e) => console.error('report save failed', e));
+      return { ok: true };
+    });
+
+    inRoom('room:setCall', ({ room, player }, p) => rooms.setCall(room, player.id, p.link));
+    inRoom('room:setChat', ({ room, player }, p) => rooms.setChat(room, player.id, p.on));
+    inRoom('room:setLateJoin', ({ room, player }, p) => rooms.setLateJoin(room, player.id, p.mode));
+    inRoom('room:admit', ({ room, player }, p) => rooms.admit(room, player.id, p.playerId));
+    inRoom('room:standIn', ({ room, player }, p) => rooms.standIn(room, player.id, p.playerId, p.on));
+    inRoom('room:muteOut', ({ room, player }, p) => rooms.setMuteOut(room, player.id, p.on));
+
+    /** Send to everyone in the room without changing the room view. */
+    const toRoom = (room: Room, event: string, payload: unknown) => {
+      for (const p of room.players) if (p.socketId) io.to(p.socketId).emit(event, payload);
+    };
+
+    on('chat:send', (p) => {
+      const ctx = current();
+      if (!ctx) return { ok: false, error: 'not_found' };
+      if (!take(data.chatBucket, CHAT_RATE)) return { ok: false, error: 'rate_limited' };
+      const res = rooms.chat(ctx.room, ctx.player.id, p.text);
+      if (!res.ok) return res;
+      store.save(ctx.room);
+      toRoom(ctx.room, SERVER_EVENTS.chat, { messages: [res.message] });
+      return { ok: true };
+    });
+
+    on('room:react', (p) => {
+      const ctx = current();
+      if (!ctx) return { ok: false, error: 'not_found' };
+      if (!take(data.chatBucket, CHAT_RATE)) return { ok: false, error: 'rate_limited' };
+      const res = rooms.react(ctx.room, p.emoji);
+      if (!res.ok) return res;
+      toRoom(ctx.room, SERVER_EVENTS.react, { from: ctx.player.id, emoji: res.emoji });
       return { ok: true };
     });
 

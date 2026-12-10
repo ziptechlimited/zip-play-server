@@ -79,6 +79,13 @@ function settle(s: FunnyState): FunnyState {
 export const funnyAnswers: RoomGameDef<FunnyState, FunnyAction> = {
   id: 'funny-answers',
   minPlayers: 3,
+  participants: (s) => s.players,
+  waitingOn(s) {
+    if (s.phase === 'answer') return s.players.filter((p) => !(p in s.answers));
+    if (s.phase === 'vote') return s.players.filter((p) => canVote(s, p) && !(p in s.votes));
+    return [];
+  },
+  unstick: (s) => (s.phase === 'answer' ? { type: 'closeAnswers' } : s.phase === 'vote' ? { type: 'closeVote' } : null),
 
   init(ctx: RoomCtx) {
     const prompts = ctx.cards.map((c) => c.text);

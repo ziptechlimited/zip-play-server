@@ -36,6 +36,8 @@ export interface ReportRecord {
   reason: string;
   autoKicked: boolean;
   at: number;
+  /** The reported player's last chat messages, if any. */
+  chat?: string[];
 }
 
 /** Plays per (game, group, mode, day), counting at most PER_DEVICE_DAY per device. */
@@ -153,6 +155,7 @@ const Report = mongoose.model(
     targetName: String,
     reason: String,
     autoKicked: Boolean,
+    chat: { type: [String], default: undefined },
     at: { type: Date, index: true },
   }),
 );

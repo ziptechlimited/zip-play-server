@@ -107,6 +107,7 @@ const settle = (s: TriviaState) =>
 export const trivia: RoomGameDef<TriviaState, TriviaAction> = {
   id: 'trivia',
   minPlayers: 2,
+  participants: (s) => s.players,
 
   init(ctx: RoomCtx) {
     const bank = ctx.cards

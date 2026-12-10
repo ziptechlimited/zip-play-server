@@ -298,6 +298,7 @@ export function bestMove(p: Pos, rng: number, depth = 2): ChessMove | null {
 export const chess: RoomGameDef<ChessState, ChessAction> = {
   id: 'chess',
   minPlayers: 2,
+  participants: (s) => [s.white, s.black],
   maxPlayers: 2,
 
   init(ctx: RoomCtx): ChessState {

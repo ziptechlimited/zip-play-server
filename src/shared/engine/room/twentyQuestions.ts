@@ -69,6 +69,13 @@ function startRound(s: TwentyQState, answererId: string): TwentyQState {
 export const twentyQuestions: RoomGameDef<TwentyQState, TwentyQAction> = {
   id: 'twenty-questions',
   minPlayers: 2,
+  participants: (s) => s.roster,
+  waitingOn(s) {
+    if (s.phase === 'pick') return [s.answererId];
+    if (s.phase === 'ask' && s.questions.some((q) => q.answer === null)) return [s.answererId];
+    return [];
+  },
+  unstick: (s) => (s.phase === 'pick' || s.phase === 'ask' ? { type: 'reveal' } : null),
 
   init(ctx: RoomCtx) {
     const players = ids(ctx.players);

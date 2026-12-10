@@ -99,6 +99,13 @@ function settle(s: GuessState): GuessState {
 export const guessColleague: RoomGameDef<GuessState, GuessAction> = {
   id: 'guess-the-colleague',
   minPlayers: 3,
+  participants: (s) => s.players,
+  waitingOn(s) {
+    if (s.phase === 'write') return s.players.filter((p) => !(p in s.answers));
+    if (s.phase === 'guess') return guessers(s).filter((p) => !(p in s.guesses));
+    return [];
+  },
+  unstick: (s) => (s.phase === 'write' ? { type: 'startGuessing' } : s.phase === 'guess' ? { type: 'closeGuess' } : null),
 
   init(ctx: RoomCtx) {
     const players = ids(ctx.players);

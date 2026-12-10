@@ -188,6 +188,7 @@ export function sheddingGame(id: string, variant: SheddingVariant): RoomGameDef<
   const def: RoomGameDef<SheddingState, SheddingAction> = {
     id,
     minPlayers: 2,
+    participants: (s) => s.players,
     maxPlayers,
 
     init(ctx: RoomCtx) {

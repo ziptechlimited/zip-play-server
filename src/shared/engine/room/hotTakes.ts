@@ -83,6 +83,9 @@ const settle = (s: HotTakesState) =>
 export const hotTakes: RoomGameDef<HotTakesState, HotTakesAction> = {
   id: 'hot-takes',
   minPlayers: 2,
+  participants: (s) => s.players,
+  waitingOn: (s) => (s.phase === 'vote' ? s.players.filter((p) => !(p in s.votes)) : []),
+  unstick: (s) => (s.phase === 'vote' ? { type: 'closeVote' } : null),
 
   init(ctx: RoomCtx) {
     const players = ids(ctx.players);

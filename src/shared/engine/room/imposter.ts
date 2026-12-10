@@ -114,6 +114,14 @@ function settle(s: ImposterState): ImposterState {
 export const imposter: RoomGameDef<ImposterState, ImposterAction> = {
   id: 'imposter',
   minPlayers: 3,
+  participants: (s) => s.players,
+  waitingOn(s) {
+    if (s.phase === 'reveal') return s.players.filter((p) => !s.ready.includes(p));
+    if (s.phase === 'clues') return s.turn < s.turnOrder.length ? [s.turnOrder[s.turn]] : [];
+    if (s.phase === 'vote') return s.players.filter((p) => !(p in s.votes));
+    return [];
+  },
+  unstick: (s) => (s.phase === 'reveal' ? { type: 'startClues' } : s.phase === 'clues' ? { type: 'skipClue' } : s.phase === 'vote' ? { type: 'closeVote' } : null),
 
   init(ctx: RoomCtx): ImposterState {
     const deck = ctx.cards.map((c) => ({ word: c.text, category: c.kind ?? 'Anything' }));
